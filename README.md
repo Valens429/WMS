@@ -1,6 +1,6 @@
 ![WMS](banner.png)
 
-# WMS
+# World Machine Steam (WMS)
 
 A dark violet theme for Steam, built for [Millennium](https://steambrew.app/). Inspired by the World Machine from *OneShot*: pixel/retro look, square corners, the Terminus font and a violet palette over a near-black background.
 
