@@ -1,0 +1,1524 @@
+/**
+ * @description WMS Theme
+ * Acotado a la ventana principal de Steam y a los menus contextuales
+ * (Supernav, Cuenta, Notificaciones, click derecho), pero NUNCA al
+ * overlay in-game.
+ */
+
+@font-face {
+    font-family: 'Terminus';
+    src: url('fonts/TerminusTTF-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+:root {
+    --wms-font: 'Terminus', monospace;
+
+    /* Los colores --wms-* se definen en colors.css (RootColors) y se editan desde Millennium */
+
+    --MillenniumText-Font: var(--wms-font), "Motiva Sans", Arial, sans-serif;
+    --MillenniumTextColor-Normal: var(--wms-text);
+    --MillenniumTextColor-Muted: var(--wms-text-dim);
+
+    --GradientColor1: var(--wms-gradient);
+    --GradientColor2: var(--wms-bg);
+}
+
+.MillenniumWindow_MainSteamWindow body,
+.MillenniumWindow_ContextMenu body {
+    font-family: var(--wms-font);
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow *,
+.MillenniumWindow_ContextMenu * {
+    font-family: var(--wms-font) !important;
+}
+
+/* SCROLLBAR Y SELECCION */
+.MillenniumWindow_MainSteamWindow ::-webkit-scrollbar-thumb,
+.MillenniumWindow_ContextMenu ::-webkit-scrollbar-thumb {
+    background-color: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow ::-webkit-scrollbar-thumb:hover,
+.MillenniumWindow_ContextMenu ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow ::-webkit-scrollbar-corner,
+.MillenniumWindow_ContextMenu ::-webkit-scrollbar-corner {
+    background: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow ::selection,
+.MillenniumWindow_ContextMenu ::selection {
+    background: var(--wms-border);
+    color: var(--wms-text);
+}
+
+/* FONDOS GENERALES */
+.MillenniumWindow_MainSteamWindow .LocalContentContainer,
+.MillenniumWindow_MainSteamWindow .Library,
+.MillenniumWindow_MainSteamWindow .ScrollContainer,
+.MillenniumWindow_MainSteamWindow .AppDetailsMain,
+.MillenniumWindow_MainSteamWindow .AppDetailsMain > .Container,
+.MillenniumWindow_MainSteamWindow .AppDetailsMain .Body {
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow .LibraryHome.LibraryHome.LibraryHome,
+.MillenniumWindow_MainSteamWindow .LibraryHome,
+.MillenniumWindow_MainSteamWindow .LibraryHome .Panel.Panel.Panel:not(.LibraryItemBox):not(.BoxArt):not(.PortraitImage):not(.GameIcon) {
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow .CSSGrid_Measure + .Container.Panel {
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow .ScrollContainer.Glassy,
+.MillenniumWindow_MainSteamWindow .Glassy:not(.PlayBar) {
+    background: var(--wms-bg) !important;
+    backdrop-filter: none !important;
+}
+.MillenniumWindow_MainSteamWindow .Backdrop,
+.MillenniumWindow_MainSteamWindow .BackdropGlass {
+    background: var(--wms-bg) !important;
+    backdrop-filter: none !important;
+    opacity: 1 !important;
+}
+
+/* BARRA DE TITULO / VENTANA */
+.MillenniumWindow_MainSteamWindow .TitleBar,
+.MillenniumWindow_MainSteamWindow .OuterFrame > .TopBar {
+    background-color: var(--wms-bg-panel) !important;
+}
+.MillenniumWindow_MainSteamWindow .RootMenuButton:hover,
+.MillenniumWindow_MainSteamWindow .MenuButton:hover {
+    background-color: var(--wms-bg-raised) !important;
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .SuperNavBar {
+    background-color: var(--wms-bg-panel) !important;
+}
+.MillenniumWindow_MainSteamWindow .SuperNavMenu.Selected .MenuButton,
+.MillenniumWindow_MainSteamWindow .SuperNavMenu .MenuButton {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .SuperNavMenu.Selected {
+    border-bottom: 2px solid var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .AccountMenu {
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .WalletBalance {
+    color: var(--wms-border-hover) !important;
+}
+
+/* SIDEBAR DE JUEGOS */
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer > .Container {
+    background: var(--wms-bg) !important;
+    border-right: 2px solid var(--wms-border) !important;
+    box-sizing: border-box !important;
+}
+.MillenniumWindow_MainSteamWindow .SectionName {
+    color: var(--wms-border-hover) !important;
+    letter-spacing: 1px;
+}
+.MillenniumWindow_MainSteamWindow .SectionCount {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .SectionRule {
+    display: none !important;
+}
+.MillenniumWindow_MainSteamWindow .CollapseIconParent {
+    outline: none !important;
+}
+.MillenniumWindow_MainSteamWindow .GameListEntryContainer {
+    border: 2px solid transparent !important;
+    border-radius: 0 !important;
+    transition: none !important;
+}
+.MillenniumWindow_MainSteamWindow .GameListEntryContainer:hover {
+    border-color: var(--wms-border-hover) !important;
+    background-color: var(--wms-bg-raised) !important;
+}
+.MillenniumWindow_MainSteamWindow .HomeBox .Bar:hover,
+.MillenniumWindow_MainSteamWindow .CollectionButton:hover {
+    background-color: var(--wms-bg-raised) !important;
+}
+.MillenniumWindow_MainSteamWindow .ReactVirtualized__Grid,
+.MillenniumWindow_MainSteamWindow .ReactVirtualized__List,
+.MillenniumWindow_MainSteamWindow .ReactVirtualized__Grid__innerScrollContainer,
+.MillenniumWindow_MainSteamWindow .LibraryDisplaySizeSmall,
+.MillenniumWindow_MainSteamWindow .LibraryDisplaySizeMedium,
+.MillenniumWindow_MainSteamWindow .LibraryDisplaySizeLarge {
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow .ReactVirtualized__Grid [role="gridcell"] {
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow .PartnerEventRowCapsule_MainImageContainer {
+    border: 2px solid var(--wms-border) !important;
+    border-radius: 0 !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+.MillenniumWindow_MainSteamWindow .PartnerEventRowCapsule:hover .PartnerEventRowCapsule_MainImageContainer {
+    border-color: var(--wms-border-hover) !important;
+}
+
+/* BUSCADOR Y FILTROS */
+.MillenniumWindow_MainSteamWindow .SearchBar,
+.MillenniumWindow_MainSteamWindow .GameListHomeAndSearch input[type="text"],
+.MillenniumWindow_MainSteamWindow input[type="text"],
+.MillenniumWindow_MainSteamWindow input[type="search"] {
+    background-color: var(--wms-bg-raised) !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border: none !important;
+    border-radius: 0 !important;
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .FilterBucket {
+    border-bottom: 1px solid var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .FilterBucketLabel {
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogCheckbox_Container {
+    border: 1px solid var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogDropDown {
+    background-color: var(--wms-bg-raised) !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border: none !important;
+    border-radius: 0 !important;
+    color: var(--wms-text) !important;
+}
+
+/* CARATULAS */
+.MillenniumWindow_MainSteamWindow .BoxArt,
+.MillenniumWindow_MainSteamWindow .PortraitImage,
+.MillenniumWindow_MainSteamWindow .LibraryItemBox {
+    border: 2px solid var(--wms-border) !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    background-color: var(--wms-bg-panel) !important;
+    transition: none !important;
+}
+.MillenniumWindow_MainSteamWindow .BoxArt .Image,
+.MillenniumWindow_MainSteamWindow .PortraitImage .Image,
+.MillenniumWindow_MainSteamWindow .LibraryItemBox .Image,
+.MillenniumWindow_MainSteamWindow .GameIcon .Image {
+    box-sizing: border-box !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+}
+.MillenniumWindow_MainSteamWindow .BoxArt:hover,
+.MillenniumWindow_MainSteamWindow .PortraitImage:hover,
+.MillenniumWindow_MainSteamWindow .LibraryItemBox:hover {
+    border-color: var(--wms-border-hover) !important;
+    outline-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .GameIcon,
+.MillenniumWindow_ContextMenu .GameIcon {
+    border: 1px solid var(--wms-border-dim) !important;
+    box-sizing: border-box !important;
+}
+
+/* BARRA DE JUGAR */
+.MillenniumWindow_MainSteamWindow .PlayBar {
+    background-color: var(--wms-bg-panel) !important;
+    border-top: 2px solid var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayButtonContainer,
+.MillenniumWindow_MainSteamWindow .PlayButtonContainer.Green,
+html body .MillenniumWindow_MainSteamWindow .PlayButtonContainer.PlayButtonContainer.Green.Green {
+    background-color: var(--wms-border) !important;
+    border: 2px solid var(--wms-border-hover) !important;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayButton,
+html body .MillenniumWindow_MainSteamWindow .PlayButton.PlayButton {
+    background-color: var(--wms-border) !important;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayButtonContainer:hover,
+.MillenniumWindow_MainSteamWindow .PlayButtonContainer.Green:hover,
+.MillenniumWindow_MainSteamWindow .PlayButton:hover {
+    background-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .GameStat:not(:last-child) {
+    border-right: 1px solid var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayBarLabel {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayBarDetailLabel {
+    color: var(--wms-text) !important;
+}
+
+/* TOGGLES (interruptores on/off) */
+.MillenniumWindow_MainSteamWindow .ToggleRail,
+html body .MillenniumWindow_MainSteamWindow .ToggleRail.ToggleRail {
+    background-color: var(--wms-bg-raised) !important;
+    border: 1px solid var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .Toggle.On .ToggleRail,
+html body .MillenniumWindow_MainSteamWindow .Toggle.On.On .ToggleRail.ToggleRail {
+    background-color: var(--wms-border) !important;
+    border-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .ToggleSwitch,
+html body .MillenniumWindow_MainSteamWindow .ToggleSwitch.ToggleSwitch {
+    background-color: var(--wms-text) !important;
+}
+
+/* PANEL DE DETALLE */
+.MillenniumWindow_MainSteamWindow .SectionHeader,
+.MillenniumWindow_MainSteamWindow .LabelText {
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .RightColumnSection {
+    background-color: var(--wms-bg-panel) !important;
+    border: 1px solid var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .GameDescription {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .Association,
+.MillenniumWindow_MainSteamWindow .Name {
+    color: var(--wms-border-hover) !important;
+}
+
+/* TARJETAS, LOGROS, DLC */
+.MillenniumWindow_MainSteamWindow .Card {
+    outline: 1px solid var(--wms-border-dim) !important;
+    outline-offset: -1px;
+    border: none !important;
+}
+.MillenniumWindow_MainSteamWindow .Badge {
+    border: 2px solid var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .DetailsProgressContainer,
+.MillenniumWindow_MainSteamWindow .AchievementProgressContainer {
+    background-color: var(--wms-bg-raised) !important;
+    border: 1px solid var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .DetailsProgressBar,
+.MillenniumWindow_MainSteamWindow .AchievementProgress {
+    background-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .DLCArt,
+.MillenniumWindow_MainSteamWindow .Art {
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border: none !important;
+    border-radius: 0 !important;
+}
+
+/* ACTIVIDAD Y AMIGOS */
+.MillenniumWindow_MainSteamWindow .PostTextEntry {
+    background-color: var(--wms-bg-raised) !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border: none !important;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .AppActivityDate {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .Rule {
+    background-color: var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .avatarHolder,
+.MillenniumWindow_ContextMenu .avatarHolder {
+    border-radius: 0 !important;
+}
+
+/* DIALOGOS Y MENUS CONTEXTUALES (Supernav, Cuenta, Notificaciones, click derecho) */
+.MillenniumWindow_MainSteamWindow .DialogContent,
+.MillenniumWindow_MainSteamWindow .contextMenu,
+.MillenniumWindow_MainSteamWindow .ModalPosition,
+.MillenniumWindow_ContextMenu .DialogContent,
+.MillenniumWindow_ContextMenu .contextMenu,
+.MillenniumWindow_ContextMenu .ContextMenuPopup,
+.MillenniumWindow_ContextMenu .ContextMenuPopupBody,
+.MillenniumWindow_ContextMenu .MenuPopup,
+.MillenniumWindow_ContextMenu .contextMenuContents,
+.MillenniumWindow_ContextMenu .ModalPosition {
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background-color: var(--wms-bg-panel) !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogBody,
+.MillenniumWindow_ContextMenu .DialogBody {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogButton,
+.MillenniumWindow_ContextMenu .DialogButton,
+.MillenniumWindow_ContextMenu .MenuItem,
+.MillenniumWindow_ContextMenu .Item {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogButton {
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border: none !important;
+    border-radius: 0 !important;
+    background-color: var(--wms-bg-panel) !important;
+    transition: none !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogButton:hover {
+    outline-color: var(--wms-border-hover) !important;
+    color: var(--wms-border-hover) !important;
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_ContextMenu .MenuItem:hover,
+.MillenniumWindow_ContextMenu .Item:hover,
+.MillenniumWindow_ContextMenu .contextMenuItem:hover {
+    background-color: var(--wms-bg-raised) !important;
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_ContextMenu .Separator {
+    background-color: var(--wms-border-dim) !important;
+}
+
+/* ===== FIX GLASS / GRADIENTES DE STEAM ===== */
+.MillenniumWindow_MainSteamWindow .LibraryHome,
+.MillenniumWindow_MainSteamWindow .UpdatesContainer,
+.MillenniumWindow_MainSteamWindow .Container:has(> .UpdatesContainer),
+.MillenniumWindow_MainSteamWindow .Container:has(> .LibraryHome) {
+    background-image: none !important;
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayBar,
+.MillenniumWindow_MainSteamWindow .PlayBar.Glassy {
+    background-image: none !important;
+    background-color: var(--wms-bg-panel) !important;
+    backdrop-filter: none !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayBar .PlayButton,
+.MillenniumWindow_MainSteamWindow .PlayBar .PlayButtonContainer,
+.MillenniumWindow_MainSteamWindow .PlayBar .StreamingSelector,
+.MillenniumWindow_MainSteamWindow .PlayButton.ButtonChild,
+.MillenniumWindow_MainSteamWindow .StreamingSelector.ButtonChild {
+    background-image: none !important;
+    background-color: var(--wms-border) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayBar .PlayButton:hover,
+.MillenniumWindow_MainSteamWindow .PlayBar .StreamingSelector:hover,
+.MillenniumWindow_MainSteamWindow .PlayButton.ButtonChild:hover,
+.MillenniumWindow_MainSteamWindow .StreamingSelector.ButtonChild:hover {
+    background-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayBar .MenuButton {
+    background-color: var(--wms-bg-raised) !important;
+    outline: 2px solid var(--wms-border-dim) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayBar .MenuButton:hover {
+    outline-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .RightColumnSection,
+.MillenniumWindow_MainSteamWindow .RightColumnSection.Panel,
+.MillenniumWindow_MainSteamWindow .PartnerEvent,
+.MillenniumWindow_MainSteamWindow .PartnerEvent.Event {
+    background-image: none !important;
+    background-color: var(--wms-bg-panel) !important;
+    backdrop-filter: none !important;
+}
+.MillenniumWindow_MainSteamWindow .Highlight,
+.MillenniumWindow_MainSteamWindow .HighlightDiv {
+    background-image: none !important;
+    background-color: transparent !important;
+}
+.MillenniumWindow_MainSteamWindow .PostTextEntryArea,
+.MillenniumWindow_MainSteamWindow .MenuHeader,
+.MillenniumWindow_MainSteamWindow .NewCollection,
+.MillenniumWindow_MainSteamWindow .NotificationsButton,
+.MillenniumWindow_MainSteamWindow .AccountMenu,
+.MillenniumWindow_MainSteamWindow .GameIconAndName {
+    background-image: none !important;
+    background-color: var(--wms-bg-raised) !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogDropDown_CurrentDisplay,
+.MillenniumWindow_MainSteamWindow .DialogDropDown_Arrow {
+    background-color: transparent !important;
+}
+.MillenniumWindow_MainSteamWindow .LibraryItemBoxShine {
+    display: none !important;
+}
+
+
+/* ===== FIX BARRAS GRISES (franja superior, Pagina principal, contenedores) ===== */
+.MillenniumWindow_MainSteamWindow .URLBarReplacement {
+    background-color: var(--wms-bg-panel) !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow div:has(> .HomeBox),
+.MillenniumWindow_MainSteamWindow div:has(> .CollectionsButton),
+.MillenniumWindow_MainSteamWindow div:has(> .AppDetailsMain),
+.MillenniumWindow_MainSteamWindow .Container:has(> .InnerContainer),
+.MillenniumWindow_MainSteamWindow .InnerContainer {
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow div:has(> .HomeBox),
+.MillenniumWindow_MainSteamWindow div:has(> .CollectionsButton) {
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow div:has(> .AppDetailsMain),
+.MillenniumWindow_MainSteamWindow .Container:has(> .InnerContainer) {
+    background-color: var(--wms-bg) !important;
+}
+.MillenniumWindow_MainSteamWindow .HomeBox .Bar,
+.MillenniumWindow_MainSteamWindow .HomeBox .Bar.Selected,
+.MillenniumWindow_MainSteamWindow .CollectionBar .Bar,
+.MillenniumWindow_MainSteamWindow .Bar.CollectionButton {
+    background-color: var(--wms-bg-raised) !important;
+    background-image: none !important;
+    outline: 2px solid var(--wms-border-dim) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .HomeBox .Bar.Selected {
+    outline-color: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .HomeBox .Bar:hover,
+.MillenniumWindow_MainSteamWindow .Bar.CollectionButton:hover {
+    outline-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .SVGIcon_Button.SVGIcon_Arrow,
+.MillenniumWindow_MainSteamWindow .AdvancedSearchPane,
+.MillenniumWindow_MainSteamWindow .DialogInput.DialogTextInputBase {
+    background-color: var(--wms-bg-raised) !important;
+    background-image: none;
+}
+
+
+/* ===== FIX ZONA FILTROS (Juegos y Software, orden, iconos, buscador, desplegable) ===== */
+.MillenniumWindow_MainSteamWindow .MenuHeader {
+    border-radius: 0 !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .MenuHeader .ViewName,
+.MillenniumWindow_MainSteamWindow .MenuHeader .Arrow {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .ScrollToTop .SVGIcon_Arrow,
+.MillenniumWindow_MainSteamWindow .SVGIcon_Button.SVGIcon_Arrow {
+    background-color: var(--wms-bg-raised) !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .ScrollToTop:hover .SVGIcon_Arrow {
+    outline-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .ViewFiltersBar .SVGIcon_Button {
+    fill: var(--wms-text-dim) !important;
+    stroke: var(--wms-text-dim) !important;
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .ViewFiltersBar .CheckboxWithImage:hover .SVGIcon_Button,
+.MillenniumWindow_MainSteamWindow .ViewFiltersBar .CheckboxWithImage.Active .SVGIcon_Button {
+    fill: var(--wms-border-hover) !important;
+    stroke: var(--wms-border-hover) !important;
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .ViewFiltersBar .SVGIcon_Button * {
+    stroke: inherit !important;
+}.MillenniumWindow_MainSteamWindow .Container:has(> .SearchInput) {
+    background-color: transparent !important;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .SearchInput {
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .SearchInput + div {
+    background-color: var(--wms-bg-raised) !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .SearchInput + div:hover {
+    outline-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .SearchInput + div svg,
+.MillenniumWindow_MainSteamWindow .SearchInput + div svg * {
+    fill: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .CollectionButton .CollectionIconBox {
+    background-color: var(--wms-border) !important;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .CollectionButton:hover .CollectionIconBox {
+    background-color: var(--wms-border-hover) !important;
+}/* desplegable de tipos (Juegos / Bandas sonoras / Software / Herramientas) */
+.MillenniumWindow_MainSteamWindow .contextMenu.DropDown,
+.MillenniumWindow_MainSteamWindow .DropDown.contextMenu {
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .DropDown .Row.Checkbox {
+    outline: 1px solid var(--wms-border-dim) !important;
+    outline-offset: -1px;
+}
+.MillenniumWindow_MainSteamWindow .DropDown .Row.Checkbox:hover {
+    background-color: var(--wms-bg-raised) !important;
+    outline-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .DropDown .DialogCheckbox {
+    background-color: var(--wms-bg) !important;
+    border: 1px solid var(--wms-border-dim) !important;
+    border-radius: 0 !important;
+    box-sizing: border-box !important;
+}
+.MillenniumWindow_MainSteamWindow .DropDown .DialogCheckbox.Active {
+    background-color: var(--wms-border) !important;
+    border-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .DropDown .DialogCheckbox svg,
+.MillenniumWindow_MainSteamWindow .DropDown .DialogCheckbox svg path {
+    stroke: var(--wms-text) !important;
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DropDown .DialogToggle_Label,
+.MillenniumWindow_MainSteamWindow .DropDown .ViewName {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DropDown .AppCount {
+    color: var(--wms-text-dim) !important;
+}
+
+
+
+/* ===== Correcciones de errores visuales (07/12/2026) ===== */
+/* 1. boton de anuncios */
+.MillenniumWindow_MainSteamWindow .AnnouncementsButton.Active {
+    background: var(--wms-border) !important;
+    background-color: var(--wms-border) !important;
+}
+/* 2. fecha de eventos */
+.MillenniumWindow_MainSteamWindow .EventTimeSpan {
+    background: var(--wms-gradient) !important;
+    background-color: var(--wms-gradient) !important;
+    color: var(--wms-text) !important;
+}
+/* 3. cabeceras de seccion de la barra lateral */
+.MillenniumWindow_MainSteamWindow .CollapseIconParent {
+    background: var(--wms-bg-panel) !important;
+    background-image: none !important;
+}
+/* 4. icono + de agregar estanteria */
+.MillenniumWindow_MainSteamWindow .SVGIcon_PlusCircle,
+.MillenniumWindow_MainSteamWindow .SVGIcon_PlusCircle path {
+    stroke: var(--wms-border) !important;
+}
+/* 5. barra inferior */
+.MillenniumWindow_MainSteamWindow .BottomBar {
+    background: var(--wms-bg-panel) !important;
+    background-color: var(--wms-bg-panel) !important;
+}
+/* 6. banner de alertas */
+.MillenniumWindow_MainSteamWindow .Alert {
+    background: var(--wms-gradient) !important;
+    background-color: var(--wms-gradient) !important;
+    color: var(--wms-text) !important;
+}
+/* 7. contorno de la pagina de detalles */
+.MillenniumWindow_MainSteamWindow .AppDetailsMain {
+    border-color: var(--wms-border-dim) !important;
+}
+/* 10. fila seleccionada en la lista lateral */
+.MillenniumWindow_MainSteamWindow .Container.Selected,
+.MillenniumWindow_MainSteamWindow .Container.Uninstalled.Selected {
+    background: var(--wms-bg-raised) !important;
+    background-color: var(--wms-bg-raised) !important;
+    border: 1px solid var(--wms-border) !important;
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .Container.Selected * {
+    color: var(--wms-text) !important;
+}
+/* 11. iconos de descarga */
+.MillenniumWindow_MainSteamWindow .SVGIcon_Download,
+.MillenniumWindow_MainSteamWindow .SVGIcon_Download path,
+.MillenniumWindow_MainSteamWindow .DownloadArrow,
+.MillenniumWindow_MainSteamWindow .SVGIcon_FlatArrow,
+.MillenniumWindow_MainSteamWindow .SVGIcon_FlatArrow path {
+    fill: var(--wms-text) !important;
+    color: var(--wms-text) !important;
+}
+/* 12. barras de progreso de logros */
+.MillenniumWindow_MainSteamWindow .Box.Reset.Unlocked,
+.MillenniumWindow_MainSteamWindow .Box.Reset.Unlocked > div {
+    background: var(--wms-border) !important;
+    background-color: var(--wms-border) !important;
+}
+/* 13. evento / noticia destacada */
+.MillenniumWindow_MainSteamWindow .Event {
+    border-color: var(--wms-border-dim) !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .Event [class*="Label"],
+.MillenniumWindow_MainSteamWindow .Event [class*="Tag"],
+.MillenniumWindow_MainSteamWindow .Event [class*="Type"] {
+    color: var(--wms-border-hover) !important;
+}
+/* 14. icono de resena positiva */
+.MillenniumWindow_MainSteamWindow .ReviewIconThumbsUp,
+.MillenniumWindow_MainSteamWindow .ReviewIconThumbsUp path,
+.MillenniumWindow_MainSteamWindow .ReviewIconThumbsUp stop {
+    fill: var(--wms-border) !important;
+    stop-color: var(--wms-border) !important;
+}
+/* 15. boton desplazarse al principio */
+.MillenniumWindow_MainSteamWindow [class*="ScrollToTop"],
+.MillenniumWindow_MainSteamWindow [class*="BackToTop"] {
+    background: var(--wms-bg-raised) !important;
+    background-image: none !important;
+    border: 1px solid var(--wms-border) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    color: var(--wms-text) !important;
+}
+/* 16. efectos de fondo azulados */
+.MillenniumWindow_MainSteamWindow .BackgroundEffects {
+    background: none !important;
+    background-image: none !important;
+    opacity: 0 !important;
+}
+/* 17. textos secundarios de eventos */
+.MillenniumWindow_MainSteamWindow .Event [class*="Sub"],
+.MillenniumWindow_MainSteamWindow .Event [class*="Summary"],
+.MillenniumWindow_MainSteamWindow .Event [class*="Date"] {
+    color: var(--wms-text-dim) !important;
+}
+/* 18. tarjetas de coleccion y logros bloqueados */
+.MillenniumWindow_MainSteamWindow .Card {
+    background: var(--wms-bg-raised) !important;
+    background-color: var(--wms-bg-raised) !important;
+    border: 1px solid var(--wms-border-dim) !important;
+}
+/* ===== Ronda 2: restos grises/azulados detectados con el depurador ===== */
+/* juegos no instalados en la lista lateral */
+.MillenniumWindow_MainSteamWindow .Container.Uninstalled,
+.MillenniumWindow_MainSteamWindow .Container.Uninstalled.Focusable,
+.MillenniumWindow_MainSteamWindow .Container.Uninstalled.LastInCollection {
+    color: color-mix(in srgb, var(--wms-text) 70%, var(--wms-bg-panel)) !important;
+}
+/* cabeceras de seccion: texto e icono de colapsar */
+.MillenniumWindow_MainSteamWindow .CollapseIconParent .Container {
+    stroke: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .SectionHeaderContent {
+    color: var(--wms-border-hover) !important;
+}
+/* iconos de la barra inferior y modo gamepad */
+.MillenniumWindow_MainSteamWindow .BottomBar .Icon,
+.MillenniumWindow_MainSteamWindow .BottomBar .Icon path,
+.MillenniumWindow_MainSteamWindow .BottomBar .Icon rect,
+.MillenniumWindow_MainSteamWindow .GamepadUIToggle,
+.MillenniumWindow_MainSteamWindow .GamepadUIToggle path {
+    color: var(--wms-text-dim) !important;
+    fill: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .BottomBar .Icon rect { fill: transparent !important; }
+.MillenniumWindow_MainSteamWindow .BottomBar > div:hover .Icon,
+.MillenniumWindow_MainSteamWindow .BottomBar > div:hover .Icon path {
+    color: var(--wms-border-hover) !important;
+    fill: var(--wms-border-hover) !important;
+}
+/* boton cerrar de la barra de titulo */
+.MillenniumWindow_MainSteamWindow .closeButton line {
+    stroke: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .closeButton:hover line {
+    stroke: var(--wms-border-hover) !important;
+}
+
+/* ===== Ronda 3: pagina de juego y barra de titulo ===== */
+.MillenniumWindow_MainSteamWindow .title-area-highlight {
+    background: none !important;
+    background-image: none !important;
+}
+/* flechas atras/adelante */
+.MillenniumWindow_MainSteamWindow .SuperNav .Arrow,
+.MillenniumWindow_MainSteamWindow .SuperNav .Arrow path {
+    color: var(--wms-text-dim) !important;
+    fill: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .SuperNav .Arrow.Enabled:hover,
+.MillenniumWindow_MainSteamWindow .SuperNav .Arrow.Enabled:hover path {
+    color: var(--wms-border-hover) !important;
+    fill: var(--wms-border-hover) !important;
+}
+/* boton JUGAR: icono */
+.MillenniumWindow_MainSteamWindow .PlayButton .SVGIcon_Play,
+.MillenniumWindow_MainSteamWindow .PlayButton .playTriangle {
+    color: var(--wms-text) !important;
+    fill: var(--wms-text) !important;
+}
+/* corazon de favorito */
+.MillenniumWindow_MainSteamWindow .FavoriteButton.Favorited svg path {
+    fill: var(--wms-border-hover) !important;
+    stroke: var(--wms-border-hover) !important;
+}
+/* medalla de logros (icono con relleno fijo azul) */
+.MillenniumWindow_MainSteamWindow .CompletionAward svg path[fill="#1A9FFF"],
+.MillenniumWindow_MainSteamWindow svg path[fill="#1A9FFF"] {
+    fill: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .CompletionAward svg stop {
+    stop-color: var(--wms-border) !important;
+}
+/* insignias y cabeceras de items destacados */
+.MillenniumWindow_MainSteamWindow .CardsLeft.BadgeMaxed,
+.MillenniumWindow_MainSteamWindow .FeaturedItemHeader {
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .FeaturedItem .SVGIcon_X_Line line,
+.MillenniumWindow_MainSteamWindow .SVGIcon_X_Line line {
+    stroke: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .DLCArt .Gloss {
+    background-image: linear-gradient(rgba(255,255,255,0.08) 0%, rgba(0,0,0,0) 40%) !important;
+}
+/* resena positiva: fondo con degradado */
+.MillenniumWindow_MainSteamWindow .ReviewIcon,
+.MillenniumWindow_MainSteamWindow .ReviewIconThumbsUp {
+    background: none !important;
+    background-image: none !important;
+}
+/* caja de publicar: boton de emoticonos */
+.MillenniumWindow_MainSteamWindow .PostTextEntry .EmoticonButton,
+.MillenniumWindow_MainSteamWindow .PostTextEntry .EmoticonButton path {
+    color: var(--wms-text-dim) !important;
+    stroke: var(--wms-text-dim) !important;
+}
+/* fondos de eventos y cabeceras de seccion con degradados grisaceos/azulados */
+.MillenniumWindow_MainSteamWindow .Event > .Panel,
+.MillenniumWindow_MainSteamWindow .PartnerEvent > .Panel {
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .AppDetailsSection .SectionHeader,
+.MillenniumWindow_MainSteamWindow h2.SectionHeader {
+    background-image: none !important;
+}
+/* temporizador de navegacion */
+.MillenniumWindow_MainSteamWindow .NavTimer svg circle {
+    stroke: var(--wms-border-hover) !important;
+}
+/* boton DESPLAZARSE AL PRINCIPIO (el hijo mantiene el degradado azul) */
+.MillenniumWindow_MainSteamWindow [class*="ScrollToTopButton"],
+.MillenniumWindow_MainSteamWindow [class*="ScrollToTopButton"] > div {
+    background: var(--wms-bg-raised) !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    color: var(--wms-text) !important;
+}
+
+/* ===== Ronda 4: menu de cuenta ===== */
+.MillenniumWindow_ContextMenu .AccountName,
+.MillenniumWindow_ContextMenu .WalletBalance {
+    color: var(--wms-border-hover) !important;
+}
+
+/* ===== Ronda 4b: subrayado de pestanas, barra de foco y barra de URL ===== */
+.MillenniumWindow_MainSteamWindow .MenuButton::after {
+    background-color: var(--wms-border-hover) !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .FocusBar,
+.MillenniumWindow_MainSteamWindow .FocusBar.Focused {
+    background-image: linear-gradient(to right, rgba(0,0,0,0) 10%, color-mix(in srgb, var(--wms-border) 45%, transparent) 50%, rgba(0,0,0,0) 90%) !important;
+}
+.MillenniumWindow_MainSteamWindow .URLBar,
+.MillenniumWindow_MainSteamWindow .URLBar .URLBarText {
+    background-color: var(--wms-bg-panel) !important;
+}
+.MillenniumWindow_MainSteamWindow .URLBar .StatusIcon,
+.MillenniumWindow_MainSteamWindow .URLBar .StatusIcon path,
+.MillenniumWindow_MainSteamWindow .URLBar .URL {
+    color: var(--wms-text-dim) !important;
+    fill: var(--wms-text-dim) !important;
+}
+
+/* ===== Ronda 4c: medalla de logros (degradado SVG azul) ===== */
+.MillenniumWindow_MainSteamWindow .AchievementSVG svg > path,
+.MillenniumWindow_MainSteamWindow .CompletionAward svg > path {
+    filter: hue-rotate(50deg) !important;
+}
+
+/* ===== Ronda 5: revision manual (barras dobles, hovers, texto de juegos) ===== */
+/* sombras interiores gris azulado que dibujaban una segunda linea */
+.MillenniumWindow_MainSteamWindow .TopBar,
+.MillenniumWindow_MainSteamWindow .OuterFrame > .TopBar,
+.MillenniumWindow_MainSteamWindow div:has(> .HomeBox),
+.MillenniumWindow_MainSteamWindow div:has(> .CollectionsButton) {
+    box-shadow: none !important;
+}
+/* selector "Juegos y Software": un solo contorno */
+.MillenniumWindow_MainSteamWindow .SearchBar:has(.MenuHeader) {
+    outline: none !important;
+    background: transparent !important;
+}
+.MillenniumWindow_MainSteamWindow .ScrollToTop {
+    border: none !important;
+    background: transparent !important;
+}
+.MillenniumWindow_MainSteamWindow .ScrollToTop svg {
+    border: none !important;
+}
+/* pestanas superiores: una sola linea de seleccion */
+.MillenniumWindow_MainSteamWindow .MenuButton::after {
+    display: none !important;
+}
+/* hover/activo: cambia el color del texto, no hay caja de fondo */
+.MillenniumWindow_MainSteamWindow .RootMenuButton,
+.MillenniumWindow_MainSteamWindow .RootMenuButton *,
+.MillenniumWindow_MainSteamWindow .RootMenuButton:hover,
+.MillenniumWindow_MainSteamWindow .SuperNavMenu .MenuButton,
+.MillenniumWindow_MainSteamWindow .SuperNavMenu .MenuButton:hover,
+.MillenniumWindow_MainSteamWindow .SuperNavMenu,
+.MillenniumWindow_MainSteamWindow .SuperNavMenu.Selected,
+.MillenniumWindow_MainSteamWindow .AccountMenu,
+.MillenniumWindow_MainSteamWindow .AccountMenu:hover {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .RootMenuButton:hover,
+.MillenniumWindow_MainSteamWindow .RootMenuButton:hover *,
+.MillenniumWindow_MainSteamWindow .SuperNavMenu:hover .MenuButton,
+.MillenniumWindow_MainSteamWindow .AccountMenu:hover,
+.MillenniumWindow_MainSteamWindow .AccountMenu:hover * {
+    color: var(--wms-border-hover) !important;
+}
+/* controles de ventana en violeta */
+.MillenniumWindow_MainSteamWindow .title-area-icon {
+    color: var(--wms-border-hover) !important;
+    background: transparent !important;
+}
+.MillenniumWindow_MainSteamWindow .title-area-icon:hover {
+    color: var(--wms-text) !important;
+    background: transparent !important;
+}
+.MillenniumWindow_MainSteamWindow .title-area-icon svg,
+.MillenniumWindow_MainSteamWindow .title-area-icon svg * {
+    stroke: currentColor !important;
+}
+/* lista lateral: instalados en violeta, no instalados en violeta apagado */
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Installed,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Installed * {
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Uninstalled,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Uninstalled * {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Installed:hover,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Installed:hover *,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Uninstalled:hover,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Uninstalled:hover *,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Selected,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Selected * {
+    color: var(--wms-text) !important;
+}
+/* la fila seleccionada/hover no debe quedar tapada por la siguiente (borde inferior cortado) */
+.MillenniumWindow_MainSteamWindow .GameListEntryContainer {
+    position: relative;
+}
+.MillenniumWindow_MainSteamWindow .GameListEntryContainer:hover,
+.MillenniumWindow_MainSteamWindow .GameListEntryContainer:has(.Selected) {
+    z-index: 3 !important;
+}
+/* cabeceras de categoria con el mismo fondo que la lista */
+.MillenniumWindow_MainSteamWindow .CollapseIconParent,
+.MillenniumWindow_MainSteamWindow .CollapseIconParent * {
+    background: var(--wms-bg) !important;
+    background-image: none !important;
+}
+/* "Sin categoria": sin recuadro y con el fondo general */
+.MillenniumWindow_MainSteamWindow .ShowcaseHeader .DialogDropDown:not(.SortingDropDown .DialogDropDown) {
+    outline: none !important;
+    background: var(--wms-bg) !important;
+    background-color: var(--wms-bg) !important;
+}
+/* Novedades: chip con el nombre del juego */
+.MillenniumWindow_MainSteamWindow .GameIconAndName {
+    background: var(--wms-bg) !important;
+    background-color: var(--wms-bg) !important;
+    display: flex !important;
+    align-items: center !important;
+}
+.MillenniumWindow_MainSteamWindow .GameIconAndName .GameName {
+    display: flex !important;
+    align-items: center !important;
+    height: 100% !important;
+    line-height: 1 !important;
+}
+/* boton de anuncios (megafono): relleno violeta */
+.MillenniumWindow_MainSteamWindow .AnnouncementsButton,
+.MillenniumWindow_MainSteamWindow .AnnouncementsButton.Active {
+    background: var(--wms-border) !important;
+    background-color: var(--wms-border) !important;
+}
+/* logo de Steam translucido dentro de "Pagina principal" */
+.MillenniumWindow_MainSteamWindow .HomeBox .Bar .Icon {
+    display: none !important;
+}
+/* boton DESPLAZARSE AL PRINCIPIO: solo en el area de contenido, sin borde inferior, texto centrado */
+.MillenniumWindow_MainSteamWindow .ScrollToTopButton {
+    position: relative !important;
+    margin-left: 258px !important;
+    width: calc(100% - 258px) !important;
+    min-height: 28px !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 2px solid var(--wms-border) !important;
+    border-bottom: none !important;
+    border-radius: 0 !important;
+    background: var(--wms-bg-raised) !important;
+}
+.MillenniumWindow_MainSteamWindow .ScrollToTopButton > div {
+    line-height: 1 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+}
+.MillenniumWindow_MainSteamWindow .ScrollToTopButton:hover {
+    border-color: var(--wms-border-hover) !important;
+}
+
+/* menus desplegables: el contorno va por encima para que el hover no lo corte */
+.MillenniumWindow_ContextMenu .contextMenu,
+.MillenniumWindow_ContextMenu .MenuPopup {
+    outline: none !important;
+}
+.MillenniumWindow_ContextMenu .MenuPopup {
+    position: relative !important;
+}
+.MillenniumWindow_ContextMenu .MenuPopup::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 2px solid var(--wms-border);
+    box-sizing: border-box;
+    pointer-events: none;
+    z-index: 100;
+}
+
+/* ===== Pagina DESCARGAS completa ===== */
+.MillenniumWindow_MainSteamWindow .DownloadsPage {
+    background: var(--wms-bg) !important;
+    background-image: none !important;
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Section.Active,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Section.Empty.Active {
+    background: var(--wms-bg-panel) !important;
+    background-image: none !important;
+    border-bottom: 2px solid var(--wms-border) !important;
+    box-sizing: border-box !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .HeroAndLogo {
+    background-image: linear-gradient(to right, var(--wms-gradient) 0%, var(--wms-border) 100%) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .LegendBox.Network,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .LegendBox.Network svg {
+    color: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .LegendBox.Disk {
+    background-color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .DownloadGraph svg [class*="Network"],
+.MillenniumWindow_MainSteamWindow .DownloadsPage .DownloadGraph svg [class*="network"] {
+    stroke: var(--wms-border) !important;
+    fill: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .DownloadGraph svg [class*="Disk"],
+.MillenniumWindow_MainSteamWindow .DownloadsPage .DownloadGraph svg [class*="disk"] {
+    stroke: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Figure {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .LegendText,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .AutoUpdateHours,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .EmptyTransfers .Text {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Section .Title {
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .SectionList,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Section {
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .SettingsButton {
+    background: var(--wms-bg-raised) !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+}
+/* megafono: icono claro sobre el violeta */
+.MillenniumWindow_MainSteamWindow .AnnouncementsButton,
+.MillenniumWindow_MainSteamWindow .AnnouncementsButton svg,
+.MillenniumWindow_MainSteamWindow .AnnouncementsButton svg * {
+    color: var(--wms-text) !important;
+    fill: var(--wms-text) !important;
+}
+
+/* menu superior (Steam Ver Amigos Juegos Ayuda): texto en reposo dentro de la paleta */
+.MillenniumWindow_MainSteamWindow .RootMenuButton,
+.MillenniumWindow_MainSteamWindow .RootMenuButton * {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .RootMenuButton:hover,
+.MillenniumWindow_MainSteamWindow .RootMenuButton:hover *,
+.MillenniumWindow_MainSteamWindow .RootMenuButton.MenuOpen,
+.MillenniumWindow_MainSteamWindow .RootMenuButton.MenuOpen * {
+    color: var(--wms-border-hover) !important;
+}
+
+/* iconos de la esquina superior derecha (VR, modo gamepad) */
+.MillenniumWindow_MainSteamWindow .TitleBarControls .Button,
+.MillenniumWindow_MainSteamWindow .TitleBarControls .Button svg,
+.MillenniumWindow_MainSteamWindow .TitleBarControls .Button path {
+    color: var(--wms-border-hover) !important;
+    fill: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .TitleBarControls .Button:hover,
+.MillenniumWindow_MainSteamWindow .TitleBarControls .Button:hover path {
+    color: var(--wms-text) !important;
+    fill: var(--wms-text) !important;
+}
+
+/* ===== Descargas: descarga activa ===== */
+.MillenniumWindow_MainSteamWindow .DownloadsPage .HeroGradient {
+    background-image: linear-gradient(to right, rgba(0,0,0,0) 15%, var(--wms-bg-panel) 100%) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .GraphBarWrapper {
+    color: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .GraphBar.GraphBarDownload {
+    fill: var(--wms-border) !important;
+    fill-opacity: 0.6;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .GraphLine {
+    stroke: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .DiskPoint {
+    stroke: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .ProgressBars,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .ProgressBars .Status {
+    background: transparent !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .ProgressBar {
+    background: var(--wms-bg) !important;
+    border: 1px solid var(--wms-border-dim) !important;
+    border-radius: 0 !important;
+    box-sizing: border-box !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .ProgressBar > div {
+    background: var(--wms-border) !important;
+    background-image: none !important;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .ProgressBar.Disk > div {
+    background: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Stat,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .ProgressDetails,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Value.Denominator {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Value.InProgress {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .DragHandle,
+.MillenniumWindow_MainSteamWindow .DownloadsPage .DragHandle path {
+    color: var(--wms-text-dim) !important;
+    fill: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Buttons .DialogButton {
+    background: var(--wms-bg-raised) !important;
+    background-image: none !important;
+    outline: 2px solid var(--wms-border) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .Buttons .DialogButton:hover {
+    outline-color: var(--wms-border-hover) !important;
+}
+/* barra inferior: progreso de descarga */
+.MillenniumWindow_MainSteamWindow .BottomBar .ProgressBar {
+    background: var(--wms-bg-raised) !important;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .BottomBar .ProgressBar > div,
+.MillenniumWindow_MainSteamWindow .BottomBar .ProgressBar::before,
+.MillenniumWindow_MainSteamWindow .BottomBar .ProgressBar::after {
+    background: var(--wms-border) !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .BottomBar .Status {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .BottomBar .Status.Percentage {
+    color: var(--wms-border-hover) !important;
+}
+
+/* ===== Biblioteca: juego descargando / actualizando ===== */
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Updating,
+.MillenniumWindow_MainSteamWindow .LeftListSizableContainer .Container.Updating *,
+.MillenniumWindow_MainSteamWindow .DownloadProgress {
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .AppIconDownloading svg circle,
+.MillenniumWindow_MainSteamWindow .DownloadProgressSVG circle {
+    stroke: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .UninstalledBar.BarDownloading,
+.MillenniumWindow_MainSteamWindow .UninstalledBar.BarDownloading > div {
+    background-color: var(--wms-border) !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .BottomBar .StatusLine,
+.MillenniumWindow_MainSteamWindow .BottomBar .StatusLine .Status {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .BottomBar .StatusLine .Status.Percentage {
+    color: var(--wms-border-hover) !important;
+}
+
+/* ===== Dialogo Instalar y restos de pagina de juego ===== */
+.MillenniumWindow_MainSteamWindow ::selection {
+    background-color: var(--wms-border) !important;
+    color: #fff !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition div:has(+ .DialogContent) {
+    background: var(--wms-border) !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition .DialogContent {
+    background-image: none !important;
+    background-color: var(--wms-bg-panel) !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition .FolderOption {
+    background: var(--wms-bg-raised) !important;
+    background-image: none !important;
+    color: var(--wms-text) !important;
+    outline: 2px solid var(--wms-border-dim) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition .FolderOption:hover {
+    outline-color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition .FolderOption.Active {
+    outline-color: var(--wms-border) !important;
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition .FolderOption.Active * {
+    color: var(--wms-border-hover) !important;
+    fill: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition .DialogButton.Primary,
+.MillenniumWindow_MainSteamWindow .DialogButton.Primary {
+    background: var(--wms-border) !important;
+    background-image: none !important;
+    outline: 2px solid var(--wms-border-hover) !important;
+    outline-offset: -2px;
+    border-radius: 0 !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogButton.Primary:hover {
+    background: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .DialogCheckbox svg,
+.MillenniumWindow_MainSteamWindow .DialogCheckbox svg * {
+    color: var(--wms-border-hover) !important;
+    stroke: var(--wms-border-hover) !important;
+    fill: none !important;
+}
+.MillenniumWindow_MainSteamWindow .AppsToInstall,
+.MillenniumWindow_MainSteamWindow .AppToInstall {
+    border-color: var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .PlayButton .SVGIcon_Download,
+.MillenniumWindow_MainSteamWindow .PlayButton .SVGIcon_Download * {
+    color: var(--wms-text) !important;
+    fill: var(--wms-text) !important;
+}
+/* eventos destacados, logros y textos de pagina de juego */
+.MillenniumWindow_MainSteamWindow .PartnerEventFeaturedHeader {
+    background-image: linear-gradient(to right, var(--wms-border) 0%, rgba(138,111,212,0.25) 18%, rgba(0,0,0,0) 100%) !important;
+}
+.MillenniumWindow_MainSteamWindow .Width.Height.FlexShrink {
+    border-color: var(--wms-border-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .ArtItem .BottomSection,
+.MillenniumWindow_MainSteamWindow .ChildItem .BottomSection {
+    color: var(--wms-text) !important;
+}
+.MillenniumWindow_MainSteamWindow .ArtItem .DescriptionRow {
+    color: var(--wms-text-dim) !important;
+}
+.MillenniumWindow_MainSteamWindow .Guide .GuideTitle {
+    color: var(--wms-border-hover) !important;
+}
+.MillenniumWindow_MainSteamWindow .Reactions svg path {
+    fill: var(--wms-border) !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition_TopBar {
+    background: var(--wms-border) !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition_Dismiss,
+.MillenniumWindow_MainSteamWindow .ModalPosition_Dismiss .closeButton {
+    background: transparent !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .ModalPosition_Dismiss .closeButton line {
+    stroke: var(--wms-border-hover) !important;
+}
+
+/* Descargas: desvanecido del encabezado continuo (sin corte violeta) */
+.MillenniumWindow_MainSteamWindow .DownloadsPage .HeroAndLogo:not(.Empty) {
+    background: transparent !important;
+    background-image: none !important;
+}
+.MillenniumWindow_MainSteamWindow .DownloadsPage .HeroGradient {
+    background-image: linear-gradient(to right, rgba(20,20,32,0) 0%, rgba(20,20,32,0.55) 55%, var(--wms-bg-panel) 100%) !important;
+}
+
+/* ===== Configuraciones de Steam (ventana Settings) ===== */
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) { --wms-set-bg: var(--wms-bg); }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PageListColumn.Panel { background: var(--wms-bg-panel) !important; border-right: 2px solid var(--wms-border) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_Title { color: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageListItem { color: var(--wms-text-dim) !important; background: transparent !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageListItem:hover { color: var(--wms-text) !important; background: var(--wms-bg-raised) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageListItem.Active { color: var(--wms-border-hover) !important; background: var(--wms-bg-raised) !important; outline: 2px solid var(--wms-border); outline-offset: -2px; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageListItem svg, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageListItem svg * { fill: currentColor; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageList hr, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageList .Separator { border-color: var(--wms-border-dim) !important; background: var(--wms-border-dim) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Panel { background-image: none !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PageListColumn.Panel { background-color: var(--wms-bg-panel) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogContent { background: var(--wms-bg) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogHeader { color: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .ParentalButton.FatButton,
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Field.StandardPadding.Background.Panel { background: var(--wms-bg-panel) !important; border: 2px solid var(--wms-border-dim) !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .ParentalButton.FatButton:hover { border-color: var(--wms-border-hover) !important; background: var(--wms-bg-raised) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogButton.Secondary { background: var(--wms-bg-raised) !important; color: var(--wms-text) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogButton.Secondary:hover { border-color: var(--wms-border-hover) !important; color: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .EntryLabel, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Label { color: var(--wms-text) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .EntryValue, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Details, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .gameName { color: var(--wms-text-dim) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .playerName, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Highlight { color: var(--wms-text) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .avatar { border-color: var(--wms-border) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .title-area-highlight { background: none !important; background-image: none !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .ModalPosition_TopBar { background: var(--wms-border) !important; background-image: none !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .SVGIcon_Button svg *, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .SVGIcon_X_Line, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .SVGIcon_Button * { stroke: var(--wms-text-dim); }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .SVGIcon_Button:hover * { stroke: var(--wms-border-hover); }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Toggle .ToggleRail { background: var(--wms-bg-raised) !important; border: 2px solid var(--wms-border-dim); box-sizing: border-box; border-radius: 0 !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Toggle.On .ToggleRail { background: var(--wms-gradient) !important; border-color: var(--wms-border) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .SVGIcon_X_Line line, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) svg.SVGIcon_Button line { stroke: var(--wms-text-dim) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .RadioButton.Active { background: var(--wms-gradient) !important; background-image: none !important; border-color: var(--wms-border) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Toggle .ToggleRail::before { background: var(--wms-border) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Toggle .ToggleSwitch { background: var(--wms-text) !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDown { background: var(--wms-bg-raised) !important; color: var(--wms-text) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDown:hover, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDown:focus { border-color: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDown svg, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDown svg * { fill: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DriveName, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .AppUsageValue, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DropdownOptionCtn { color: var(--wms-text-dim) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DriveUsageBar.DriveUsageGames, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DriveUsageDot.DriveUsageGames { background-color: var(--wms-border) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .AppHeader .Rule { background-color: var(--wms-border-dim) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .LibraryItemBoxShine, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .AppBodyPortrait { background-image: none !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) a, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .FieldDescription a { color: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Pip { background-color: var(--wms-text-dim) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .Pip.ActivePip { background-color: var(--wms-border) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .RecordingModeOption { background: var(--wms-bg-panel) !important; border: 2px solid var(--wms-border-dim) !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .RecordingModeOption.Active, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .RecordingModeOption:hover { border-color: var(--wms-border) !important; background: var(--wms-bg-raised) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_Title { font-size: 17px !important; letter-spacing: 0 !important; overflow-wrap: normal !important; word-break: normal !important; }
+
+/* ===== Visor de evento / noticia ===== */
+.MillenniumWindow_MainSteamWindow .EventType, .MillenniumWindow_MainSteamWindow .EventDetailsBody a, .MillenniumWindow_MainSteamWindow .EventDetailsBody a.Link { color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .VoteCount, .MillenniumWindow_MainSteamWindow .DiscussionCount { color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .VoteUpStaticIcon, .MillenniumWindow_MainSteamWindow .VoteUpStaticIcon *, .MillenniumWindow_MainSteamWindow .DiscussionCount svg, .MillenniumWindow_MainSteamWindow .DiscussionCount svg *, .MillenniumWindow_MainSteamWindow .Reactions path { fill: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .InnerContainer { background: var(--wms-bg-panel) !important; }
+.MillenniumWindow_MainSteamWindow .DiscussionButton { background: var(--wms-bg-raised) !important; color: var(--wms-text) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; box-sizing: border-box; }
+.MillenniumWindow_MainSteamWindow .DiscussionButton:hover { border-color: var(--wms-border-hover) !important; color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .DiscussionButton svg, .MillenniumWindow_MainSteamWindow .DiscussionButton svg * { fill: currentColor; }
+.MillenniumWindow_MainSteamWindow .ShareContainer, .MillenniumWindow_MainSteamWindow .DiscussContainer a.Focusable { background: var(--wms-bg-panel) !important; border: none !important; }
+
+/* ===== Pagina de logros ===== */
+.MillenniumWindow_MainSteamWindow .GamepadPage.Flexed.OverflowHidden.Panel { background: var(--wms-bg) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Blur { background-image: linear-gradient(rgba(10,10,18,0), var(--wms-bg)) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .p-4.FlexGrow.Box.Reset, .MillenniumWindow_MainSteamWindow .GamepadPage .px-4.py-4.TextAlign.Direction { background: var(--wms-bg-panel) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Height.Radius-lg.Background.Overflow { background: var(--wms-bg) !important; border-radius: 0 !important; border: 1px solid var(--wms-border-dim); }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Unlocked { background: var(--wms-gradient) !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .ControlBox { background: var(--wms-bg-raised) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; color: var(--wms-text) !important; box-sizing: border-box; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .ControlBox:hover { border-color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Track { background: var(--wms-bg-raised) !important; border: 2px solid var(--wms-border-dim); box-sizing: border-box; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Track[class*="On"], .MillenniumWindow_MainSteamWindow .GamepadPage [class*="On"] > .Track, .MillenniumWindow_MainSteamWindow .GamepadPage [class*="Checked"] .Track { background: var(--wms-gradient) !important; border-color: var(--wms-border) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Handle { background: var(--wms-text) !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage a.TextLink { color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Track::before { background: var(--wms-border) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Checkbox { color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Checkbox * { border-color: var(--wms-border) !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Radius-sm.Background { background: var(--wms-bg-raised) !important; border: 1px solid var(--wms-border); border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Radius-sm.Background > div { background: transparent !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .AchievementProgressBar { background: var(--wms-bg) !important; border-radius: 0 !important; border: 1px solid var(--wms-border-dim); }
+.MillenniumWindow_MainSteamWindow .GamepadPage .AchievementProgressBar::after { background: var(--wms-border) !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage input.TextEntry, .MillenniumWindow_MainSteamWindow .GamepadPage input.TextEntry:focus { outline: none !important; background: transparent !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Track::before, .MillenniumWindow_MainSteamWindow .GamepadPage .Track::after, .MillenniumWindow_MainSteamWindow .GamepadPage .Track, .MillenniumWindow_MainSteamWindow .GamepadPage .Handle { border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .GamepadPage .Root:has(> .Track) { border-radius: 0 !important; background: transparent !important; }
+
+/* ===== Cabecera (hero) de la pagina de juego: el fondo del contenedor la tapaba ===== */
+.MillenniumWindow_MainSteamWindow .AppDetailsMain .Body.ScrollContainer.Glassy .InnerContainer.Panel,
+.MillenniumWindow_MainSteamWindow .AppDetailsMain .InnerContainer.Panel { background: transparent !important; background-color: transparent !important; }
+
+/* ===== Propiedades de juego (extras) ===== */
+:is(.MillenniumWindow_GameProperties) input.DialogInput, :is(.MillenniumWindow_GameProperties) textarea.DialogInput, :is(.MillenniumWindow_GameProperties) .DialogInput { background: var(--wms-bg-panel) !important; color: var(--wms-text) !important; border: 2px solid var(--wms-border-dim) !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_GameProperties) .DialogInput:focus { border-color: var(--wms-border-hover) !important; outline: none !important; }
+:is(.MillenniumWindow_GameProperties) .SectionTopLine { border-color: var(--wms-border-dim) !important; background: transparent !important; }
+:is(.MillenniumWindow_GameProperties) .Detail { color: var(--wms-text-dim) !important; }
+:is(.MillenniumWindow_GameProperties) .FieldLabel { color: var(--wms-text) !important; }
+:is(.MillenniumWindow_GameProperties) .NoBottomGap.Field.Background.Panel { background: var(--wms-bg-panel) !important; border: 2px solid var(--wms-border-dim) !important; border-radius: 0 !important; }
+:is(.MillenniumWindow_GameProperties) .BetaHeaderRow { background: var(--wms-bg-raised) !important; color: var(--wms-border-hover) !important; border-bottom: 2px solid var(--wms-border) !important; }
+:is(.MillenniumWindow_GameProperties) .BetasTable { border: 2px solid var(--wms-border-dim) !important; background: var(--wms-bg) !important; }
+:is(.MillenniumWindow_GameProperties) .BetaRow.OddRow { background: var(--wms-bg-panel) !important; }
+:is(.MillenniumWindow_GameProperties) .BetaRow.EvenRow { background: var(--wms-bg) !important; }
+:is(.MillenniumWindow_GameProperties) .BetaRow.Selected { background: var(--wms-bg-raised) !important; color: var(--wms-text) !important; }
+:is(.MillenniumWindow_GameProperties) .BetaRow.Selected .BetaRadioButton { border-left-color: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_GameProperties) .BetaRow input[type="radio"], :is(.MillenniumWindow_GameProperties) input[type="radio"], :is(.MillenniumWindow_GameProperties) input[type="checkbox"] { accent-color: var(--wms-border); }
+:is(.MillenniumWindow_GameProperties) .NoBottomGap.Field.Background.Panel { border: none !important; outline: none !important; background: var(--wms-bg-panel) !important; }
+:is(.MillenniumWindow_GameProperties) .Field .DialogDropDown, :is(.MillenniumWindow_GameProperties) .DialogDropDown { border: none !important; outline: none !important; background: var(--wms-bg-raised) !important; box-shadow: none !important; }
+:is(.MillenniumWindow_GameProperties) .DialogDropDown:hover, :is(.MillenniumWindow_GameProperties) .DialogDropDown:focus { background: var(--wms-bg-raised) !important; border: none !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDownMenu { background: var(--wms-bg-panel) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; box-shadow: none !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDownMenu > *, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDownMenu .DropDownLabelContainer { background: transparent !important; color: var(--wms-text) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDownMenu > *:hover, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDownMenu .Focused, :is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .DialogDropDownMenu .gpfocus { background: var(--wms-bg-raised) !important; color: var(--wms-border-hover) !important; }
+:is(.MillenniumWindow_GameProperties) .Field.NoBottomGap.Background.Panel { border: none !important; outline: none !important; background: var(--wms-bg-panel) !important; }
+:is(.MillenniumWindow_GameProperties) .Field .DialogDropDown, :is(.MillenniumWindow_GameProperties) .DialogDropDown, :is(.MillenniumWindow_GameProperties) .DialogDropDown:hover, :is(.MillenniumWindow_GameProperties) .DialogDropDown:focus { background: var(--wms-bg) !important; border: none !important; }
+:is(.MillenniumWindow_GameProperties) .Field.StandardPadding.Background.Panel, :is(.MillenniumWindow_GameProperties) .Field.NoBottomGap.Background.Panel { background: var(--wms-bg) !important; }
+:is(.MillenniumWindow_Settings,.MillenniumWindow_GameProperties) .PagedSettingsDialog_PageListItem.Active { outline: none !important; box-shadow: inset 2px 0 0 var(--wms-border), inset 0 2px 0 var(--wms-border), inset 0 -2px 0 var(--wms-border) !important; }
+
+/* Pestana activa de la barra superior: el texto baja y se apoya en la linea violeta */
+.MillenniumWindow_MainSteamWindow .SuperNavMenu.Selected .MenuButton { position: relative; top: 11px; }
+.MillenniumWindow_MainSteamWindow .SuperNavMenu.Selected { clip-path: inset(3px 0 0 0); }
+
+/* ===== Filtros de la biblioteca ===== */
+.MillenniumWindow_MainSteamWindow .FilterTag, .MillenniumWindow_MainSteamWindow .SearchFilterInput .FilterTag { background-color: var(--wms-gradient) !important; color: var(--wms-text) !important; border: 1px solid var(--wms-border) !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .tool-tip-source.Extended > .Active, .MillenniumWindow_MainSteamWindow .Extended .Active { background-color: var(--wms-gradient) !important; background-image: none !important; color: var(--wms-text) !important; }
+.MillenniumWindow_MainSteamWindow .Extended .Active svg, .MillenniumWindow_MainSteamWindow .Extended .Active svg * { fill: var(--wms-text) !important; }
+.MillenniumWindow_MainSteamWindow .ModalPosition .Checkbox.Panel, .MillenniumWindow_MainSteamWindow .Checkbox.Panel._DialogLayout { background: transparent !important; border: 1px solid transparent !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .Checkbox.Panel:hover { border-color: transparent !important; background: transparent !important; }
+.MillenniumWindow_MainSteamWindow .DialogCheckbox { background: var(--wms-bg) !important; border: 2px solid var(--wms-border-dim) !important; border-radius: 0 !important; box-sizing: border-box; }
+.MillenniumWindow_MainSteamWindow .DialogCheckbox.Active { border-color: var(--wms-border) !important; background: var(--wms-bg) !important; }
+.MillenniumWindow_MainSteamWindow .DialogCheckbox svg, .MillenniumWindow_MainSteamWindow .DialogCheckbox svg * { fill: var(--wms-border-hover) !important; color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .FilterBucket, .MillenniumWindow_MainSteamWindow .FilterBucket.Panel { border: none !important; border-bottom: none !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .DialogCheckbox { position: relative; overflow: hidden; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .DialogCheckbox svg { position: absolute !important; left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }
+.MillenniumWindow_MainSteamWindow .DialogCheckbox svg path { fill: var(--wms-border-hover) !important; stroke: var(--wms-border-hover) !important; filter: none !important; }
+.MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown, .MillenniumWindow_MainSteamWindow .FilterBucket button.DialogDropDown { background: var(--wms-bg) !important; border: none !important; outline: none !important; box-shadow: none !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:hover, .MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:focus { background: var(--wms-bg-raised) !important; }
+.MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown svg, .MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown svg * { fill: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .DialogDropDownMenu { background: var(--wms-bg-panel) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .DialogDropDownMenu * { color: var(--wms-text) !important; }
+.MillenniumWindow_MainSteamWindow .DialogDropDownMenu > *:hover, .MillenniumWindow_MainSteamWindow .DialogDropDownMenu .Focused { background: var(--wms-bg-raised) !important; }
+.MillenniumWindow_MainSteamWindow .DialogDropDownMenu > *:hover * { color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown, .MillenniumWindow_MainSteamWindow .FilterBucket button.DialogDropDown { border: 2px solid var(--wms-border) !important; }
+.MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:hover, .MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:focus { border-color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .DropDownItems, .MillenniumWindow_MainSteamWindow button.DropDownItems { background: transparent !important; color: var(--wms-text) !important; }
+.MillenniumWindow_MainSteamWindow .DropDownItems:hover, .MillenniumWindow_MainSteamWindow .DropDownItems:focus, .MillenniumWindow_MainSteamWindow .DropDownItems:active, .MillenniumWindow_MainSteamWindow .DropDownItems.gpfocus, .MillenniumWindow_MainSteamWindow button.DropDownItems:hover { background: var(--wms-bg-raised) !important; color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .DropDownItems:hover *, .MillenniumWindow_MainSteamWindow .DropDownItems:focus * { color: var(--wms-border-hover) !important; fill: var(--wms-border-hover) !important; }
+
+.MillenniumWindow_MainSteamWindow .Visible::before { background: var(--wms-bg-raised) !important; }
+.MillenniumWindow_MainSteamWindow .ContainerHide .tool-tip-source > .Active, .MillenniumWindow_MainSteamWindow .ContainerHide .Active { background-color: var(--wms-gradient) !important; background-image: none !important; color: var(--wms-text) !important; }
+.MillenniumWindow_MainSteamWindow .ContainerHide .Active svg, .MillenniumWindow_MainSteamWindow .ContainerHide .Active svg * { fill: var(--wms-text) !important; }
+
+/* ===== Tooltips (descripciones al pasar el cursor) ===== */
+.toolTipContent, [class*="toolTipContent"], [class*="ToolTipContent"], [class*="tooltip" i]:not(.tool-tip-source) { background: var(--wms-bg-panel) !important; background-image: none !important; color: var(--wms-text) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; box-shadow: none !important; }
+.toolTipContent *, [class*="toolTipContent"] * { color: var(--wms-text) !important; }
+.MillenniumWindow_MainSteamWindow .TextToolTip { background: var(--wms-bg-panel) !important; background-image: none !important; color: var(--wms-text) !important; border: 2px solid var(--wms-border) !important; border-radius: 0 !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .TextToolTip * { color: var(--wms-text) !important; background: transparent !important; }
+.MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:hover, .MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:focus, .MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:focus-within, .MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown:active, .MillenniumWindow_MainSteamWindow .FilterBucket .DialogDropDown.gpfocus { background: var(--wms-bg) !important; border-color: var(--wms-border) !important; }
+/* Panel de filtros: borde violeta fino continuo (panel + conector), enlazado con el divisor lateral */
+.MillenniumWindow_MainSteamWindow .Visible > div:has(> .Container > .DialogHeader) { border-top: 1px solid var(--wms-border) !important; border-right: 1px solid var(--wms-border) !important; border-bottom: 1px solid var(--wms-border) !important; border-left: none !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .Visible::before { background: var(--wms-bg-raised) !important; box-shadow: inset 0 1px 0 var(--wms-border), inset 0 -1px 0 var(--wms-border) !important; }
+
+/* Filtros: conector mas chico; boton = color del panel cuando esta abierto */
+.MillenniumWindow_MainSteamWindow .Visible::before { width: 12px !important; }
+.MillenniumWindow_MainSteamWindow .Visible > div:has(> .Container > .DialogHeader) { border-radius: 0 !important; }
+/* Boton de filtros: con el panel abierto toma el color del panel; cerrado vuelve a violeta */
+.MillenniumWindow_MainSteamWindow .ContainerHide .Extended > .tool-tip-source > .Active, .MillenniumWindow_MainSteamWindow .ContainerHide .Extended .Active { background-color: var(--wms-bg-raised) !important; background-image: none !important; }
+.MillenniumWindow_MainSteamWindow .ContainerHide .Extended { outline: 1px solid var(--wms-border) !important; outline-offset: -1px !important; }
+
+/* Boton de filtros abierto: sin cambio de color en hover/foco */
+.MillenniumWindow_MainSteamWindow .ContainerHide .Extended > .tool-tip-source > .Active:is(:hover,:focus,:focus-within,:active,.gpfocus), .MillenniumWindow_MainSteamWindow .ContainerHide .Extended .Active:is(:hover,:focus,:focus-within,:active,.gpfocus), .MillenniumWindow_MainSteamWindow .ContainerHide .Extended:is(:hover,:focus,:active,.gpfocus) > .Active { background-color: var(--wms-bg-raised) !important; background-image: none !important; filter: none !important; }
+.MillenniumWindow_MainSteamWindow .ContainerHide .Extended:is(:hover,:focus-within,:active,.gpfocus) { outline: 1px solid var(--wms-border) !important; outline-offset: -1px !important; }
+
+/* X para quitar filtro activo */
+.MillenniumWindow_MainSteamWindow .FilterTag svg, .MillenniumWindow_MainSteamWindow .FilterTag .SVGIcon_X_Line { opacity: 1 !important; }
+.MillenniumWindow_MainSteamWindow .FilterTag svg line, .MillenniumWindow_MainSteamWindow .FilterTag .SVGIcon_X_Line line { stroke: var(--wms-text) !important; opacity: 1 !important; }
+.MillenniumWindow_MainSteamWindow .FilterTag:hover svg line { stroke: #fff !important; }
+
+/* Desplegable Juegos y Software: sin lineas */
+.MillenniumWindow_MainSteamWindow .contextMenu.DropDown .Checkbox.Panel, .MillenniumWindow_MainSteamWindow .contextMenu.DropDown .Checkbox.Panel:hover, .MillenniumWindow_MainSteamWindow .contextMenu.DropDown .Checkbox.Panel:focus, .MillenniumWindow_MainSteamWindow .contextMenu.DropDown .Checkbox.Panel.gpfocus { outline: none !important; border-color: transparent !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .contextMenu.DropDown .Rule { display: none !important; }
+
+/* Linea fina bajo la barra superior: a todo lo largo */
+.MillenniumWindow_MainSteamWindow .URLBarReplacement { box-shadow: inset 0 -1px 0 var(--wms-border-dim) !important; }
+.MillenniumWindow_MainSteamWindow .AppDetailsMain { border-top: 1px solid transparent !important; }
+
+/* Pagina principal + 4 cuadrados: un poco mas abajo */
+.MillenniumWindow_MainSteamWindow .GameListHomeAndSearch { padding-top: 14px !important; }
+
+/* ===== COLECCIONES (Tus colecciones) ===== */
+.MillenniumWindow_MainSteamWindow .AppDetailsMain .Body.ScrollContainer { background-image: none !important; background-color: var(--wms-bg) !important; }
+.MillenniumWindow_MainSteamWindow .Header .Label, .MillenniumWindow_MainSteamWindow .Header { color: var(--wms-text) !important; }
+.MillenniumWindow_MainSteamWindow .Header .Rule { background: var(--wms-border-dim) !important; background-image: none !important; }
+.MillenniumWindow_MainSteamWindow .MoreInfoIcon { background-color: var(--wms-border-dim) !important; color: var(--wms-text) !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow .Collection.Focusable, .MillenniumWindow_MainSteamWindow .Collection.NewCollection { background-color: var(--wms-bg-raised) !important; background-image: none !important; border: 2px solid var(--wms-border-dim) !important; border-radius: 0 !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .Collection.Focusable:hover, .MillenniumWindow_MainSteamWindow .Collection.Focusable.gpfocus, .MillenniumWindow_MainSteamWindow .Collection.Focusable:focus { border-color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow .Collection .CapsuleImage { border-radius: 0 !important; border: none !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow .Collection .CollectionLabel, .MillenniumWindow_MainSteamWindow .Collection .CollectionLabel * { color: var(--wms-text) !important; text-shadow: none !important; }
+
+/* ===== RESENA EN LA BIBLIOTECA (Usaste este titulo durante X horas) ===== */
+.ReviewContainer, .ReviewContainer .Inner, .RatingContainer { background: var(--wms-bg-panel) !important; background-image: none !important; border-radius: 0 !important; }
+.RatingContainer { border: 1px solid var(--wms-border-dim) !important; }
+.RatingContainer .Playtime { color: var(--wms-border-hover) !important; }
+.RatingContainer .RecommendGame { color: var(--wms-text) !important; }
+.ReviewThumbButton { background: var(--wms-bg-raised) !important; background-image: none !important; border: 1px solid var(--wms-border-dim) !important; color: var(--wms-text) !important; border-radius: 0 !important; box-shadow: none !important; }
+.ReviewThumbButton span, .ReviewThumbButton svg { color: var(--wms-border-hover) !important; fill: currentColor; }
+.ReviewThumbButton:hover { background: var(--wms-gradient) !important; border-color: var(--wms-border) !important; }
+.ReviewThumbButton:hover span, .ReviewThumbButton:hover svg { color: #fff !important; }
+.ReviewContainer, .ReviewContainer .Inner { background: transparent !important; }
+
+/* ===== desplegable de estanterias + borde de fila seleccionada */
+/* desplegable de estanterias ("Sin categoria", orden...): el de Valve fija el fondo gris con !important y alta especificidad */
+.DesktopUI .DialogMenuPosition.DialogMenuPosition .DialogDropDownMenu._DialogInputContainer { background: var(--wms-bg-panel) !important; background-image: none !important; border: 1px solid var(--wms-border) !important; border-radius: 0 !important; box-shadow: 0 0 16px rgba(0,0,0,.7) !important; }
+.DialogDropDownMenu .DialogDropDownMenu_Item { background-color: transparent !important; color: var(--wms-text) !important; border-radius: 0 !important; }
+.DialogDropDownMenu .DialogDropDownMenu_Item:hover, .DialogDropDownMenu .DialogDropDownMenu_Item.Focused, .DialogDropDownMenu .DialogDropDownMenu_Item.gpfocus, .DialogDropDownMenu .DialogDropDownMenu_Item:focus { background-color: var(--wms-bg-raised) !important; color: var(--wms-border-hover) !important; }
+.DialogDropDownMenu .DialogDropDownMenu_Item:hover *, .DialogDropDownMenu .DialogDropDownMenu_Item.Focused * { color: var(--wms-border-hover) !important; }
+.DialogDropDownMenu [class*="Separator"], .DialogDropDownMenu hr, .DialogDropDownMenu [class*="Divider"] { background: var(--wms-border-dim) !important; border-color: var(--wms-border-dim) !important; opacity: 1 !important; }
+/* fila seleccionada de la lista lateral: la fila siguiente (position:absolute) le tapaba el borde inferior */
+.LeftListSizableContainer .Panel:has(.Container.Selected) { z-index: 5 !important; overflow: visible !important; }
