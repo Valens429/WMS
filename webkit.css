@@ -826,3 +826,20 @@ body:not(.profile_page) .detailBox { background-image: none !important; backgrou
 body:not(.profile_page) .guideTop .fileRatingDetails img { filter: hue-rotate(175deg) saturate(.8) brightness(1.15) !important; }
 body:not(.profile_page) .guideTop .general_btn { background-color: var(--wms-bg-raised,#1c1a28) !important; }
 body:not(.profile_page) .guideTop .general_btn:hover { background-color: #2e2450 !important; }
+
+body:not(.profile_page) .commentthread_entry_quotebox { border: 0 !important; background: transparent !important; }
+body:not(.profile_page) .commentthread_entry { background: transparent !important; }
+body:not(.profile_page) .commentthread_area,
+body:not(.profile_page) .commentthread_comments,
+body:not(.profile_page) .commentthread_footer,
+body:not(.profile_page) .commentthread_comment,
+body:not(.profile_page) .commentthread_paging { background: transparent !important; background-image: none !important; }
+body:not(.profile_page) .detailBox { background: transparent !important; background-image: none !important; }
+body:not(.profile_page) .commentthread_area,
+body:not(.profile_page) .rightDetailsBlock,
+body:not(.profile_page) .detailBox,
+body:not(.profile_page) .guide.subSections { background-color: var(--wms-bg-panel,#141420) !important; }
+
+body:not(.profile_page) .sidebar > .panel { background-image: none !important; background-color: var(--wms-bg-panel,#141420) !important; }
+body:not(.profile_page) .sidebar .rightDetailsBlock,
+body:not(.profile_page) .sidebar .detailBox { background: transparent !important; }
