@@ -2082,3 +2082,5 @@ html.MillenniumWindow_ContextMenu :is(.JFSzUCtMXFw-, .GreenEnvelopeMenu):not(.vi
 .MillenniumWindow_MainSteamWindow [role="switch"]:hover > :first-child,
 .MillenniumWindow_MainSteamWindow [role="switch"]:focus-visible > :first-child { border-color: var(--wms-border-hover) !important; }
 .MillenniumWindow_MainSteamWindow [role="switch"] > :first-child::before { border-radius: 0 !important; background-color: var(--wms-gradient) !important; }
+
+.MillenniumWindow_MainSteamWindow.MillenniumWindow_MainSteamWindow img[src*="/community_assets/images/items/"] { border: 0 !important; border-width: 0 !important; border-style: none !important; outline: 0 !important; }
