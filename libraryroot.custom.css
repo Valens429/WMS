@@ -2069,3 +2069,16 @@ html.MillenniumWindow_ContextMenu :is(.JFSzUCtMXFw-, .GreenEnvelopeMenu):not(.vi
 .MillenniumWindow_MainSteamWindow .JFSzUCtMXFw- { background: var(--wms-bg-panel) !important; border: 1px solid var(--wms-border) !important; border-radius: 0 !important; }
 .MillenniumWindow_MainSteamWindow .JFSzUCtMXFw- .contextMenuItem { background: transparent !important; color: var(--wms-text) !important; }
 .MillenniumWindow_MainSteamWindow .JFSzUCtMXFw- .contextMenuItem:is(:hover, .active, ._1Zkw8Hwe0PE-, :focus) { background: #2e2450 !important; color: #fff !important; box-shadow: inset 3px 0 0 var(--wms-border-hover) !important; }
+
+.MillenniumWindow_MainSteamWindow [role="switch"],
+.MillenniumWindow_MainSteamWindow [role="switch"] > :first-child { border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow [role="switch"] > :first-child { background-color: var(--wms-bg-raised) !important; border: 2px solid var(--wms-border-dim) !important; box-sizing: border-box !important; }
+.MillenniumWindow_MainSteamWindow [role="switch"][aria-checked="true"] > :first-child { background-color: var(--wms-gradient) !important; border-color: var(--wms-border) !important; }
+.MillenniumWindow_MainSteamWindow [role="switch"] > :last-child { background-color: var(--wms-text) !important; border-radius: 0 !important; }
+.MillenniumWindow_MainSteamWindow [role="switch"]:focus,
+.MillenniumWindow_MainSteamWindow [role="switch"]:focus-visible,
+.MillenniumWindow_MainSteamWindow [role="switch"].gpfocus,
+.MillenniumWindow_MainSteamWindow [role="switch"]:hover { outline: none !important; box-shadow: none !important; }
+.MillenniumWindow_MainSteamWindow [role="switch"]:hover > :first-child,
+.MillenniumWindow_MainSteamWindow [role="switch"]:focus-visible > :first-child { border-color: var(--wms-border-hover) !important; }
+.MillenniumWindow_MainSteamWindow [role="switch"] > :first-child::before { border-radius: 0 !important; background-color: var(--wms-gradient) !important; }
