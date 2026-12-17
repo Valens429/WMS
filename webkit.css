@@ -859,3 +859,5 @@ body:not(.profile_page) .badge_details_set_favorite .btn_grey_black:hover { back
 body:not(.profile_page) a.persona.online { color: var(--wms-border-hover,#b09aff) !important; }
 
 body:not(.profile_page) .badge_empty { border: 0 !important; background: transparent !important; }
+
+body:not(.profile_page) .badge_info { border: 0 !important; background: transparent !important; }
