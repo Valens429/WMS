@@ -725,3 +725,14 @@ body.inventory_page:not(.profile_page) .welcome_dismiss.close_button { filter: h
 body.inventory_page:not(.profile_page) :is(.btn_black, .btn_darkblue_white_innerfade, .btn_grey_black, .btn_medium) { background: var(--wms-bg-raised) !important; background-image: none !important; box-shadow: inset 0 0 0 1px var(--wms-border-dim) !important; color: var(--wms-text) !important; }
 body.inventory_page:not(.profile_page) :is(.btn_black, .btn_grey_black):hover { background: #2e2450 !important; box-shadow: inset 0 0 0 1px var(--wms-border) !important; }
 body.inventory_page:not(.profile_page) .ZHwuNyPjFYY-.Bj8vGJI7AGo- { border: 0 !important; }
+
+body.inventory_page:not(.profile_page) .alertbox_header :is(.leftcap, .rightcap) { background: none !important; display: none !important; }
+body.inventory_page:not(.profile_page) .alertbox_header .close_button { background-color: var(--wms-bg-raised) !important; box-shadow: inset 0 0 0 1px var(--wms-border) !important; filter: none !important; }
+body.inventory_page:not(.profile_page) .alertbox_header .close_button:hover { background-color: #2e2450 !important; }
+body.inventory_page:not(.profile_page) .ZHwuNyPjFYY-.Bj8vGJI7AGo- .sa-yPhXDpWI- { background: var(--wms-bg-panel) !important; background-color: var(--wms-bg-panel) !important; }
+
+body.inventory_page:not(.profile_page) .alertbox_header .close_button { background-image: none !important; background-color: var(--wms-bg-raised) !important; border: 1px solid var(--wms-border) !important; position: absolute; }
+body.inventory_page:not(.profile_page) .alertbox_header .close_button::before, body.inventory_page:not(.profile_page) .alertbox_header .close_button::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 2px; margin: -1px 0 0 -5px; background: var(--wms-border-hover); transform: rotate(45deg); }
+body.inventory_page:not(.profile_page) .alertbox_header .close_button::after { transform: rotate(-45deg); }
+body.inventory_page:not(.profile_page) .alertbox_content { border-color: var(--wms-border) !important; }
+body.inventory_page:not(.profile_page) .alertbox_scrollcontrol { filter: hue-rotate(170deg) saturate(.6); }
