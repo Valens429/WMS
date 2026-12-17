@@ -51,7 +51,7 @@ body:not(.profile_page) div.Panel.Focusable:has(> .Panel.Focusable form) + div {
 
 
 
-body:not(.profile_page) div.Panel.Focusable:has(> .Panel.Focusable form) :is(div,a,button,span):not(.O2jUvAs3OiU-, .O2jUvAs3OiU- *):hover, body:not(.profile_page) div.Panel.Focusable:has(> .Panel.Focusable form) :is(div,a,button):not(.O2jUvAs3OiU-, .O2jUvAs3OiU- *):focus { background-color: transparent !important; background-image: none !important; }
+body:not(.profile_page):not(.profile_edit_page) div.Panel.Focusable:has(> .Panel.Focusable form) :is(div,a,button,span):not(.O2jUvAs3OiU-, .O2jUvAs3OiU- *):hover, body:not(.profile_page):not(.profile_edit_page) div.Panel.Focusable:has(> .Panel.Focusable form) :is(div,a,button):not(.O2jUvAs3OiU-, .O2jUvAs3OiU- *):focus { background-color: transparent !important; background-image: none !important; }
 
 
 body:not(.profile_page) .WidgetHeaderCtn, body:not(.profile_page) .home_discounts_ctn .single_row, body:not(.profile_page) .four_pack_block, body:not(.profile_page) .creator_capsule_ctn .sale_capsule, body:not(.profile_page) a.sale_capsule, body:not(.profile_page) .carousel__slide .Panel.Focusable { background-image: none !important; }
@@ -800,3 +800,8 @@ body.profile_edit_page.flat_page:not(.profile_page) div.Panel.Focusable:has(> .P
 body.profile_edit_page :is(.customization_edit_area, .profile_showcase_selector, .profile_customization, .profile_customization_header, .showcase_content_bg) { background: transparent !important; background-color: transparent !important; box-shadow: none !important; }
 body.profile_edit_page.flat_page:not(.profile_page) div.Panel.Focusable:has(> .Panel.Focusable form) form { border: 0 !important; }
 body:not(.profile_page) div.community_tooltip { background: var(--wms-bg-raised, #1c1a28) !important; color: var(--wms-text, #d8d0f0) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; box-shadow: 0 4px 14px rgba(0,0,0,.6) !important; }
+
+body.profile_edit_page .showcase_slot .showcase_openslot_placeholder { background-color: rgba(10, 10, 18, .65) !important; }
+body.profile_edit_page .profile_customization_edit_icon.bluebox { background-color: var(--wms-gradient, #81399a) !important; box-shadow: 0 0 0 1px var(--wms-border-hover, #b09aff) !important; }
+body.profile_edit_page .showcase_slot.openslot { border-color: var(--wms-border-dim, #4a3d75) !important; }
+body.profile_edit_page .showcase_slot.openslot:hover { border-color: var(--wms-border-hover, #b09aff) !important; }
