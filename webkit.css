@@ -736,3 +736,25 @@ body.inventory_page:not(.profile_page) .alertbox_header .close_button::before, b
 body.inventory_page:not(.profile_page) .alertbox_header .close_button::after { transform: rotate(-45deg); }
 body.inventory_page:not(.profile_page) .alertbox_content { border-color: var(--wms-border) !important; }
 body.inventory_page:not(.profile_page) .alertbox_scrollcontrol { filter: hue-rotate(170deg) saturate(.6); }
+
+body:not(.profile_page) .market_header_bg, body:not(.profile_page) .market_header_bg #BG_top { background: linear-gradient(180deg, #2a2150 0%, #141420 100%) !important; background-image: linear-gradient(180deg, #2a2150 0%, #141420 100%) !important; }
+body:not(.profile_page) .market_header_logo { background-image: none !important; }
+body:not(.profile_page) .market_subtitle_text { color: var(--wms-border-hover) !important; }
+body:not(.profile_page) .market_header_bg .user_info { background: var(--wms-bg-raised) !important; border: 1px solid var(--wms-border-dim) !important; }
+body:not(.profile_page) div._6ogph74EeuE-.mMHE23-XFxU-.roMraLJYHfY- { opacity: .1 !important; }
+body:not(.profile_page) ul.dropdownvisible { background: var(--wms-bg-panel) !important; border: 1px solid var(--wms-border) !important; box-shadow: 0 8px 24px rgba(0,0,0,.6) !important; }
+body:not(.profile_page) ul.dropdownvisible li a { background: transparent !important; background-image: none !important; color: var(--wms-text) !important; }
+body:not(.profile_page) ul.dropdownvisible li a:is(:hover, .highlighted_selection, .active_selection) { background: #2e2450 !important; background-image: none !important; color: #fff !important; box-shadow: inset 3px 0 0 var(--wms-border-hover) !important; }
+
+body.profile_edit_page a.vTcFSSwtmjE-, body.profile_edit_page a.vTcFSSwtmjE-.Focusable { background-image: none !important; background-color: transparent !important; }
+body.profile_edit_page a.vTcFSSwtmjE-:hover { background-color: #2e2450 !important; box-shadow: inset 3px 0 0 var(--wms-border-hover) !important; color: #fff !important; }
+body.profile_edit_page a.vTcFSSwtmjE-.active { background-color: #241f36 !important; box-shadow: inset 3px 0 0 var(--wms-border-hover), inset 0 0 0 1px var(--wms-border) !important; color: #fff !important; }
+body.profile_edit_page a.mLQTg1nAnzM- { background-image: none !important; background-color: var(--wms-bg-raised) !important; color: var(--wms-border-hover) !important; border-color: var(--wms-border) !important; }
+body.profile_edit_page a.mLQTg1nAnzM-:hover { background-color: #2e2450 !important; color: #fff !important; }
+body.profile_edit_page .customization_edit_area { background: var(--wms-bg-panel) !important; }
+body.profile_edit_page .profile_showcase_selector { background-image: none !important; background-color: var(--wms-bg-raised) !important; }
+body.profile_edit_page .profile_customization_header { background: var(--wms-bg-raised) !important; background-image: none !important; border-bottom: 1px solid var(--wms-border-dim) !important; color: var(--wms-text) !important; }
+body.profile_edit_page :is(.showcase_selection_pre, .showcase_selection_post) { border-color: var(--wms-border-dim) !important; }
+body.profile_edit_page .profile_showcase_sort_btn { border-color: var(--wms-border-hover) transparent !important; }
+body.profile_edit_page .profile_showcase_sort_btn.profile_showcase_sort_up { border-bottom-color: var(--wms-border-hover) !important; }
+body.profile_edit_page .profile_showcase_sort_btn.profile_showcase_sort_down { border-top-color: var(--wms-border-hover) !important; }
