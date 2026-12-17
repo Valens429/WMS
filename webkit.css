@@ -874,3 +874,9 @@ body:not(.profile_page) dialog .steamdb-iteminfo-footer { background-image: none
 body:not(.profile_page) dialog a.steamdb_multi_sell { background: var(--wms-bg-raised,#1c1a28) !important; color: var(--wms-border-hover,#b09aff) !important; }
 body:not(.profile_page) dialog > div::before { background-image: linear-gradient(90deg, var(--wms-gradient,#81399a), var(--wms-border-hover,#b09aff)) !important; }
 html body:not(.profile_page) dialog div.BfBoDdNJ2hc-.BfBoDdNJ2hc-.BfBoDdNJ2hc- { background-color: transparent !important; }
+
+html body:not(.profile_page) dialog input[type]:not(#_) { border: 0 !important; outline: 0 !important; box-shadow: none !important; background-color: var(--wms-bg-raised,#1c1a28) !important; }
+html body:not(.profile_page) dialog div.NQUG6IKBYxM-.NQUG6IKBYxM- { color: var(--wms-text,#d8d0f0) !important; }
+html body:not(.profile_page) dialog div.LXuyTO7ejPo-.GHgOdVtfrgI- { background-color: var(--wms-bg-raised,#1c1a28) !important; border: 1px solid var(--wms-border-dim,#4a3d75) !important; }
+html body:not(.profile_page) dialog div.LXuyTO7ejPo-._3HgSSqEdwS4- { background-color: var(--wms-bg-raised,#1c1a28) !important; border: 0 !important; }
+html body:not(.profile_page) dialog div.LXuyTO7ejPo-._3HgSSqEdwS4- input[type]:not(#_) { background-color: var(--wms-bg,#0a0a12) !important; }
