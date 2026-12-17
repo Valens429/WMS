@@ -794,3 +794,9 @@ body:not(.profile_page) .profile_subpage_general :is(.profile_leftcol, .profile_
 
 body.profile_edit_page div.replay[class*="replay_background_gradient"] { background: linear-gradient(-23deg, #1c1430 0%, #3a2466 55%, #81399a 100%) !important; }
 body.profile_edit_page div.replay div.most_played_percent { background: var(--wms-bg-raised, #1c1a28) !important; color: var(--wms-text, #d8d0f0) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; box-shadow: none !important; }
+
+body.profile_edit_page.flat_page:not(.profile_page) div.Panel.Focusable:has(> .Panel.Focusable form),
+body.profile_edit_page.flat_page:not(.profile_page) div.Panel.Focusable:has(> .Panel.Focusable form) form,
+body.profile_edit_page :is(.customization_edit_area, .profile_showcase_selector, .profile_customization, .profile_customization_header, .showcase_content_bg) { background: transparent !important; background-color: transparent !important; box-shadow: none !important; }
+body.profile_edit_page.flat_page:not(.profile_page) div.Panel.Focusable:has(> .Panel.Focusable form) form { border: 0 !important; }
+body:not(.profile_page) div.community_tooltip { background: var(--wms-bg-raised, #1c1a28) !important; color: var(--wms-text, #d8d0f0) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; box-shadow: 0 4px 14px rgba(0,0,0,.6) !important; }
