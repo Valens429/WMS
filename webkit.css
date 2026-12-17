@@ -861,3 +861,16 @@ body:not(.profile_page) a.persona.online { color: var(--wms-border-hover,#b09aff
 body:not(.profile_page) .badge_empty { border: 0 !important; background: transparent !important; }
 
 body:not(.profile_page) .badge_info { border: 0 !important; background: transparent !important; }
+
+body:not(.profile_page) dialog > div { background-image: none !important; background-color: var(--wms-bg-panel,#141420) !important; border: 1px solid var(--wms-border,#8a6fd4) !important; }
+body:not(.profile_page) dialog div.LXuyTO7ejPo- { border-color: var(--wms-border,#8a6fd4) !important; background-color: var(--wms-bg,#0a0a12) !important; }
+body:not(.profile_page) dialog span.oDEFTUumdv8-,
+body:not(.profile_page) dialog h2, body:not(.profile_page) dialog h3 { color: var(--wms-text,#d8d0f0) !important; }
+body:not(.profile_page) dialog div.icJTR-r-wDw- { background-color: var(--wms-bg-raised,#1c1a28) !important; border: 1px solid var(--wms-border-dim,#4a3d75) !important; color: var(--wms-text-dim,#6a628f) !important; }
+body:not(.profile_page) dialog div.icJTR-r-wDw- * { color: var(--wms-text-dim,#6a628f) !important; }
+body:not(.profile_page) dialog div.BfBoDdNJ2hc-[style] , body:not(.profile_page) dialog div.BfBoDdNJ2hc- { background-color: var(--wms-bg-raised,#1c1a28) !important; }
+body:not(.profile_page) dialog input { border-color: var(--wms-border,#8a6fd4) !important; background-color: var(--wms-bg,#0a0a12) !important; }
+body:not(.profile_page) dialog .steamdb-iteminfo-footer { background-image: none !important; background-color: var(--wms-bg-raised,#1c1a28) !important; border-color: var(--wms-border-dim,#4a3d75) !important; }
+body:not(.profile_page) dialog a.steamdb_multi_sell { background: var(--wms-bg-raised,#1c1a28) !important; color: var(--wms-border-hover,#b09aff) !important; }
+body:not(.profile_page) dialog > div::before { background-image: linear-gradient(90deg, var(--wms-gradient,#81399a), var(--wms-border-hover,#b09aff)) !important; }
+html body:not(.profile_page) dialog div.BfBoDdNJ2hc-.BfBoDdNJ2hc-.BfBoDdNJ2hc- { background-color: transparent !important; }
