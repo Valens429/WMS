@@ -702,3 +702,26 @@ body:not(.profile_page) .ChatPanel .ChatMessages { color: var(--wms-text) !impor
 body:not(.profile_page) .apphub_HomeHeaderContent, body:not(.profile_page) .apphub_HomeHeaderContent > *, body:not(.profile_page) .apphub_HeaderTop, body:not(.profile_page) .apphub_HeaderBottom { background: transparent !important; background-color: transparent !important; border: 0 !important; box-shadow: none !important; }
 body:not(.profile_page) .apphub_recentFriendsArea .playerAvatar, body:not(.profile_page) .apphub_recentFriendsArea .friendAvatar { background: var(--wms-border-dim) !important; background-image: none !important; }
 body:not(.profile_page) .apphub_HomeHeaderContent a.apphub_sectionTab { background: transparent !important; }
+
+body.inventory_page:not(.profile_page) .alertbox_header { background: var(--wms-gradient) !important; background-image: none !important; color: #fff !important; border-bottom: 1px solid var(--wms-border) !important; }
+body.inventory_page:not(.profile_page) .alertbox { border: 1px solid var(--wms-border) !important; background: transparent !important; }
+body.inventory_page:not(.profile_page) .alertbox_content { background: var(--wms-bg-panel) !important; }
+body.inventory_page:not(.profile_page) .alertbox_close { filter: grayscale(1) brightness(1.6); }
+body.inventory_page:not(.profile_page) a.newitem { background: var(--wms-bg-raised) !important; border: 1px solid var(--wms-border-dim) !important; }
+body.inventory_page:not(.profile_page) a.newitem:hover { background: #2e2450 !important; border-color: var(--wms-border) !important; }
+body.inventory_page:not(.profile_page) .games_list_tabs_ctn { background: var(--wms-bg-panel) !important; border: 1px solid var(--wms-border-dim) !important; }
+body.inventory_page:not(.profile_page) a.games_list_tab { background: transparent !important; border-bottom: 1px solid var(--wms-border-dim) !important; }
+body.inventory_page:not(.profile_page) a.games_list_tab:hover { background: #2e2450 !important; box-shadow: inset 3px 0 0 var(--wms-border-hover) !important; }
+body.inventory_page:not(.profile_page) a.games_list_tab.active { background: #241f36 !important; box-shadow: inset 3px 0 0 var(--wms-border-hover), inset 0 0 0 1px var(--wms-border) !important; }
+body.inventory_page:not(.profile_page) .itemHolder { background: var(--wms-bg-raised) !important; background-image: none !important; box-shadow: inset 0 0 0 1px var(--wms-border-dim) !important; }
+body.inventory_page:not(.profile_page) .itemHolder:hover, body.inventory_page:not(.profile_page) .itemHolder:has(.item.activeInfo) { box-shadow: inset 0 0 0 1px var(--wms-border-hover) !important; }
+body.inventory_page:not(.profile_page) .item.activeInfo { box-shadow: 0 0 0 2px var(--wms-border-hover) !important; outline: 0 !important; }
+body.inventory_page:not(.profile_page) .btn_black.filter_tag_button, body.inventory_page:not(.profile_page) .filter_tag_button { background: var(--wms-bg-raised) !important; box-shadow: inset 0 0 0 1px var(--wms-border-dim) !important; color: var(--wms-text) !important; }
+body.inventory_page:not(.profile_page) .filter_tag_button:hover { background: #2e2450 !important; box-shadow: inset 0 0 0 1px var(--wms-border) !important; }
+body.inventory_page:not(.profile_page) .ZHwuNyPjFYY-.Bj8vGJI7AGo- { background: var(--wms-bg-panel) !important; background-image: none !important; }
+body.inventory_page:not(.profile_page) #tabcontent_inventory, body.inventory_page:not(.profile_page) .inventory_page_right { background: var(--wms-bg-panel) !important; border: 1px solid var(--wms-border-dim) !important; }
+body.inventory_page:not(.profile_page) .item { border: 0 !important; background: var(--wms-bg-raised) !important; background-image: none !important; }
+body.inventory_page:not(.profile_page) .welcome_dismiss.close_button { filter: hue-rotate(180deg) saturate(.5) brightness(1.4); }
+body.inventory_page:not(.profile_page) :is(.btn_black, .btn_darkblue_white_innerfade, .btn_grey_black, .btn_medium) { background: var(--wms-bg-raised) !important; background-image: none !important; box-shadow: inset 0 0 0 1px var(--wms-border-dim) !important; color: var(--wms-text) !important; }
+body.inventory_page:not(.profile_page) :is(.btn_black, .btn_grey_black):hover { background: #2e2450 !important; box-shadow: inset 0 0 0 1px var(--wms-border) !important; }
+body.inventory_page:not(.profile_page) .ZHwuNyPjFYY-.Bj8vGJI7AGo- { border: 0 !important; }
