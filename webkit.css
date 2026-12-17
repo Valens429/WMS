@@ -791,3 +791,6 @@ body:not(.profile_page) a.right_controls_large_block .secondary { color: var(--w
 body:not(.profile_page) a.right_controls_large_block:has(.right_controls_large_block_active_bg) .secondary { color: var(--wms-border-hover, #b09aff) !important; }
 body:not(.profile_page) a.right_controls_large_block:hover .title { color: var(--wms-border-hover, #b09aff) !important; }
 body:not(.profile_page) .profile_subpage_general :is(.profile_leftcol, .profile_rightcol):has(:is(.tradeoffer_welcome_ctn, .rightcol_controls)) { background: transparent !important; }
+
+body.profile_edit_page div.replay[class*="replay_background_gradient"] { background: linear-gradient(-23deg, #1c1430 0%, #3a2466 55%, #81399a 100%) !important; }
+body.profile_edit_page div.replay div.most_played_percent { background: var(--wms-bg-raised, #1c1a28) !important; color: var(--wms-text, #d8d0f0) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; box-shadow: none !important; }
