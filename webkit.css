@@ -758,3 +758,36 @@ body.profile_edit_page :is(.showcase_selection_pre, .showcase_selection_post) { 
 body.profile_edit_page .profile_showcase_sort_btn { border-color: var(--wms-border-hover) transparent !important; }
 body.profile_edit_page .profile_showcase_sort_btn.profile_showcase_sort_up { border-bottom-color: var(--wms-border-hover) !important; }
 body.profile_edit_page .profile_showcase_sort_btn.profile_showcase_sort_down { border-top-color: var(--wms-border-hover) !important; }
+
+body:not(.profile_page) div._6ogph74EeuE-.mMHE23-XFxU-.FNhAUA3fabk- { border-bottom: 0 !important; box-shadow: none !important; }
+body:not(.profile_page) .BPTxiJF58z0- div.BPTxiJF58z0-.MLQK2SbHPJw- { border: 0 !important; box-shadow: none !important; }
+body:not(.profile_page) div._7nBh3BZ8VvY-.P5l1h4VfEfg-._6ogph74EeuE- { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+body:not(.profile_page) div._7nBh3BZ8VvY- :is(div.kuTJDaZGbhc-.TsJuUJvIPNE-, div.ekE5QEU9qis-).P5l1h4VfEfg- { background: var(--wms-bg-raised, #1c1a28) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; }
+body:not(.profile_page) div._6ogph74EeuE-.mMHE23-XFxU-.FNhAUA3fabk- { background: radial-gradient(59% 150% at 65% -45%, rgba(129, 57, 154, .55), transparent) !important; }
+body:not(.profile_page) div.mMHE23-XFxU-.oezn6J72GJQ-::before { background: linear-gradient(180deg, #2a1f45 0%, transparent 100%) !important; }
+body:not(.profile_page) div.mMHE23-XFxU-.oezn6J72GJQ-::after { -webkit-mask-image: linear-gradient(180deg, #000 40%, transparent 100%) !important; mask-image: linear-gradient(180deg, #000 40%, transparent 100%) !important; }
+body:not(.profile_page) div.mMHE23-XFxU-.vPhrHDFfH0U- { -webkit-mask-image: linear-gradient(180deg, #000 45%, transparent 100%) !important; mask-image: linear-gradient(180deg, #000 45%, transparent 100%) !important; }
+body:not(.profile_page) div.mMHE23-XFxU-.iWbDyHn7DNA-::before { display: none !important; }
+
+body.profile_edit_page.flat_page div.Panel.Focusable form :is(input.DialogInput.DialogTextInputBase, textarea.DialogInput.DialogTextInputBase, textarea.DialogInput.DialogInput) { background: var(--wms-bg, #0a0a12) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; box-shadow: none !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form :is(input.DialogInput.DialogTextInputBase, textarea.DialogInput.DialogTextInputBase, textarea.DialogInput.DialogInput):focus { border-color: var(--wms-border-hover, #b09aff) !important; outline: none !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form button.DialogDropDown._DialogInputContainer.Focusable { background: var(--wms-bg, #0a0a12) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; box-shadow: none !important; color: var(--wms-text, #d8d0f0) !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form button.DialogDropDown._DialogInputContainer.Focusable:hover { background: #241f36 !important; border-color: var(--wms-border-hover, #b09aff) !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form textarea.QtUPaJi8HDw-.Focusable { background: var(--wms-bg, #0a0a12) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form textarea.QtUPaJi8HDw-.Focusable:focus { border-color: var(--wms-border-hover, #b09aff) !important; outline: none !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form button.DialogDropDown svg.SVGIcon_DownArrowContextMenu { fill: var(--wms-border-hover, #b09aff) !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form button.DialogButton.Secondary.Focusable { background: var(--wms-bg-raised, #1c1a28) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; color: var(--wms-text, #d8d0f0) !important; }
+body.profile_edit_page.flat_page div.Panel.Focusable form button.DialogButton.Secondary.Focusable:hover { background: #2e2450 !important; border-color: var(--wms-border-hover, #b09aff) !important; }
+body.profile_edit_page select.gray_bevel { background-color: var(--wms-bg, #0a0a12) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; color: var(--wms-text, #d8d0f0) !important; padding: 4px 8px !important; }
+body.profile_edit_page select.gray_bevel:hover, body.profile_edit_page select.gray_bevel:focus { border-color: var(--wms-border-hover, #b09aff) !important; outline: none !important; }
+body.profile_edit_page select.gray_bevel option { background: var(--wms-bg-panel, #141420) !important; color: var(--wms-text, #d8d0f0) !important; }
+body.profile_edit_page div.profile_showcase_selector { border: 0 !important; }
+body.profile_edit_page :is(div.showcase_selection_pre, div.showcase_selection_post) { border: 0 !important; }
+body:not(.profile_page) .profile_subpage_general .maincontent { border-left: 0 !important; border-right: 0 !important; }
+body:not(.profile_page) :is(.tradeoffer_welcome_ctn, .rightcol_controls) { background: var(--wms-bg-raised, #1c1a28) !important; border: 1px solid var(--wms-border-dim, #4a3d75) !important; }
+body:not(.profile_page) .rightcol_controls_rule { background: var(--wms-border-dim, #4a3d75) !important; border: 0 !important; height: 1px !important; }
+body:not(.profile_page) .right_controls_large_block_active_bg { background: #2e2450 !important; box-shadow: inset 3px 0 0 var(--wms-border-hover, #b09aff) !important; left: -15px !important; width: auto !important; right: -16px !important; }
+body:not(.profile_page) a.right_controls_large_block .secondary { color: var(--wms-text-dim, #6a628f) !important; }
+body:not(.profile_page) a.right_controls_large_block:has(.right_controls_large_block_active_bg) .secondary { color: var(--wms-border-hover, #b09aff) !important; }
+body:not(.profile_page) a.right_controls_large_block:hover .title { color: var(--wms-border-hover, #b09aff) !important; }
+body:not(.profile_page) .profile_subpage_general :is(.profile_leftcol, .profile_rightcol):has(:is(.tradeoffer_welcome_ctn, .rightcol_controls)) { background: transparent !important; }
