@@ -857,3 +857,5 @@ body:not(.profile_page) .badge_details_set_favorite .btn_grey_black,
 body:not(.profile_page) .badge_details_set_favorite .btn_grey_black span { background: var(--wms-bg-raised,#1c1a28) !important; color: var(--wms-border-hover,#b09aff) !important; }
 body:not(.profile_page) .badge_details_set_favorite .btn_grey_black:hover { background: #2e2450 !important; }
 body:not(.profile_page) a.persona.online { color: var(--wms-border-hover,#b09aff) !important; }
+
+body:not(.profile_page) .badge_empty { border: 0 !important; background: transparent !important; }
