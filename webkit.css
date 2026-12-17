@@ -805,3 +805,24 @@ body.profile_edit_page .showcase_slot .showcase_openslot_placeholder { backgroun
 body.profile_edit_page .profile_customization_edit_icon.bluebox { background-color: var(--wms-gradient, #81399a) !important; box-shadow: 0 0 0 1px var(--wms-border-hover, #b09aff) !important; }
 body.profile_edit_page .showcase_slot.openslot { border-color: var(--wms-border-dim, #4a3d75) !important; }
 body.profile_edit_page .showcase_slot.openslot:hover { border-color: var(--wms-border-hover, #b09aff) !important; }
+
+body:not(.profile_page) .guideTop { background: var(--wms-bg-panel,#141420) !important; border: 1px solid var(--wms-border-dim,#4a3d75) !important; }
+body:not(.profile_page) .guideTop .workshopItemControls { background: var(--wms-bg-raised,#1c1a28) !important; border-top: 1px solid var(--wms-border-dim,#4a3d75) !important; }
+body:not(.profile_page) .guideTop .fileRatingDetails img { filter: hue-rotate(95deg) saturate(.9) brightness(1.1); }
+body:not(.profile_page) .commentthread_header { background: var(--wms-bg-raised,#1c1a28) !important; border: 1px solid var(--wms-border-dim,#4a3d75) !important; }
+body:not(.profile_page) .subSectionTitle,
+body:not(.profile_page) .review_award_count { color: var(--wms-border-hover,#b09aff) !important; }
+body:not(.profile_page) .commentthread_comment_timestamp,
+body:not(.profile_page) .workshopTagsTitle,
+body:not(.profile_page) .detailsStatsContainerLeft td,
+body:not(.profile_page) .stats_table td { color: var(--wms-text-dim,#6a628f) !important; }
+body:not(.profile_page) .commentthread_comment_text { color: var(--wms-text,#d8d0f0) !important; }
+body:not(.profile_page) .friendBlock.persona { background: var(--wms-bg-raised,#1c1a28) !important; }
+body:not(.profile_page) .friendBlock.persona .friendBlockContent,
+body:not(.profile_page) .friendBlock.persona .friendSmallText { color: var(--wms-border-hover,#b09aff) !important; }
+body:not(.profile_page) .commentthread_subscribe_checkbox { border-color: var(--wms-border,#8a6fd4) !important; background: var(--wms-bg,#0a0a12) !important; }
+body:not(.profile_page) .detailBox { background-image: none !important; background-color: transparent !important; }
+
+body:not(.profile_page) .guideTop .fileRatingDetails img { filter: hue-rotate(175deg) saturate(.8) brightness(1.15) !important; }
+body:not(.profile_page) .guideTop .general_btn { background-color: var(--wms-bg-raised,#1c1a28) !important; }
+body:not(.profile_page) .guideTop .general_btn:hover { background-color: #2e2450 !important; }
