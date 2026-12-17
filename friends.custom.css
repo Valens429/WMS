@@ -1,8 +1,379 @@
-/**
- * @description WMS - Lista de amigos y chat
- * Ventana: :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) (los chats viven en la misma ventana).
- * Usa las variables --wms-* definidas en colors.css (RootColors).
- */
+:where(html.MillenniumWindow_FriendsList, html.MillenniumWindow_FriendChatWindow) {
+    .DialogBody a, ._76JQCA2LSJ0-.menuChecked, .SF1sJnuMqxw-.online.rum5qK7fcnY- .rALHh8gNXzk-, .vOGePKVOcl4- .gVMK7GEJtxc-.online ._0xFogIlBXL0-, .vOGePKVOcl4- .gVMK7GEJtxc-.online .VuzjFfrri28-, .online .DiM-YEuAiRQ-, ._7oz9f6rW2cU-, .K9JQ7xwkbew- .AqENH2z-i3A- .-H3h9D08feA-, .mutualFriendNumber, .friend.online, .msg a, .Dialog_EditNickName .friend.online .DialogTextInputBase, .Dialog_ChangePersonaName .friend.online .DialogTextInputBase, .O19fZ13-A5w-.menuChecked, ._9qK8flCJvd4- .V2DqfA7PCew-, .aDPpudE8dbg- .V2DqfA7PCew-, .PqHuV1F7Sv8- .OBEJ2WRwdg0-, ._7RrKcAtiPe4- .xD-ujVIPw3g-, .ZNq5W-8f7zI- .Vjs8stJol7k-, .-zer0dmCap8- .IVT-LVLc16s- { color: rgb(160, 135, 220) !important; }
+    .DialogBody a:hover, .msg a:hover { color: rgb(207, 194, 237) !important; }
+    div.ModalPosition_TopBar, .uVbQMvjJKCo- { background-image: linear-gradient(90deg, rgb(99, 57, 198), rgb(131, 97, 209)) !important; }
+    .DialogHighlight, .WsaLFVRtqDs-, .nCS2TzxRijY- a, .WGEaJmueUJc- .mdeQw3IBiT0-, .bCqt0HwGm10- .DAF1o8ZSmeY-, .OrSeparator .OrSeparatorLabel, .Dd33T9B00b8- .wOH8Ody-XnM-, .M9YkSS6zvqk-, .UeDcXO537uw- .ZXO97Clwnps-, .UeDcXO537uw- .RCuxZrrWGGk- a { color: rgb(135, 103, 211) !important; }
+    button.DialogButton.Primary, button.DialogButton.Primary:hover, button.DialogButton.Primary.gpfocus:not(.Disabled), button.DialogButton.Primary:enabled:active, button.DialogButton.Primary:enabled:hover:active, button.DialogButton.Primary:enabled:active.gpfocus, .VZny6A2mLgk- .T5ghNn-PsxE- ._39aHHVhQDAY-, .ARtFQq861bo-, :not(.gOvbt6ByAw4-) > .ARtFQq861bo-:hover, .ucMtLnTJ6s4-, :not(._8cNcWBbOI1g-) > .ucMtLnTJ6s4-:hover, .siSYy2HF6x4-, :not(.bCkerKuwEN8-) > .siSYy2HF6x4-:hover, .oFIS05jaupg- ._7KEBQ6ILfcM- ._4zOfrIgara8-.mVFkbKfd5Ic-, .oFIS05jaupg- ._7KEBQ6ILfcM- ._4zOfrIgara8-.mVFkbKfd5Ic-:hover, .WJT7y62wM7g-._8F7dKxCZaQ8-, .OfNLOVIMD-E-:hover, .jp4GKz5qoAs- .ZC4qp92rQpk-, .kBw3oxuz7a0- .ZWZhtMsAnF4- ._7tE4AJWiGR8-, :not(._8H5XC8-ywT8-) > .kBw3oxuz7a0- .ZWZhtMsAnF4- ._7tE4AJWiGR8-:hover, .c7Kc3xCqHp0- button.DialogButton._2DcaD1gr7MY-.zJ7RhzoXoEM-:enabled, .c7Kc3xCqHp0- button.DialogButton._2DcaD1gr7MY-.zJ7RhzoXoEM-:enabled:hover, .b13AXH0MqyI- .o-UXPR8XUoM- { background-image: linear-gradient(90deg, rgb(143, 112, 214) 0%, rgb(86, 49, 171) 60%) !important; }
+    .DialogToggleField_Option.Active, .cC-TXsubUQ4-, .WIWglS74Z0M- .kEXFYX9Rzf8- { background-color: rgb(127, 92, 208) !important; }
+    .DialogDropDown_Arrow .SVGIcon_DownArrowContextMenu { fill: rgb(114, 76, 203) !important; }
+    .DialogSlider_Value, .DialogProgressBar_Value { background-image: linear-gradient(rgb(99, 57, 198) 0%, rgb(127, 92, 208) 80%) !important; }
+    .DialogSlider_Grabber { background-image: linear-gradient(rgb(183, 164, 228) 0%, rgb(178, 157, 226) 80%) !important; }
+    .DialogRoundCheckboxField_Control .DialogRoundCheckboxField_InnerCircle { background-image: linear-gradient(rgb(99, 57, 198) 0%, rgb(127, 92, 208) 80%) !important; box-shadow: rgba(118, 81, 204, 0.5) 0px 0px 8px !important; }
+    .copiedAnimation, ._1Xf7shL-iHY- .jzBHd10XbDk- .djrygoykmzo- ._0iRIqjkzKK8-.URJvCciFaMo-, .jYH4b1AWvkc- { color: rgb(116, 78, 204) !important; }
+    .singleWindowFocusBar, .title-area-highlight, .ConnectionTroubleContent { background-image: linear-gradient(90deg, rgb(58, 34, 116), rgb(71, 41, 140)) !important; }
+    .DialogBodyNotificationBar, ._9lntNgxNKbc-, .Yqg-DhIifJs- .C2IgEmJq2Bg-.amYXbry9ks8-, .Yqg-DhIifJs- .C2IgEmJq2Bg-._7k7gwU9cZoQ-, .M5eNbinGTuM-.qw25aQLkqGQ-, .M5eNbinGTuM-._6SjNuAtPi1M- { color: rgb(131, 97, 209) !important; }
+    .DialogBodyNotificationBar .SVGIcon_Lock .topLock, ._9lntNgxNKbc- .SVGIcon_Lock .topLock { fill: rgb(131, 97, 209) !important; }
+    .DialogBodyNotificationBar .SVGIcon_Lock .baseLock, ._9lntNgxNKbc- .SVGIcon_Lock .baseLock, .Page_GroupSettings_Save .groupChatUpgradeIcon .SVGIcon_Upgrade path, .dropGroupInviteDialog .movingArrow polyline { stroke: rgb(131, 97, 209) !important; }
+    .throbber > div, .elUsDdX4Q6k- > .tD7OLdyQtjY-::after { background-color: rgb(156, 129, 219) !important; }
+    .form, .cF6FbGIaOso-, .agQ2BkMSeCM-::before { border-top-color: rgb(99, 57, 198) !important; border-right-color: rgb(99, 57, 198) !important; border-bottom-color: rgb(99, 57, 198) !important; border-left-color: rgb(99, 57, 198) !important; }
+    .aG9aVj7-h24- .CqIBYonEGD0- .EjkxjkH2CHc- { background-color: rgb(159, 136, 214) !important; }
+    .flvSd6Licro-, ._5ZSIN7wAn6E- .flvSd6Licro-, .xZd451J5kEY- { color: rgb(103, 62, 199) !important; }
+    ._5ZSIN7wAn6E- .SVGIcon_Throbber.hxxrDeXoxWQ- path { stroke: rgb(139, 108, 212) !important; }
+    ._5ZSIN7wAn6E- .SVGIcon_Throbber path, ._5ZSIN7wAn6E- .SVGIcon_Throbber .whGFWgAsd0U- .DCWcIP1pUQ8-, ._5ZSIN7wAn6E- .SVGIcon_Throbber .whGFWgAsd0U- circle { stroke: rgb(156, 129, 219) !important; }
+    ._5ZSIN7wAn6E- .SVGIcon_Throbber .DSe4gwh02MM- { stroke: rgb(97, 59, 185) !important; }
+    ._5ZSIN7wAn6E- .SVGIcon_Throbber .lSX5-sK13fE- path, .zvviLWT1IXY-, .ZyhcgUkaBnU- { fill: rgb(156, 129, 219) !important; }
+    .pLa4qNp59Zk-, .c3ZsONtZeOk- .uboNutS5k7k- .WGUFkBLPn8E-, ._1ArCdbgfzNY- .lDDPCoGwJAU-, .QvYBOAdgkPk- .lDDPCoGwJAU-, svg.heKA7rr02xo-, .otywAXtYosA-, .ZhRwp4aSW-8- .Lw5H9Bgq0ww- .t972389vN-Y-, .ZhRwp4aSW-8- .Lw5H9Bgq0ww- .BTAfaXSkiew- .ZYFszTolgUQ-, .ZhRwp4aSW-8- .F2-23fRyFdg-.jAjiX6ujKzY-, .ZhRwp4aSW-8- ._4cSRMvOczro- .EUZmbwRThEY- .ik9s3tnOv3M-, .ZhRwp4aSW-8- ._4cSRMvOczro- .koI0X-poWGo- .ik9s3tnOv3M-, .ZhRwp4aSW-8- .urTXd9G8cNM- .EUZmbwRThEY- .ik9s3tnOv3M-, .ZhRwp4aSW-8- .urTXd9G8cNM- .koI0X-poWGo- .ik9s3tnOv3M-, .ZhRwp4aSW-8- .tk1GT5on9gQ- .EUZmbwRThEY- .ik9s3tnOv3M-, .ZhRwp4aSW-8- .tk1GT5on9gQ- .koI0X-poWGo- .ik9s3tnOv3M-, .Xm6RTcfdpj4- .suoVXCqZAIg-.DyM7sw9rd3w-, .Xm6RTcfdpj4- .VyhXq6ig-8k- .wOoCP2cMDao- .Mo7i8adYOQ8-, .Xm6RTcfdpj4- .VyhXq6ig-8k- .den22bE-4VM- .Mo7i8adYOQ8-, .Xm6RTcfdpj4- .D2uDRCBsrJQ- .wOoCP2cMDao- .Mo7i8adYOQ8-, .Xm6RTcfdpj4- .D2uDRCBsrJQ- .den22bE-4VM- .Mo7i8adYOQ8-, .Xm6RTcfdpj4- .Fsg2NY7aTBE- .wOoCP2cMDao- .Mo7i8adYOQ8-, .Xm6RTcfdpj4- .Fsg2NY7aTBE- .den22bE-4VM- .Mo7i8adYOQ8- { color: rgb(115, 77, 203) !important; }
+    .S-eCAAmFoOc-, .jLsj0luxxEI- { fill: rgb(116, 78, 204) !important; }
+    .X2U3mBhuULo-.Pq2le673QzY-, .HETWj8nuq9U-, .BasicUI ._9bDYflwE-1c-.Focusable:focus.gLDZUI-y-C4- svg path, .BasicUI ._9bDYflwE-1c-._5cKft2zKqVk-.gLDZUI-y-C4- svg path, .-M3dkBotRIQ-.-KSp1szoV7M-, ._-2pehUV1lF8- { fill: rgb(115, 78, 203) !important; }
+    .frZKwYOn6yo-.Pq2le673QzY-, ._9252NGp0Yxo- .uZ8gdNKM8z8- ._3PCR7-oS-OI-, .SdCIEuN6jdQ- .wofG2BE0I8k-, .RYEuTN1u8V8-.-KSp1szoV7M-, .UqYEXnTGYAg- .i4yKUAIzfMQ- polyline { stroke: rgb(115, 78, 203) !important; }
+    .contextMenuCheckMark, .vOGePKVOcl4- .gVMK7GEJtxc-.online .eaHMkm6mH20-._1CCdZgWfQnM-, .statMembersOnline .statCircle, .O19fZ13-A5w- .contextMenuCheckMark { background-color: rgb(160, 135, 220) !important; }
+    .AZmUeQj5Llg- .TGphxcMOj6Q-.P4QYg6fp7VQ- { background-color: rgb(70, 45, 129) !important; }
+    .AZmUeQj5Llg- ._9dCz1-niBHE-._4C5QmCMW3EU- { background-color: rgb(96, 56, 191) !important; background-image: linear-gradient(rgb(97, 56, 194), rgb(123, 87, 206)) !important; }
+    ._6zj1EJeADnw-.mHUNUyJB78w-, ._6zj1EJeADnw-.mHUNUyJB78w-:hover { background-image: radial-gradient(rgba(115, 78, 203, 0.733) 0%, rgb(115, 78, 203) 100%) !important; }
+    .HDo1-kQMln0-, .Ns-2I9SmOro-, .ZhRwp4aSW-8- .QDXFvQ1VRGs-, .ZhRwp4aSW-8- .iI4-KPYmClQ-, ._1SMhCEq4AkI-, .YwXy-p3jOGA- .DYV4-rbHkCQ-.NodVylkJJmk- > svg, .k9NX76-rrPo- .Qmw3lo2yg3Y- > svg, .adOdkeorCF8-, .LiT40eBINMQ- ._0qqpqDdXvQw- .tyEjL-7RevU-, .HHh4i80U6Ig-:hover .ThZaLJwp0Wo-, .HHh4i80U6Ig-:hover:active .ThZaLJwp0Wo-, .lUFpjE2-e84- .dJ3AiwsWVm8-, ._2uXl-psoO4A-, .DbHhtUESKb0- .fpqP9CORN5c- .xydAKyhUUUg-, .Xm6RTcfdpj4- ._39JSuk4toh4-, .Xm6RTcfdpj4- .yE8XXuecnPI-, .tDqGemV1FRk- ._0KS7xX41o7g-, .P4OO1bZLSco- .yVd4-o5EWDw-, .dGYYPlNKAW0-.HFEHAJmr9yE- .kGvi4bR7osQ-, ._3mmwkeZuHuQ- .CZVZUdvYCBo-, ._3mmwkeZuHuQ- .X7RG8ij9NYk-, .DKLeSTQtuO8- .O3vM9Si6PLI-, ._4mFaLvKZA4g- .rsRuk1J11Tk- .ug45IMQVEzM-, ._2uzgSghQACE- .pi5t-iRbVGE-, .iBfdskl4HpU- .CSsVx70-xC0- .yKBygq6Gcas- .PLuKdkXWo-Q-, .wjJnlynYO6c- ._-32ihywNiHA-, .SFdsdWBpHvw-, .BR6i78-kXzw-, ._8jK-Ou4CIUY-, .PqzNJq03-9E-, .cQtehVA8Y1k- button.DialogButton, ._17GNu4-7FRQ-, .w1DYotb7zY4-.DesktopUI, .DesktopUI .w1DYotb7zY4-, .zszYalcFI4k-, .RDafB04LWTs-.NhYUOPeCoag-:hover .UaOkYWr6VeY-, .RDafB04LWTs-.NhYUOPeCoag-:hover.lAC2liIfHS8-, .ZisHgE4PLYc-, .HPEXnZTout8-:hover .sYRZ1aKuhKk-, .kWbY0MAHAwA-:hover .aicEV3L8KCw-, ._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-, .M5eNbinGTuM-, .E24eul--aTM-, ._0rS-YJWntXM-, .UnU7Lc4fGvc-, .rGHUicH68h0-, .HYzXXIiOeak-, ._6SVrKepeGT4- a, .tWoiuGzWhAk-.cRCN6lxDsoU-, .PiKN1DG5XuU- .PTL1Vs37yM0-, .CXb21c2ZXTU-._5jXgcWi-xuQ-:hover .FVX0fiKw0DU-, .CXb21c2ZXTU-.JLa-cYppoN0-:hover .FVX0fiKw0DU-, .CXb21c2ZXTU-.PC8Qs-o-wb4-:hover .FVX0fiKw0DU-, .fj8XXJopHfk- .YSD4b7y6ZCc-, .lQZUTlSqfik-.gw4v72Va3e4-, .u6ngxL6bCxk- .ztzPi4-L6uE-, .oZ5w0upxDTM- .T1MyykVzIpg- .HmnK4F0hkMI-, .qJzNMNxJoPw- .BJtqrOYmVE8-, .V79w4hOnxKM- .WlX0BwO2rYs- .dWGxb6NlFhM-, .eUR0rytX1Vg- .eVNs6z7-XX4- .G9CWMRpK0b0-, ._8CJYIZB68WI- .i2yxdCPQEsY-, ._2udqjZxUYZ8- .DialogBody .XFZzei7uqFw- { color: rgb(115, 78, 203) !important; }
+    button.VCubv9Yx4Q0-.DialogButton.Primary:hover, button.VCubv9Yx4Q0-.DialogButton:enabled.Primary:hover, button.VCubv9Yx4Q0-.DialogButton:active.Primary:hover, button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover.Primary:hover { background-color: rgba(115, 78, 203, 0.486) !important; }
+    button.VCubv9Yx4Q0-.DialogButton.gpfocus.Primary, button.VCubv9Yx4Q0-.DialogButton:active.Primary, button.VCubv9Yx4Q0-.DialogButton:enabled.gpfocus.Primary, button.VCubv9Yx4Q0-.DialogButton:enabled:active.Primary, button.VCubv9Yx4Q0-.DialogButton:active.gpfocus.Primary, button.VCubv9Yx4Q0-.DialogButton:active:active.Primary, button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover.gpfocus.Primary, button.VCubv9Yx4Q0-.DialogButton:enabled:active:hover:active.Primary, .mF7P-GaWW84-::before, ._8QUbXerP35s-.Bn3jk5M5rr0-, .-f6--J8iYK8-, .S0TPsOpik3c-, ._68B-8ItOIlc- .eBjRkRA8NpA-, .LzRinklSJ-4- ._2uk-hbrhKFI-:hover, .ZhRwp4aSW-8- ._7xRNYgociu0-, ._69eT3VuGFds-:hover, .pS4NM2hdvRk-.VSND6o6qGDA-, .BasicUI .I23-ez5Pa5c- ._6ZwxnMDLZO0-, .BasicUI .I23-ez5Pa5c- ._6ZwxnMDLZO0-:active, .DialogContent_InnerWidth .chatRoomTextChannel.ActiveTextChannel::after, .SdxWUK9cfZk- .HdqP7qEXraE-, .vB-gJjpurf8-::after, .WAl4Go9XbdQ-::before, .wc3O7kF3-yc-, ._9A8FDueYSu4-, .orHQuifzZa4-.hfcvSEBa6r0-, ._4EgtEY3VZio- .GsXWYArwpeQ-._3BTD-bn9E30-, .O19fZ13-A5w-.I9gEZvVo2Eg-.XIMPVrkcMWM-, .O19fZ13-A5w-.I9gEZvVo2Eg-.Download, .O19fZ13-A5w-.I9gEZvVo2Eg-.Update, .O19fZ13-A5w-.I9gEZvVo2Eg-.PreLoad, .O19fZ13-A5w-.I9gEZvVo2Eg-.Install, .O19fZ13-A5w-.I9gEZvVo2Eg-.Pause, .c1eoWoB8Zpw- .I5FqiCatswM-, ._3ZGAogR97jc- .KVtgQIySK-g- .WheQEuSrcjw-, .BasicUI .ARtFQq861bo-.Focusable:focus, :not(.gOvbt6ByAw4-) > .BasicUI .ARtFQq861bo-:hover, .jhnOjer4l8E-.HFEHAJmr9yE-, .kGvi4bR7osQ- .HFEHAJmr9yE-, ._6lzjHotW8DM- .Bu2Q5kV2khA- .TEFMlu1Ovy0-, .kZ9pCeuJ5PA-, .BasicUI .ucMtLnTJ6s4-.Focusable:focus, :not(._8cNcWBbOI1g-) > .BasicUI .ucMtLnTJ6s4-:hover, .BasicUI .WIWglS74Z0M- .kEXFYX9Rzf8-, .BasicUI .siSYy2HF6x4-.Focusable:focus, :not(.bCkerKuwEN8-) > .BasicUI .siSYy2HF6x4-:hover, .DC-f4I-fz5I-.Q2WWmqHd7Do-, .DC-f4I-fz5I-.Q2WWmqHd7Do-._1WF1Jhm8u-E-, .s8jGDmKU-V4-.r9ItPneiW4k-, .s8jGDmKU-V4-.r9ItPneiW4k-:hover, .s8jGDmKU-V4-.r9ItPneiW4k-:active, .yCtwtIUucoU- .iKe7UnJzQRA-, ._9IDsFDeACa0- .Yxvs81K0J3I- ._8xtTygyFNZc-, .c2dzdtaljQE- .KFHFZmukExc-, .lTCTwzSuWec- .geY4Y2WGjNE-.o-AemyQqSJI-, .qzezjOQxGDQ-, .SeIG9dGai4g-, .gHaVJYKSHf8-._8Y7WQLLRzd0-, .BasicUI .kBw3oxuz7a0- .ZWZhtMsAnF4- ._7tE4AJWiGR8-.Focusable:focus, :not(._8H5XC8-ywT8-) > .BasicUI .kBw3oxuz7a0- .ZWZhtMsAnF4- ._7tE4AJWiGR8-:hover, .BasicUI .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled, .x5WmLt5lMmo- .eHzSVcXty6w- div, .VFFAqe-FPmU-, ._9i6wly5eFP8-._1CKlUMeUypQ-:not(.bCgE577BMXA-) ._7Ncqx72nJZs-::after, .JZ8485HPDBE-, .rmgCh57vTjU-, .x8jWPgfdVoI-, ._2Dgy9386Ryw-.Z69Xu2rg-jE-, ._1aTbdZ-82Bw- button.DialogButton.GSJHi81wXK0-, .NUH730g8h9I- .Ulsx99PMD-Q-, .IPKWJkwOuVw- .Ulsx99PMD-Q-, .UsXiB1C-X8I-.UsXiB1C-X8I-:hover, .-L1rZRFyJLA-.VWhP9TyH8qM-, .DesktopUI .-L1rZRFyJLA-.VWhP9TyH8qM-, .dlKu1FBp--4-, .nbSn4DBPFr8- .yEzV6HrcIH4- .cedhKz1GYDI-, .WRvk-2z-S7U- ._4zm5jlLQxoY-, .nvOZwARKtWQ- ._4zm5jlLQxoY-, ._3GiOMfMgSIk- ._4zm5jlLQxoY-, .rnSSdvjnnIY- ._4zm5jlLQxoY-, .PqHuV1F7Sv8- ._4zm5jlLQxoY-, .YR06jcjcqq0- ._4zm5jlLQxoY-, .N-3dV6EGIb0- ._4zm5jlLQxoY-, .pFS2Gy0kH60- .O5LRQhy5ssE-, ._54vbA6-P8Gg- .O5LRQhy5ssE-, .KEG7yyTzO-8- .O5LRQhy5ssE-, .e0L6--wWDTE- .O5LRQhy5ssE-, ._7RrKcAtiPe4- .O5LRQhy5ssE-, .is2JpPakQFQ- .O5LRQhy5ssE-, .FJR9eYz0mns- .O5LRQhy5ssE-, .kg8VJS07NZk- .O5LRQhy5ssE-, .BUP2BERRk9A- .TMC5HOEwky0-, .PKvhiw6CjaM- .TMC5HOEwky0-, .UGvraUgJlHA- .TMC5HOEwky0-, .VErxe22IgUk- .TMC5HOEwky0-, .ZNq5W-8f7zI- .TMC5HOEwky0-, .W1WKjCM9ToA- .TMC5HOEwky0-, .GrQQPd--1yE- .TMC5HOEwky0-, .sWu25oaj7yY- .ZFi7P4TbNA0-, .WI-mJOsL-N4- .ZFi7P4TbNA0-, .VpILZE0XFFc- .ZFi7P4TbNA0-, .tWMsBrX1v5Q- .ZFi7P4TbNA0-, .-zer0dmCap8- .ZFi7P4TbNA0-, .KjCpS3gGZZs- .ZFi7P4TbNA0-, .OR2e-Tj7t1c- .ZFi7P4TbNA0-, .K8qCeOKfwRI- .qoFVlqx8dbI-, .UWswVkYOJ1w- ._4iXVNmMWOkk- .ZCeaHiT0E5I- .HhjljnR34QI-.xI-bEUffHfU-, .UWswVkYOJ1w- ._4iXVNmMWOkk- .ZCeaHiT0E5I- .HhjljnR34QI-.xI-bEUffHfU-:hover, .UWswVkYOJ1w- ._4iXVNmMWOkk- .ZCeaHiT0E5I- .HhjljnR34QI-.f84UtVcmnQI-, .UWswVkYOJ1w- ._4iXVNmMWOkk- ._1ndmiuwdvVs- .Vv1AjynMxqM- .ns5-AIy-FWs-:not(.Disabled), .etfNssUOoWY-.ZrVcA2yjnYg-, .etfNssUOoWY-.npa6KXsBpAQ-, .l0j46SFqDDI- .ObVX0lPurkw- .-FZZ36f15k8-.KbOXXb3oaVo-, ._2Yu5V-q6G-I- .YXmLEa-EW6U-.f34X7-henoo-, .mg3mWRgG7Qw- .L6ZLRmDA6C0- ._5ZXUDexrlLM-.c6iu2W4Lp4I-, ._0ts4QogDehI- ._2MDykoKQP40- .N2UoUFy7B7M- ._74yTpeleScY- { background-color: rgb(115, 78, 203) !important; }
+    ._2z011FprYp4-.KlMMMvJKCns- { background-image: linear-gradient(90deg, rgba(115, 78, 203, 0.22) 0%, rgba(115, 78, 203, 0) 100%) !important; }
+    ._2z011FprYp4-:focus { background-image: linear-gradient(90deg, rgba(115, 78, 203, 0.4) 0%, rgba(115, 78, 203, 0) 100%) !important; }
+    .d-EXaHAzQm4-.gpfocus .tfvGMBsZSsA-::before, .d-EXaHAzQm4-.gpfocuswithin .tfvGMBsZSsA-::before, .nZywxUFW0Lg-.gpfocus ._5GlWzOlgWo4-::before, .nZywxUFW0Lg-.gpfocuswithin ._5GlWzOlgWo4-::before { background-color: rgb(193, 176, 232) !important; }
+    ._8j-XyEfRwfE- > span { background-image: linear-gradient(90deg, rgb(143, 112, 214) 5%, rgb(86, 49, 171) 60%) !important; }
+    .-Rv33oXsbT0-.QwN0eH2k0O0- .ZLlm68-AqhM- { background-color: rgba(62, 52, 84, 0.725) !important; }
+    .ZLlm68-AqhM-.UFAsjplGzxc-.UFAsjplGzxc- { background-color: rgb(23, 13, 47) !important; }
+    .ZLlm68-AqhM-.tkR3-aHpyI4- .yyrI0Nka69I- .eNdjZ1XB-fk-, .ZLlm68-AqhM- .eNdjZ1XB-fk- { background-color: rgb(124, 88, 207) !important; }
+    .OClIuwfiMKQ- .LkW8eRLttsM- { color: rgb(159, 133, 219) !important; }
+    .OClIuwfiMKQ- .rfhpla0PGMA- { background-image: radial-gradient(circle at 0px 0px, rgb(83, 48, 165) 10%, rgb(54, 31, 108) 80%) !important; }
+    .OClIuwfiMKQ- .rfhpla0PGMA-:hover { background-image: radial-gradient(circle at 0px 0px, rgb(83, 48, 165) 0%, rgb(54, 31, 108) 120%) !important; }
+    .DfwzMU92EL4- span { background-color: rgb(53, 44, 73) !important; }
+    .fNtXEMzHz58- .oqhyMK1Krt0-, .fNtXEMzHz58- .GRw4r5TpD5s- { background-color: rgb(64, 47, 102) !important; }
+    .LCYi5cxHqgI-.ZuMhm9DQqbw- { background-color: rgb(155, 128, 218) !important; }
+    .LCYi5cxHqgI-.eASrfjoxe3o- { background-image: linear-gradient(90deg, rgb(123, 87, 206), rgb(72, 49, 124)) !important; }
+    ._3wT3W-azVyE- .EpyWQfQU-D4-:hover, .FyvPogThu-8- .QSC5IqjmQXQ-:hover, .EyKhYMC02pU-:not(.XEyveC6uaY0-):hover, .h1gJJY0SUdA- .lkdJ4-eUCq8- .lFaqnjg5DSE-:hover:not(:active), .h1gJJY0SUdA- .lkdJ4-eUCq8- .lFaqnjg5DSE-.gpfocus { background-image: linear-gradient(-60deg, rgb(92, 65, 155) 5%, rgb(156, 129, 219) 95%) !important; }
+    .KoUJweWUwjY- { background-image: radial-gradient(at 100% 0px, rgb(80, 46, 158), rgb(55, 32, 110)) !important; }
+    .uN9-XHR7odQ- .k0yt-Gxhbs4- ._58-zzK2uRws- { color: rgb(156, 136, 204) !important; }
+    .uN9-XHR7odQ- .k0yt-Gxhbs4- .aRGldfNGEPM- svg { fill: rgb(126, 107, 170) !important; color: rgb(126, 107, 170) !important; }
+    .uN9-XHR7odQ- .k0yt-Gxhbs4- .N6R56w3oY8s- .X9907eDQcow-, .GwjmtMACpAo- .ZBPprMOYoMs-, .GwjmtMACpAo- .S8JsHzHuIMA-, .GwjmtMACpAo- ._3C-jnxRevMo- { color: rgb(126, 107, 170) !important; }
+    .GwjmtMACpAo- ._4nNWbL6J2cI-.I-L7P5K0HUM-, .sT74IdnPxY8- .ZTz7p5tpqNU-:hover, .yP2dR7Z1W90- .eHW7GVZ3Oq4- .xVQBB-2G-Lk-, .yP2dR7Z1W90- .kb7kuRwYFcY- .FN293cb2ETM- ._6p0JanCbqeg-, .yP2dR7Z1W90- .MAyWcUG-AYY- .TkXYA1ukdrI- .gyqDH4Ced90- .dMBbhrmjHSU-, .-ONuBUU8QoA- .whIz8VD05SY- .SXXr2BhsVq0-, .Nvwf-NOJGng- .xvtkP3MpEr0- .VsFeQuQc3BI- { color: rgb(155, 128, 218) !important; }
+    .-JC2DTwjTLY-, .gBGbg1Aq4kE- { background-color: rgba(75, 59, 114, 0.5) !important; }
+    .-JC2DTwjTLY-:focus-within, .gBGbg1Aq4kE-:focus-within { background-color: rgba(122, 103, 166, 0.44) !important; }
+    .-f6--J8iYK8-:hover, .S0TPsOpik3c-:hover, .BasicUI .I23-ez5Pa5c- ._6ZwxnMDLZO0-:hover, .orHQuifzZa4-.gpfocus.hfcvSEBa6r0-, ._4EgtEY3VZio- .GsXWYArwpeQ-._3BTD-bn9E30-:hover, ._3ZGAogR97jc- .KVtgQIySK-g- .WheQEuSrcjw-:hover, ._3ZGAogR97jc- .KVtgQIySK-g- .WheQEuSrcjw-:active, .DC-f4I-fz5I-.niFxGOEOod0-.Q2WWmqHd7Do-:hover, .DC-f4I-fz5I-.niFxGOEOod0-.Q2WWmqHd7Do-.gpfocus, .DC-f4I-fz5I-.niFxGOEOod0-.Q2WWmqHd7Do-:active, .l0j46SFqDDI- .ObVX0lPurkw- .-FZZ36f15k8-.KbOXXb3oaVo-:hover, ._2Yu5V-q6G-I- .YXmLEa-EW6U-.f34X7-henoo-:hover, .mg3mWRgG7Qw- .L6ZLRmDA6C0- ._5ZXUDexrlLM-.c6iu2W4Lp4I-:hover { background-color: rgb(99, 57, 198) !important; }
+    .c3ZsONtZeOk- .uboNutS5k7k- .WFe7p-8r4T4-, .DsfJ3U7A71o- { background-color: rgb(36, 27, 56) !important; }
+    ._5YxPcG58GcM-, .AYShSUpazpQ-.Tw-TchJW1T8-, .AYShSUpazpQ-:hover, .iBLrw-7gAIM-, .iBLrw-7gAIM- .AYShSUpazpQ-.Tw-TchJW1T8- { border-bottom-color: rgb(156, 129, 219) !important; }
+    .iBLrw-7gAIM- .AYShSUpazpQ-.Tw-TchJW1T8-, .iBLrw-7gAIM- .AYShSUpazpQ-:hover, .bUv7ZmTykyg- > div { background-color: rgba(156, 129, 219, 0.1) !important; }
+    .ZXpki9wJyL0- { border-top-color: rgb(156, 129, 219) !important; border-right-color: rgb(156, 129, 219) !important; border-bottom-color: rgb(156, 129, 219) !important; border-left-color: rgb(156, 129, 219) !important; }
+    .pE3kiYj-T9c- .vE1beFyJ7fE- .jLH2MgXW2QA- { background-image: linear-gradient(rgba(155, 128, 218, 0.2) 5%, rgba(92, 53, 182, 0.2) 95%) !important; }
+    .pE3kiYj-T9c- .vE1beFyJ7fE- .jLH2MgXW2QA-:hover { background-image: linear-gradient(rgb(155, 128, 218) 5%, rgb(92, 53, 182) 95%) !important; }
+    .yYL-OrX9PtQ-._3UP7lu7R3VU-, .LQdMT5i8LTs-.Rudc0MPiyKA-, .LQdMT5i8LTs-.Es2eMo59RY8-:hover, ._8D33ZtA7ymg- .LQdMT5i8LTs- { background-image: radial-gradient(circle at 0px 0px, rgb(123, 87, 206) 10%, rgb(94, 54, 186) 80%) !important; }
+    .yYL-OrX9PtQ-._3UP7lu7R3VU-:hover { background-image: radial-gradient(circle at 0px 0px, rgb(143, 113, 214) 10%, rgb(94, 54, 186) 130%) !important; }
+    .wQqYrqEnbOA- { background-color: rgb(62, 54, 79) !important; }
+    .FyvPogThu-8- .QSC5IqjmQXQ- { color: rgb(76, 44, 150) !important; background-color: rgba(156, 129, 219, 0.9) !important; }
+    .bevr-bUWbuk- .yedrb7j8BiU- { background-image: linear-gradient(rgb(50, 40, 75) 0%, rgb(34, 31, 42) 100%) !important; }
+    .r3PgsXSGPho-, ._4Yd3mIRgLjQ-:hover, ::selection { background-color: rgb(124, 89, 207) !important; }
+    a.RTkq2WI2bK4-, a.oNRva9jZn5I-, .iMj27DR-pkY- .LinkButton { background-color: rgb(100, 58, 198) !important; }
+    a._4vRcmVJ4gN8-:hover, .v87a6zGhXmo-:hover, .XkrNZp-zaXw-:hover { box-shadow: rgba(20, 12, 40, 0.2) 0px 6px 12px !important; }
+    .RTkq2WI2bK4-:hover, a.oNRva9jZn5I-:hover { background-color: rgb(129, 95, 209) !important; }
+    ._68B-8ItOIlc- ._98b2uQrBfN4- .LCeQJ5hJTnk-, .RNzzk5kTqKg- .rWBrHw2UGkc- { color: rgb(36, 27, 56) !important; }
+    ._1fCwA2q2sU4- { border-top-color: rgb(98, 86, 127) !important; border-right-color: rgb(98, 86, 127) !important; border-bottom-color: rgb(98, 86, 127) !important; border-left-color: rgb(98, 86, 127) !important; }
+    .pvP8JT4e7EA- .kzKCSSWaRZ4-:not(._4X5-n9MaD8g-) { background-image: linear-gradient(136deg, rgb(83, 48, 166) 1%, rgb(115, 78, 203) 60%) !important; }
+    .plDm7MqblvA-.f-iRFuUHuSo- { border-bottom-color: rgb(135, 103, 211) !important; }
+    .OACV7AX319w- span { color: rgb(145, 128, 183) !important; }
+    ._7iMZXddr1CI-, .h4V9nI3kyqU-, .msg .msgText > a, .kkukKS4eyUo- a { border-bottom-color: rgba(160, 135, 220, 0.6) !important; }
+    .ZhRwp4aSW-8- .p0lt1P2vwbI-, .r4eyiEKMBTI- .c4p-gOqY-Yw-, .g6Q-3IUe2mE-.NDV3d-VNTxA- { background-color: rgb(115, 77, 203) !important; }
+    .ZhRwp4aSW-8- ._0O9XQ4NvNgg-:focus, .ZhRwp4aSW-8- ._7xRNYgociu0-:focus, .ZhRwp4aSW-8- .Rq9MD5lNpxw-:focus, .Xm6RTcfdpj4- .MoX-rOQxsec-:focus, .Xm6RTcfdpj4- .wprtH5DMuLQ-:focus { outline-color: rgb(103, 62, 199) !important; }
+    .ZhRwp4aSW-8- ._7xRNYgociu0-:hover, .ZhRwp4aSW-8- .Rq9MD5lNpxw-:hover, .Xm6RTcfdpj4- .wprtH5DMuLQ-:hover { background-image: linear-gradient(90deg, rgb(103, 62, 199) 30%, rgb(127, 92, 208) 100%) !important; }
+    .ZhRwp4aSW-8- ._7xRNYgociu0-:active, .ZhRwp4aSW-8- .Rq9MD5lNpxw-:active, .Xm6RTcfdpj4- .wprtH5DMuLQ-:active { background-image: linear-gradient(90deg, rgb(103, 62, 199) 50%, rgb(127, 92, 208) 100%) !important; }
+    .ZhRwp4aSW-8- .Rq9MD5lNpxw-, .Xm6RTcfdpj4- .wprtH5DMuLQ- { background-image: linear-gradient(90deg, rgb(103, 62, 199) 0%, rgb(127, 92, 208) 100%) !important; }
+    .Q5sAYcjkGuw- { color: rgb(160, 135, 220) !important; text-decoration-color: rgba(160, 135, 220, 0.24) !important; }
+    .Q5sAYcjkGuw-:hover, .Q5sAYcjkGuw-:active { color: rgb(192, 174, 232) !important; text-decoration-color: rgba(160, 135, 220, 0.706) !important; }
+    .rkM3vZ-l-i0- { background-image: linear-gradient(90deg, rgb(131, 97, 209), rgb(125, 110, 188)) !important; }
+    ._8whJ5F1f7no- .ngi9yWTTH6Q- { color: rgb(192, 174, 232) !important; }
+    .aE9NemwHX3U- { background-image: linear-gradient(120deg, rgb(116, 78, 204) 0%, rgb(142, 0, 209) 100%) !important; }
+    .hCW7GiiXdrk-, .gmY72gO6Jbk- { background-image: linear-gradient(120deg, rgb(115, 78, 203) 0%, rgb(83, 48, 166) 100%) !important; }
+    .gmY72gO6Jbk- { background-image: linear-gradient(120deg, rgba(140, 109, 212, 0.533) 0%, rgba(227, 75, 186, 0.533) 100%) !important; }
+    .OobKWZLrT2Q-, .zoD9wRMnlzg-, .yayQUvZlsGE- .z4fNsCaK-Mc- .MYcc8hqNR6Q-, .contextMenuItem .Ezmq8OwpUOM-.MSp2Ea3y00Q-, .-RwMs73Mz64-.NdK-SdRnZwE-, .-RwMs73Mz64-.n-3W93vrx-M-, .-RwMs73Mz64-.bnosJ7ZcUdo-, .-RwMs73Mz64-.Qb3zDwE4Bsk- { color: rgb(123, 87, 206) !important; }
+    .zoD9wRMnlzg- > svg, .kg-spn-7ESc-, .LQdMT5i8LTs-.Es2eMo59RY8- svg { fill: rgb(123, 87, 206) !important; }
+    .oo8VFYEMJNU-, ._8m3-fAAnr8I- { fill: rgb(189, 171, 230) !important; }
+    .wErgDaiILYk- { background-color: rgb(123, 87, 206) !important; }
+    .da-aiolTzeA-.online .SVGIcon_SteamDeck path, .da-aiolTzeA-.online .SVGIcon_VRIcon path, .da-aiolTzeA-.online .SVGIcon_MobilePhone path, .da-aiolTzeA-.online .SVGIcon_BigPicture path, :not(.friendInviteContainer) .online .ContextMenuButton .SVGIcon_DownArrowContextMenu { fill: rgb(105, 76, 172) !important; }
+    .GamepadMode .da-aiolTzeA-.online .SVGIcon_SteamDeck path, .GamepadMode .da-aiolTzeA-.online .SVGIcon_VRIcon path, .GamepadMode .da-aiolTzeA-.online .SVGIcon_MobilePhone path, .GamepadMode .da-aiolTzeA-.online .SVGIcon_BigPicture path { fill: rgb(146, 116, 215) !important; }
+    .SF1sJnuMqxw-.online .rALHh8gNXzk-, .vOGePKVOcl4- .gVMK7GEJtxc-.online .y9n13dnyfCw- .Ggu8D-7EzqA-, .mutualFriendTitle, .online .KzNkmPbkAaI-, .online .-rLUGeiOB5k-.KzNkmPbkAaI- a, .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:hover, .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:active, .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:visited, .currentUserContainer.online .status, .friend.online .status, .friend.editNickname.nickNamed.online .labelHolder .mediumName:not(.asNickName) { color: rgb(105, 76, 172) !important; }
+    .GamepadMode .SF1sJnuMqxw-.online .rALHh8gNXzk-, .GamepadMode .SF1sJnuMqxw-.online.rum5qK7fcnY- .rALHh8gNXzk-, .GamepadMode .friend.gpfocus .labelHolder.online.awayOrSnooze .DiM-YEuAiRQ-, .GamepadMode .friend.gpfocus .labelHolder.online.awayOrSnooze .KzNkmPbkAaI-, .GamepadMode .favoriteElement.gpfocus .labelHolder.online.awayOrSnooze .DiM-YEuAiRQ-, .GamepadMode .favoriteElement.gpfocus .labelHolder.online.awayOrSnooze .KzNkmPbkAaI-, .GamepadMode .awayOrSnooze.online .DiM-YEuAiRQ-, .GamepadMode .awayOrSnooze.online .KzNkmPbkAaI-, .GamepadMode .awayOrSnooze.online .-rLUGeiOB5k-.KzNkmPbkAaI- a, .GamepadMode .awayOrSnooze.online .-rLUGeiOB5k-.KzNkmPbkAaI- a:hover, .GamepadMode .awayOrSnooze.online .-rLUGeiOB5k-.KzNkmPbkAaI- a:active, .GamepadMode .awayOrSnooze.online .-rLUGeiOB5k-.KzNkmPbkAaI- a:visited, .GamepadMode .online .KzNkmPbkAaI-, .GamepadMode .online .-rLUGeiOB5k-.KzNkmPbkAaI- a, .GamepadMode .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:hover, .GamepadMode .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:active, .GamepadMode .online .-rLUGeiOB5k-.KzNkmPbkAaI- a:visited, .GamepadMode .isCurrentUser ._7oz9f6rW2cU-, .VqBHOVNze5M-.online, .FmcppMZdOcg- .B-2aWlfRh60-, .FmcppMZdOcg- ._36OzmTZ5Kwo-, .oKtxLvvf5PA-.online, .EAAL7juWT0Q- .zTTSWOCL--k-, .EAAL7juWT0Q- .WkEuPEbwfVY- { color: rgb(146, 116, 215) !important; }
+    .friendPlayerLevel.lvl_50 { border-top-color: rgb(125, 90, 207) !important; border-right-color: rgb(125, 90, 207) !important; border-bottom-color: rgb(125, 90, 207) !important; border-left-color: rgb(125, 90, 207) !important; }
+    .online .EeWmhKXgAF8-, .CkLi--sYgjU- .tB4PMZSfdbY- { background-image: linear-gradient(rgb(160, 135, 220) 0%, rgb(160, 135, 220) 30%, rgb(160, 135, 220) 70%, rgb(160, 135, 220) 100%) !important; }
+    .GamepadMode .online .EeWmhKXgAF8-, .GamepadMode .speaker.online .speakerStatus, .ZQ9KB1rwRQg-.online, .f0Hsd0awDV4-.online, .SOvv-GU65aM-.online, .DBZ71dmOhCs-.online, .g6Q-3IUe2mE-.NDV3d-VNTxA-:hover { background-color: rgb(146, 116, 215) !important; }
+    .zFfmINk31-4- .BT5pzHuUNCA- .OMl4l-wLSx4-.I9Y9GQ13id4-, ._DialogSection.pushToTalkSection .pushToKeyAssignContainer .DialogButton.capturingKey, ._DialogSection.pushToTalkSection .pushtoTalkKeyAssignContainer .DialogButton.capturingKey, .liu4QE2IfN0-.liu4QE2IfN0-.liu4QE2IfN0- { outline-color: rgb(112, 73, 202) !important; }
+    .vfkh8xz76sA- .Z4wMZP9AtrA- { background-image: linear-gradient(rgba(181, 160, 228, 0.4), rgba(181, 160, 228, 0.267)) !important; }
+    .-IpQtGedcoc- { color: rgb(203, 189, 236) !important; }
+    .rpb9NP30tgc- { background-image: linear-gradient(rgb(53, 31, 106) 0%, rgb(67, 39, 134) 80%) !important; }
+    .PnqfSYRVFFE-[data-position="below"] .SmIdDo8BaVc-, .sCcf9svgzVo-.kSingtKgj00- { border-top-color: rgb(115, 78, 203) !important; }
+    ._6wAbDaUvkxg- > svg, .betaFeedbackAnchor:hover, ._1D1P3koA0qE- .lit, ._1D1P3koA0qE- .dec, .UzK4F70KR9Y-, .zsvl3mDjJHM-, .a924d-UhvAk- .NqV-KkxW8Ao-.TgE3m4gogBk-, .a924d-UhvAk- .aSROiKdGURI-.cw8phjbPO54-, .i3MwXyLhj00- .XD5AgxZ7cQs-.WDDWhIVol3M-, .i3MwXyLhj00- .Hxb0mqhWes8-._10GhLTVIsDU-, .CoFE4OPJLYI- b { color: rgb(99, 57, 198) !important; }
+    .Wi9Z0cIQBJQ-:focus-visible, .XqWa8m4TS-o- .mBPBMKMRyFc-:focus-visible, .f8RIg1qa2ts-:focus-visible, .qWqNnw1hGLY-:focus-visible, .GOiXAHGmWGg-:focus-visible, .pS4NM2hdvRk-:focus-visible, button.DialogButton.uovoG-49-aA-.LayGdJxtj74-, button.m6hFwQSjc5s-.DialogButton.q8HrfRYxMxg-, button.m6hFwQSjc5s-.DialogButton:enabled.gpfocus.q8HrfRYxMxg-, button.m6hFwQSjc5s-.DialogButton:enabled:active.q8HrfRYxMxg- { outline-color: rgb(115, 78, 203) !important; }
+    .CT-fGhlJtb8- { background-image: linear-gradient(90deg, red, rgb(255, 255, 0), rgb(0, 255, 0), rgb(99, 57, 198), rgb(0, 0, 255), rgb(255, 0, 255), red) !important; }
+    input._362FAsYdx9w-:focus, .nuOFpx43hCU-, .w3c5XQag3zw- .RP0tPviAa0g-, .w3c5XQag3zw- ._9KQS0svHx3E-, .URl6Mq30Q7s- .FJEhtt3ED8s-, .opRn0m2sRJk-:hover, .opRn0m2sRJk-.rvftZ7cPl18-, .ddAceaQeVkg- button.FbqgxquEOxA- { border-top-color: rgb(115, 78, 203) !important; border-right-color: rgb(115, 78, 203) !important; border-bottom-color: rgb(115, 78, 203) !important; border-left-color: rgb(115, 78, 203) !important; }
+    .pS4NM2hdvRk-.VSND6o6qGDA-:hover { background-color: rgb(140, 109, 213) !important; }
+    .r048Hv39npI- .ZvA83f32Rb8- { background-color: rgba(66, 50, 102, 0.67) !important; }
+    .QivD6fzvu-Q-, .N7OtL5zwQl8- a, a.N7OtL5zwQl8- a { color: rgb(199, 184, 235) !important; }
+    .LQdMT5i8LTs-.Rudc0MPiyKA-:hover .QcOIba5EbY0-, .LQdMT5i8LTs-.Rudc0MPiyKA-:hover .KtGRAufC8Rg-, .LQdMT5i8LTs-.Rudc0MPiyKA-:hover .ReSb0YgtGMU-, .LQdMT5i8LTs-.Rudc0MPiyKA-:hover .cVnNrHICBDo-, .LQdMT5i8LTs-.Es2eMo59RY8-:hover:hover .QcOIba5EbY0-, .LQdMT5i8LTs-.Es2eMo59RY8-:hover:hover .KtGRAufC8Rg-, .LQdMT5i8LTs-.Es2eMo59RY8-:hover:hover .ReSb0YgtGMU-, .LQdMT5i8LTs-.Es2eMo59RY8-:hover:hover .cVnNrHICBDo-, ._8D33ZtA7ymg- .LQdMT5i8LTs-:hover .QcOIba5EbY0-, ._8D33ZtA7ymg- .LQdMT5i8LTs-:hover .KtGRAufC8Rg-, ._8D33ZtA7ymg- .LQdMT5i8LTs-:hover .ReSb0YgtGMU-, ._8D33ZtA7ymg- .LQdMT5i8LTs-:hover .cVnNrHICBDo- { background-color: rgba(123, 87, 206, 0.5) !important; }
+    .V6ZJUZpOph0- .t-0XbUHeOaw-::after { border-top-color: rgba(159, 136, 213, 0) !important; border-right-color: rgba(159, 136, 213, 0) !important; border-bottom-color: rgba(159, 136, 213, 0) !important; border-left-color: rgba(159, 136, 213, 0) !important; }
+    [data-status-position="border"].CkLi--sYgjU- .tB4PMZSfdbY- { background-image: linear-gradient(rgb(117, 83, 196) 5%, rgb(94, 69, 151) 95%) !important; }
+    [data-status-position="border"].CkLi--sYgjU- .zOONzPWYOt8- { background-image: linear-gradient(rgb(88, 65, 143) 5%, rgb(80, 61, 123) 95%) !important; }
+    .yP2dR7Z1W90- { background-color: rgb(49, 29, 95) !important; }
+    .yP2dR7Z1W90- .kb7kuRwYFcY- .FN293cb2ETM-.m-og4xyOXYQ- { border-top-color: rgb(155, 128, 218) !important; border-right-color: rgb(155, 128, 218) !important; border-bottom-color: rgb(155, 128, 218) !important; border-left-color: rgb(155, 128, 218) !important; }
+    .yP2dR7Z1W90- .MAyWcUG-AYY- ._4agZ--Zou2E- { color: rgb(92, 53, 182) !important; }
+    .NqpEQ-8n7fw-, .SVoQPv-IfwM-, .fyxNqISbZI4-, .qM53G5BS9Bc-, .EIEhtatJRTQ-, .YkprhXiB91k-, .U5R67N-YoRM-, ._2cQ2uhNdyqQ-, .pgvHodzsGy4-, .zNfL-zNqhpM-, .y1sLbr3qokA-, .iXhp-ihdfJM-, .ufN250kGN7A-, .cKSyNLOMypQ-, .UGooEK4GUPE-, .zpDvhfbz4Ug-, .ap5iTwuRzcU-, .rViyLI-sERM-, .txK3RZD0kMw-, .I5rPHH9h8Kw-, .L2szm3HCSo8-, .ud9Sntaf5FE-, .iOhL8Dc2OG8-, .rVgzE15lyEY-, .jXF9zybFApM-, .rS8AU5ZGPXw-, .Wns-JtWQAuk-, .emqQKXtafTE- { background-color: rgb(61, 38, 114) !important; }
+    .ORVwIEo-c74-, .lfQbTQ-7OOE- input.G2MvMU1rH-E- { box-shadow: rgb(81, 69, 108) 1px 1px !important; }
+    .isCurrentUser ._7oz9f6rW2cU- { color: rgb(109, 79, 179) !important; }
+    .GamepadMode .CKeTo7GUttw-.vkipGY2XbEk- { background-image: linear-gradient(90deg, rgb(97, 68, 165) 0px, rgb(36, 37, 45) 60px, rgb(36, 37, 45) 100%) !important; }
+    .GamepadMode .CKeTo7GUttw-.vkipGY2XbEk-.gpfocus, .GamepadMode .CKeTo7GUttw-.vkipGY2XbEk-.gpfocuswithin { background-image: linear-gradient(90deg, rgb(97, 68, 165) 0px, rgb(61, 68, 80) 60px, rgb(61, 68, 80) 100%) !important; }
+    .bCqt0HwGm10- .DAF1o8ZSmeY- svg polyline { stroke: rgb(135, 103, 211) !important; }
+    .r-75-1iFXvg- a { color: rgb(160, 135, 220) !important; border-bottom-color: rgba(160, 135, 220, 0.6) !important; }
+    .changeLogPage .changeLogItem::before { color: rgb(128, 102, 189) !important; }
+    .betaFeedbackAnchor { color: rgba(99, 57, 198, 0.5) !important; }
+    .K9JQ7xwkbew- .s9cUDOODj0Y-, .K9JQ7xwkbew- .AqENH2z-i3A- ._92eLF8L3Ci0-, .quickAccessFriends.emptyQuickAccess .quickAccessFriendsMessageDismiss, .lgX8FUDCXaI- { background-color: rgb(51, 30, 102) !important; }
+    .K9JQ7xwkbew- .AqENH2z-i3A- { background-image: linear-gradient(150deg, rgb(45, 31, 76), rgb(57, 37, 105) 20%, rgb(25, 33, 45) 60%) !important; }
+    .K9JQ7xwkbew- .AqENH2z-i3A- ._92eLF8L3Ci0-:hover { background-color: rgb(62, 36, 122) !important; }
+    ._4HFTHtG6xpI- .HJzZbnpbfhw-, .inviteButton { background-image: linear-gradient(90deg, rgb(112, 73, 202) 0%, rgb(54, 71, 233) 100%) !important; }
+    ._4HFTHtG6xpI- .HJzZbnpbfhw-:hover, .inviteButton:hover { background-image: linear-gradient(90deg, rgb(131, 97, 209) 0%, rgb(145, 115, 214) 100%) !important; }
+    ._4HFTHtG6xpI- .HJzZbnpbfhw-:active, .inviteButton:active { background-image: linear-gradient(90deg, rgb(92, 53, 182) 0%, rgb(102, 60, 199) 100%) !important; }
+    .RfFHYZ7B1pE- { color: rgb(120, 83, 205) !important; }
+    .zBra9f-zwqw- { color: rgb(87, 54, 163) !important; }
+    .BsEphM5zd-c- .zdnMYErenkY- { background-color: rgb(120, 83, 205) !important; }
+    .BsEphM5zd-c- .zdnMYErenkY-.UY-3Kbgs5XM- { background-color: rgb(148, 131, 189) !important; }
+    ._1D1P3koA0qE- .typ, ._1D1P3koA0qE- .tag { color: rgb(183, 164, 228) !important; }
+    .RFox7pgHGBM- { border-left-color: rgb(53, 31, 105) !important; }
+    .Acd4f0Mb5vc- { background-image: linear-gradient(90deg, rgba(13, 8, 26, 0.5) 60%, rgba(13, 8, 26, 0.2) 100%) !important; }
+    .lYXHOrt-zR0- { background-image: linear-gradient(rgb(108, 75, 184) 30%, rgba(108, 75, 184, 0.4) 100%) !important; }
+    .lYXHOrt-zR0-:hover { background-image: linear-gradient(rgb(143, 112, 214) 30%, rgba(126, 92, 204, 0.4) 100%) !important; }
+    .BBCodeAlreadyCollapsed.Minimized:hover .BBCodeAlreadyCollapsedText, .BBCodeResizableComponent.Minimized:hover .BBCodeCollapsed_Friend { background-color: rgb(103, 90, 133) !important; }
+    .chatImageContainer .LoadingImage { color: rgba(135, 102, 211, 0.6) !important; border-top-color: rgba(135, 102, 211, 0.15) !important; border-right-color: rgba(135, 102, 211, 0.15) !important; border-bottom-color: rgba(135, 102, 211, 0.15) !important; border-left-color: rgba(135, 102, 211, 0.15) !important; }
+    .chatImageContainer .LoadingImage a { color: rgba(135, 102, 211, 0.4) !important; }
+    .chatImageContainer .LoadingImage a:hover { color: rgba(135, 102, 211, 0.7) !important; }
+    .NonInlinedEmbed .SVGIcon_Hyperlink { fill: rgb(188, 170, 230) !important; }
+    .NonInlinedEmbed .SVGIcon_Video path, .NonInlinedEmbed .SVGIcon_Image path { stroke: rgb(188, 170, 230) !important; fill: rgb(188, 170, 230) !important; }
+    .F9dQZli7jy8- { background-color: rgb(50, 29, 100) !important; }
+    ._8PJC1qPPwoE- a, .tv7FzDV-iEw- .pRLEz9m4t1A- { color: rgb(105, 64, 200) !important; }
+    .XvHzuKj2nq8- { background-image: linear-gradient(rgb(25, 29, 37) 0%, rgba(67, 49, 108, 0.34) 100%) !important; }
+    .crPiIxeOTUA- { background-color: rgba(67, 49, 108, 0.34) !important; }
+    .GamepadMode .FriendsListContent .friendlistListContainer .friendGroup.onlineFriends { border-top-color: rgba(146, 116, 215, 0.3) !important; }
+    .GamepadMode .chatWindow .chatHeader { background-image: linear-gradient(90deg, rgb(97, 68, 165) 0px, rgb(36, 37, 45) 60px, rgb(36, 37, 45) 100%) !important; border-left-color: rgb(160, 134, 220) !important; }
+    .friendsui-container .SVGIcon_InviteFriend .InvitePlus { fill: rgb(150, 122, 216) !important; }
+    .statusHeaderGlow stop:first-child { stop-color: rgba(141, 117, 197, 0.3) !important; }
+    .statusHeaderGlow stop:last-child { stop-color: rgba(80, 46, 158, 0) !important; }
+    .GamepadMode .FriendChatTypingNotification { background-image: linear-gradient(0deg, rgba(26, 19, 44, 0.9) 0%, rgba(26, 19, 44, 0.9) 12px, rgba(26, 19, 44, 0) 80%) !important; }
+    .confirmInviteButton.confirmInvites { background-image: linear-gradient(90deg, rgb(131, 97, 209) 0%, rgb(131, 97, 209) 50%) !important; }
+    .confirmInviteButton.confirmInvites:hover { background-image: linear-gradient(90deg, rgb(110, 71, 201) 0%, rgb(131, 97, 209) 50%) !important; }
+    .FriendsListContent .friendlistListContainer .friendGroup.onlineFriends { background-image: linear-gradient(rgba(84, 72, 112, 0) 0px, rgba(67, 73, 83, 0) 320px) !important; border-top-color: rgba(93, 54, 185, 0.5) !important; }
+    .friendGroup.Friends { border-bottom-color: rgb(127, 94, 204) !important; }
+    .friendStatusHover.online:hover, .friendStatusHover.online.Friend_ContextMenuActive { background-color: rgba(44, 36, 64, 0.3) !important; }
+    .quickAccessFriends .favoriteElement:hover .friend { background-color: rgba(44, 36, 64, 0) !important; }
+    .inviteDescription .inviterName { color: rgb(159, 133, 220) !important; }
+    .msg .OpenGraphMessageURL, .OpenGraphMessageURL_full { color: rgb(165, 143, 216) !important; }
+    .ChatMessageInvite.broadcastInviteMsg .leftInviteContainer { background-image: radial-gradient(128px 100px at 50% 40%, rgb(42, 25, 82) 0%, rgba(14, 17, 31, 0.64) 100%) !important; }
+    .MemberListColumn .friend.online .avatarHolder .avatarStatus { background-image: linear-gradient(90deg, rgb(160, 135, 220) 0%, rgb(160, 135, 220) 2px, rgba(160, 135, 220, 0) 2px, rgba(160, 135, 220, 0) 100%) !important; background-color: rgba(160, 135, 220, 0) !important; }
+    .msg.serverMsg .msgText, .msg.voiceChannelInvite, .ChatMessageErrorPermissionDeniedAlert { color: rgb(110, 80, 180) !important; }
+    .timeDivision.time_passes .preHorizDivider, .timeDivision.time_passes .horizDivider { border-top-color: rgba(101, 59, 198, 0.133) !important; border-right-color: rgba(101, 59, 198, 0.133) !important; border-bottom-color: rgba(101, 59, 198, 0.133) !important; border-left-color: rgba(101, 59, 198, 0.133) !important; }
+    .msg.ChatMsgSlashEmote .speaker { color: rgb(84, 49, 167) !important; background-image: linear-gradient(90deg, rgba(68, 44, 244, 0) 0%, rgb(34, 22, 61) 32px, rgba(66, 58, 58, 0) 156px) !important; }
+    .msg .FriendChatTimeStamp { border-top-color: rgba(84, 59, 141, 0.25) !important; }
+    .FriendChatTimeStamp.online { color: rgb(84, 59, 141) !important; border-top-color: rgba(84, 59, 141, 0.25) !important; border-right-color: rgba(84, 59, 141, 0.25) !important; border-bottom-color: rgba(84, 59, 141, 0.25) !important; border-left-color: rgba(84, 59, 141, 0.25) !important; }
+    .msg.ChatMessageDeleted .filteredURL.bb_removedlink { color: rgb(66, 42, 122) !important; border-top-color: rgb(44, 34, 68) !important; border-right-color: rgb(44, 34, 68) !important; border-bottom-color: rgb(44, 34, 68) !important; border-left-color: rgb(44, 34, 68) !important; }
+    .speaker.online .speakerStatus { background-color: rgb(80, 46, 158) !important; }
+    .msg .msgText > a:hover, .kkukKS4eyUo- a:hover { border-bottom-color: rgba(207, 194, 237, 0.5) !important; }
+    .SingleUserChat .ChatMsgSlashEmote.isCurrentUser .msgText, .ChatMsgSlashEmote .msgText { color: rgb(84, 49, 167) !important; }
+    .ChatMessageErrorPermissionDeniedAlert .SVGIcon_Lock .topLock { fill: rgb(110, 80, 180) !important; }
+    .ChatMessageErrorPermissionDeniedAlert .SVGIcon_Lock .baseLock { stroke: rgb(110, 80, 180) !important; }
+    .CloseActiveVoiceWindowConfirmation .furtherDetails { color: rgb(106, 76, 177) !important; }
+    .dropTargetBox { border-top-color: rgba(99, 57, 198, 0.4) !important; border-right-color: rgba(99, 57, 198, 0.4) !important; border-bottom-color: rgba(99, 57, 198, 0.4) !important; border-left-color: rgba(99, 57, 198, 0.4) !important; }
+    .chatRoomActiveDrop .dropTargetBox, .chatRoomVoiceChannel.voiceRoomActiveDrop .dropTargetBox { border-top-color: rgba(201, 186, 235, 0.808) !important; border-right-color: rgba(201, 186, 235, 0.808) !important; border-bottom-color: rgba(201, 186, 235, 0.808) !important; border-left-color: rgba(201, 186, 235, 0.808) !important; }
+    .quickAccessFriendsMessage { color: rgba(99, 57, 198, 0.5) !important; border-top-color: rgba(99, 57, 198, 0.3) !important; border-right-color: rgba(99, 57, 198, 0.3) !important; border-bottom-color: rgba(99, 57, 198, 0.3) !important; border-left-color: rgba(99, 57, 198, 0.3) !important; }
+    body.in_global_drag.drag_type_friend .quickAccessFriendsMessage, body.in_global_drag.drag_type_chatroomgroup .quickAccessFriendsMessage, body.in_global_drag.drag_type_clan .quickAccessFriendsMessage, body.in_global_drag.drag_type_chattab .quickAccessFriendsMessage { border-top-color: rgba(99, 57, 198, 0) !important; border-right-color: rgba(99, 57, 198, 0) !important; border-bottom-color: rgba(99, 57, 198, 0) !important; border-left-color: rgba(99, 57, 198, 0) !important; }
+    .quickAccessFriends.emptyQuickAccess .quickAccessFriendsMessageDismiss:hover, .lgX8FUDCXaI-:hover { background-color: rgb(97, 59, 185) !important; }
+    .TradeOfferInvite .leftInviteContainer .SVGIcon_Trade { background-color: rgb(112, 74, 202) !important; }
+    .ChatRoomListGroupItem.ShowAllChannels .detailsView { border-bottom-color: rgba(63, 55, 82, 0.5) !important; }
+    .ChatRoomListGroupItem .membersInVoice .voiceChatGroup, .pmgBBAjPnoA-.DialogButton._6Nhp5MR9AA0-, .etO-wyBjhiw- { background-color: rgb(68, 60, 88) !important; }
+    .InlineVolume.Muted .DialogSlider_Container:hover .DialogSlider_Grabber { background-image: linear-gradient(rgb(126, 104, 177) 0%, rgb(78, 89, 105) 80%) !important; }
+    .chatRoomVoiceChannel { border-top-color: rgba(63, 55, 82, 0.5) !important; border-right-color: rgba(63, 55, 82, 0.5) !important; border-bottom-color: rgba(63, 55, 82, 0.5) !important; border-left-color: rgba(63, 55, 82, 0.5) !important; }
+    .statMembersOnline { color: rgba(160, 135, 220, 0.7) !important; }
+    .general_btn.voteUp:hover, .general_btn.voteDown:hover { background-color: rgba(155, 128, 218, 0.4) !important; }
+    .FriendPicker_ChosenFriend, .jMO7czlJARs- .CZ3RkTDychM- .jq0rjEfHsEY-, .VclgRi2SNLs- .Jn65c3essfs-, .LkpiY6lySGY- { background-color: rgb(118, 81, 204) !important; }
+    .FriendPicker_ChosenFriend .SVGIcon_X_Line line { stroke: var(--friends-picker-chosen-icon-stroke,rgb(165, 141, 222)) !important; }
+    ._DialogSection.pushToTalkSection .pushToKeyAssignContainer .DialogButton, ._DialogSection.pushToTalkSection .pushtoTalkKeyAssignContainer .DialogButton { outline-color: rgba(112, 73, 202, 0) !important; }
+    button.DialogButton.createNewRoleButton svg { stroke: rgb(203, 189, 236) !important; }
+    .qugr6Zt0UpU- { background-color: rgba(140, 109, 213, 0.192) !important; }
+    .qugr6Zt0UpU-._4RGLcD-ArfM-, .qugr6Zt0UpU-.Mw0yGs5oSLU- { border-bottom-color: rgb(85, 49, 169) !important; }
+    .qugr6Zt0UpU-.b5wAq2zSbDc- { background-image: linear-gradient(rgba(29, 30, 35, 0) 0%, rgba(100, 58, 198, 0.5) 150%) !important; border-bottom-color: rgb(85, 49, 169) !important; }
+    .qugr6Zt0UpU-.xspvMGB5joQ- { background-image: linear-gradient(270deg, rgba(100, 58, 198, 0.5) -50%, rgba(29, 30, 35, 0) 100%) !important; }
+    .qugr6Zt0UpU-.rotRuUkbxFk- .UMKKmuRdYWA- line, .qugr6Zt0UpU-.rotRuUkbxFk- .ogQSspF5HQk- line { stroke: var(--appdetailsheader-boxsizer-icon-stroke,rgb(85, 49, 169)) !important; }
+    .qugr6Zt0UpU-.jyaV-ixSN5g- { background-image: linear-gradient(90deg, rgba(100, 58, 198, 0.5) -50%, rgba(29, 30, 35, 0) 100%) !important; }
+    .qugr6Zt0UpU-.-Es6N1qaYoU-, .qugr6Zt0UpU-._05YGjnOccl4- { border-top-color: rgb(85, 49, 169) !important; }
+    .qugr6Zt0UpU-.VJbyEhOgKD8- { background-image: linear-gradient(rgba(100, 58, 198, 0.5) -50%, rgba(29, 30, 35, 0) 100%) !important; border-top-color: rgb(85, 49, 169) !important; }
+    .Cjoh4St2zts-, .eMqdLgUR0-o- { color: rgb(125, 90, 207) !important; border-top-color: rgba(125, 90, 207, 0.54) !important; border-right-color: rgba(125, 90, 207, 0.54) !important; border-bottom-color: rgba(125, 90, 207, 0.54) !important; border-left-color: rgba(125, 90, 207, 0.54) !important; }
+    .qugr6Zt0UpU-:hover { border-top-color: rgb(172, 150, 224) !important; border-right-color: rgb(172, 150, 224) !important; border-bottom-color: rgb(172, 150, 224) !important; border-left-color: rgb(172, 150, 224) !important; }
+    .zzZHPq5ySQ8-.R-MkPIy7kzU- { background-image: radial-gradient(31.78% 35.37% at 0px 0px, rgb(35, 27, 54) 0%, rgba(56, 42, 90, 0) 59.73%), radial-gradient(27.41% 66.04% at 0px 0px, rgb(35, 27, 54) 0%, rgb(56, 42, 90) 59.73%), linear-gradient(90deg, rgb(10, 13, 18) -6%, rgba(10, 13, 18, 0.06) 9.66%, rgba(10, 13, 18, 0.06) 90.12%, rgb(10, 13, 19) 104.63%), linear-gradient(rgba(84, 102, 76, 0.5) 1.48%, rgba(56, 72, 67, 0.5) 21.18%, rgba(33, 38, 47, 0) 98.52%), radial-gradient(31.78% 35.37% at 0px 0px, rgb(35, 27, 54) 0%, rgba(56, 42, 90, 0) 59.73%), initial !important; }
+    .WAl4Go9XbdQ- .jySuVuPHnic-._1-rNK-y27vw-, .jhnOjer4l8E-.HFEHAJmr9yE-, .ZI-JijmdS-Y-.HFEHAJmr9yE-, .jwCsSQtn8zY-.HFEHAJmr9yE-, .IywMQX5lpuQ-.HFEHAJmr9yE-, .qCD6-zdZwqo-.HFEHAJmr9yE-, .K-UFoLSQ2m0-.HFEHAJmr9yE-, .IEg0JqSHZPc-.HFEHAJmr9yE-, .nYuZr5Cg17M-.HFEHAJmr9yE-, ._6rAHHpJKzSI-.HFEHAJmr9yE-, ._43bysED8YPI-.HFEHAJmr9yE- { background-color: rgb(115, 78, 203) !important; border-top-color: rgb(115, 78, 203) !important; border-right-color: rgb(115, 78, 203) !important; border-bottom-color: rgb(115, 78, 203) !important; border-left-color: rgb(115, 78, 203) !important; }
+    .-Sd2IgA0WMk-, .eGkTudieMBU- ._01i--wSznN0-, ._2DCXwDq5l1U- .uKLmAQr6or0- .MlTbBnbpYgA-, ._2DCXwDq5l1U- .uKLmAQr6or0- .KUQZo3jhAVk- { color: rgb(153, 125, 217) !important; }
+    ._7VH6EPrCJgw- .wDhrIYYoqzM- { color: rgb(153, 125, 217) !important; border-top-color: rgb(153, 125, 217) !important; border-right-color: rgb(153, 125, 217) !important; border-bottom-color: rgb(153, 125, 217) !important; border-left-color: rgb(153, 125, 217) !important; }
+    .yayQUvZlsGE- .KsW0Fshm0Z4-.Disabled, .yayQUvZlsGE- .KsW0Fshm0Z4-:disabled, .yayQUvZlsGE- .KsW0Fshm0Z4-:disabled:hover { background-color: rgb(101, 75, 163) !important; }
+    .RyboHMgwn9g-.yMYyx7RJJc8- ._DialogInputContainer, .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary:hover, .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary.gpfocus:not(.Disabled) { background-color: rgb(160, 134, 220) !important; }
+    .goSKLfb0m2w-, .vhyvnYhEbJY- .QrbPcNr-p2c-.zXe1TuRvg9c- { color: rgb(118, 81, 204) !important; }
+    .VZny6A2mLgk- .T5ghNn-PsxE- ._39aHHVhQDAY-:focus, .lC5ou-9b3nc-, .OUTrt07mRK4-, .kZyobSpKcm8-, .Q2G049jKL5A-, .cd-LzB64pWU-.cd-LzB64pWU- { border-top-color: rgb(143, 112, 214) !important; border-right-color: rgb(143, 112, 214) !important; border-bottom-color: rgb(143, 112, 214) !important; border-left-color: rgb(143, 112, 214) !important; }
+    ._9WMntML-ejY-, .sJu3jJpf1YM- { box-shadow: rgba(115, 78, 203, 0) 0px 0px inset !important; }
+    .pBba82gR3iw- ._9WMntML-ejY-, .pBba82gR3iw- ._9WMntML-ejY-:hover { box-shadow: rgb(115, 78, 203) 0px 0px 0px 4px inset !important; }
+    ._8-d8yGXegFc-::after { background-image: radial-gradient(103% 98vh at 33% 44vh, rgb(59, 49, 83) 0%, rgb(16, 19, 20) 100%) !important; }
+    .y2glpatjHI0- { background-image: linear-gradient(rgb(58, 42, 94) 0%, rgb(36, 27, 56) 80%) !important; }
+    .dMLrXEM5FyI- { background-image: radial-gradient(rgb(54, 42, 82) 0%, rgb(36, 27, 56) 100%) !important; }
+    .e8-rf3Iuvpw- { color: rgb(175, 153, 226) !important; }
+    .e8-rf3Iuvpw- div { background-image: linear-gradient(rgba(93, 54, 185, 0.9) 0px, rgb(41, 45, 50) 100%) !important; }
+    .O19fZ13-A5w-:hover.XIMPVrkcMWM-, .O19fZ13-A5w-:hover.Download, .O19fZ13-A5w-:hover.Update, .O19fZ13-A5w-:hover.PreLoad, .O19fZ13-A5w-:hover.Install, .O19fZ13-A5w-:hover.Pause { background-color: rgb(71, 41, 141) !important; }
+    .BasicUI .tGbGaunWcf0- ._7flllsOPSg4-, .BasicUI .RDbIgAKqR-E- ._7flllsOPSg4- { background-color: rgb(138, 107, 212) !important; }
+    ._0GEcBDgbbpg- .sJu3jJpf1YM-, ._0GEcBDgbbpg- .sJu3jJpf1YM-:hover { box-shadow: rgb(115, 78, 203) 0px 0px 0px 6px inset !important; }
+    .BasicUI .ARtFQq861bo-.Focusable:focus::after, :not(.gOvbt6ByAw4-) > .BasicUI .ARtFQq861bo-:hover::after, .BasicUI .ucMtLnTJ6s4-.Focusable:focus::after, :not(._8cNcWBbOI1g-) > .BasicUI .ucMtLnTJ6s4-:hover::after, .BasicUI .siSYy2HF6x4-.Focusable:focus::after, :not(.bCkerKuwEN8-) > .BasicUI .siSYy2HF6x4-:hover::after, .BasicUI .kBw3oxuz7a0- .ZWZhtMsAnF4- ._7tE4AJWiGR8-.Focusable:focus::after, :not(._8H5XC8-ywT8-) > .BasicUI .kBw3oxuz7a0- .ZWZhtMsAnF4- ._7tE4AJWiGR8-:hover::after { background-image: linear-gradient(75deg, rgba(115, 78, 203, 0) 33%, rgb(179, 223, 255) 50%, rgba(115, 78, 203, 0) 66%) !important; }
+    .LvAQQz5WXB4- ._9nbGcrC82WU-, ._2udqjZxUYZ8- .DialogBody .Hz0kfNgBexQ- .NknO1sRfZe0- .gIYZ7qOenbg-._5qe2YdcniMo- { background-color: rgb(109, 70, 201) !important; }
+    .LvAQQz5WXB4- ._9nbGcrC82WU-::after { border-top-color: rgba(109, 70, 201, 0) !important; border-right-color: rgba(109, 70, 201, 0) !important; border-left-color: rgba(109, 70, 201, 0) !important; border-bottom-color: rgb(109, 70, 201) !important; }
+    .r67QIq3YjeA- button.PLQj90Ow0Kc-.DialogButton:not(.gpfocus), .kJp0zXFfeYs- { background-color: rgb(60, 44, 98) !important; }
+    .r67QIq3YjeA- button.PLQj90Ow0Kc-.DialogButton:not(.gpfocus):hover, .gkSYGkz7qzU-:hover, .gkSYGkz7qzU-.ikIdunLNs7o- { background-color: rgb(86, 72, 119) !important; }
+    .oRaX5aejF6Q-._5kw0wz7l7bU-:not(.XSzPNklafmY-).tMFz7wMxsxA- { fill: rgb(39, 22, 77) !important; }
+    .P8mEDNf06LE- { color: var(--multibinding-row-color,rgb(193, 176, 232)) !important; }
+    .bjt8C69v30I-._3eMmTFT1nA8- { border-left-color: rgb(115, 78, 203) !important; }
+    .ymIT-NBcgCI-, .QECfm8YeuDs- .vUnFNque8Uw-.JfTh3HdHUHg- { color: rgb(145, 115, 214) !important; }
+    .OnJ8dHEJeWk- ._9rCY2CyCwyo-, ._2gPq-s1mOX4- .kE535TJqazc- { background-color: rgba(53, 44, 74, 0.95) !important; }
+    .DesktopUI .OTYVuJUC6q4-.Download, .DesktopUI .OTYVuJUC6q4-.Update, .DesktopUI .OTYVuJUC6q4-.PreLoad, .DesktopUI .OTYVuJUC6q4-.Resume, .DesktopUI .OTYVuJUC6q4-.Pause, .DesktopUI .OTYVuJUC6q4-.BorrowApp, .DesktopUI .OTYVuJUC6q4-.Stop, .DesktopUI .OTYVuJUC6q4-.Cancel, .DesktopUI .OTYVuJUC6q4-.Install, .DesktopUI .OTYVuJUC6q4-.PurchaseApp { background-image: linear-gradient(-45deg, rgb(83, 48, 166) 8%, rgb(115, 78, 203) 90%) !important; }
+    .DesktopUI .OTYVuJUC6q4-.Download:hover, .DesktopUI .OTYVuJUC6q4-.Download:focus, .DesktopUI .OTYVuJUC6q4-.Update:hover, .DesktopUI .OTYVuJUC6q4-.Update:focus, .DesktopUI .OTYVuJUC6q4-.PreLoad:hover, .DesktopUI .OTYVuJUC6q4-.PreLoad:focus, .DesktopUI .OTYVuJUC6q4-.Resume:hover, .DesktopUI .OTYVuJUC6q4-.Resume:focus, .DesktopUI .OTYVuJUC6q4-.Pause:hover, .DesktopUI .OTYVuJUC6q4-.Pause:focus, .DesktopUI .OTYVuJUC6q4-.BorrowApp:hover, .DesktopUI .OTYVuJUC6q4-.BorrowApp:focus, .DesktopUI .OTYVuJUC6q4-.Stop:hover, .DesktopUI .OTYVuJUC6q4-.Stop:focus, .DesktopUI .OTYVuJUC6q4-.Cancel:hover, .DesktopUI .OTYVuJUC6q4-.Cancel:focus, .DesktopUI .OTYVuJUC6q4-.Install:hover, .DesktopUI .OTYVuJUC6q4-.Install:focus, .DesktopUI .OTYVuJUC6q4-.PurchaseApp:hover, .DesktopUI .OTYVuJUC6q4-.PurchaseApp:focus { background-image: linear-gradient(-45deg, rgb(115, 78, 203) 8%, rgb(99, 57, 198) 90%) !important; }
+    ._0BiwMPEFM0k- { border-top-color: rgb(115, 78, 203) !important; border-left-color: rgb(115, 78, 203) !important; }
+    .ucMtLnTJ6s4-.HAmKIz4fv-I- { background-image: linear-gradient(90deg, rgb(94, 54, 188) 0%, rgb(94, 54, 188) 60%) !important; }
+    .kJ-NVF-rUdg- .E9zcpqgtz2A- polygon { fill: rgb(127, 92, 208) !important; }
+    ._9bDYflwE-1c-._5cKft2zKqVk-.gLDZUI-y-C4- svg path { stroke: rgb(162, 137, 221) !important; fill: rgb(162, 137, 221) !important; }
+    .BkCP3Dor30Q- .K0Dx861ojiY- { color: rgb(164, 140, 221) !important; }
+    .WIWglS74Z0M- .dZ3o-Np9w-Q- { background-color: rgb(153, 125, 217) !important; box-shadow: rgb(153, 125, 217) 0px 0px 10px !important; }
+    .gvwe9jwfRS8- ._43-6D-mu-Hc- { background-color: rgb(162, 136, 221) !important; box-shadow: rgb(162, 136, 221) 0px 0px 19px !important; }
+    .gvwe9jwfRS8- .dkwxVoaXzoc- { color: rgb(162, 136, 221) !important; }
+    .EbDIB4Z1fD4-.zWuReAvfrRg-, .gD19oc1L2Rg-.LnDxTD6L7vw-.G-ZtQEPcmLk-:hover, .mfVnvBmTnpI-:hover, .ZuNCnLlCLBQ-:hover, .LnDxTD6L7vw-:hover, .DbB4rbriJos-, .cxuA3O9vbSY- { background-image: radial-gradient(100% 80% at 64% 95%, rgba(153, 174, 204, 0.3) 0%, rgba(143, 125, 184, 0.13) 40%, rgba(83, 104, 104, 0.1) 100%) !important; }
+    .B3X4R97bY4U- .vjd5KpwzfsQ- { background-image: radial-gradient(100% 80% at 64% 95%, rgba(70, 58, 99, 0.6) 0%, rgba(44, 35, 66, 0.3) 40%, rgba(21, 22, 22, 0.1) 100%) !important; }
+    .oFIS05jaupg- ._7KEBQ6ILfcM- button.BCC9TVr8XcI-:hover { background-color: rgb(100, 83, 141) !important; }
+    .NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc- .eggQM7E7QME- .ZcWXgMI5JWM-._1V2MPt8q-5c-, .NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc-:hover .eggQM7E7QME-.eggQM7E7QME-, .NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc-:hover .ZcWXgMI5JWM-.ZcWXgMI5JWM-._1V2MPt8q-5c- { fill: rgb(84, 48, 167) !important; stroke: rgb(84, 48, 167) !important; }
+    .BasicUI .A83pAHwLuA8- .y-DQp6oYqiA- ._6MoyAn4aT-M-, .BasicUI .A83pAHwLuA8- .Zwjy3shrbHk- ._6MoyAn4aT-M-, .BasicUI .A83pAHwLuA8- ._64jNUf29LJo- ._6MoyAn4aT-M-, .BasicUI .A83pAHwLuA8- ._6MoyAn4aT-M- .ND-62S8SIfA-._1V2MPt8q-5c-, .BasicUI .A83pAHwLuA8- .bWHT70R5NNI- .ND-62S8SIfA-._1V2MPt8q-5c-, .BasicUI .A83pAHwLuA8- .UdBLrFZkS-I- .ND-62S8SIfA-._1V2MPt8q-5c- { color: rgb(84, 48, 167) !important; }
+    .A83pAHwLuA8- ._6MoyAn4aT-M- .ND-62S8SIfA-._1V2MPt8q-5c-, .A83pAHwLuA8- .bWHT70R5NNI- .ND-62S8SIfA-._1V2MPt8q-5c-, .A83pAHwLuA8- .UdBLrFZkS-I- .ND-62S8SIfA-._1V2MPt8q-5c- { fill: rgb(84, 48, 167) !important; color: rgb(84, 48, 167) !important; stroke: rgb(84, 48, 167) !important; }
+    .LE4X3Zn4Gq0- { background-image: radial-gradient(circle, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgba(0, 0, 0, 0) 20%, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 30%), radial-gradient(circle, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgba(0, 0, 0, 0) 10%, rgb(84, 48, 167) 15%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 20%), radial-gradient(circle, rgba(0, 0, 0, 0) 20%, rgb(84, 48, 167) 20%, rgba(0, 0, 0, 0) 30%) !important; }
+    .gD19oc1L2Rg-.G-ZtQEPcmLk- { background-image: linear-gradient(90deg, rgb(115, 77, 203) 0%, rgba(115, 77, 203, 0.5) 25%, rgb(60, 35, 119) 50%, rgba(115, 77, 203, 0.506) 100%) !important; }
+    .gD19oc1L2Rg-.iu02kPaiRx4-.G-ZtQEPcmLk- { background-image: linear-gradient(90deg, rgba(115, 77, 203, 0.25) 0%, rgba(115, 77, 203, 0.125) 25%, rgba(60, 35, 119, 0.125) 50%, rgba(115, 77, 203, 0.13) 100%) !important; }
+    .gD19oc1L2Rg- .jOrR968-SXs- { background-image: linear-gradient(90deg, rgb(115, 77, 203) 0%, rgba(115, 77, 203, 0.5) 18%, rgb(60, 35, 119) 50%, rgba(77, 45, 153, 0.506) 100%) !important; }
+    .EwFXsgNKZ2Y- ._3-L-bZeHRd4- .b-BH1oyJBVA- { border-top-color: rgba(127, 92, 208, 0) !important; border-right-color: rgba(127, 92, 208, 0) !important; border-bottom-color: rgba(127, 92, 208, 0) !important; border-left-color: rgba(127, 92, 208, 0) !important; }
+    .EwFXsgNKZ2Y- ._3-L-bZeHRd4- .b-BH1oyJBVA-._264PkaVB4Lw-, .QGjWEnNDnWo- ._3-L-bZeHRd4- .b-BH1oyJBVA-._264PkaVB4Lw- { border-top-color: rgb(127, 92, 208) !important; border-right-color: rgb(127, 92, 208) !important; border-bottom-color: rgb(127, 92, 208) !important; border-left-color: rgb(127, 92, 208) !important; }
+    .oytzmF3i0Lw-.xwmf9aBaSrg-, .LVCsRcoYNco-.xwmf9aBaSrg-, .R3vWHNGFt0E- .gOqxbs1wKmE- { color: rgb(127, 92, 208) !important; }
+    .oytzmF3i0Lw-.xwmf9aBaSrg- .FlcSIYONWGQ-, .LVCsRcoYNco-.xwmf9aBaSrg- .FlcSIYONWGQ-, .R3vWHNGFt0E- .gOqxbs1wKmE- .PX5MUoHLCNg- { color: rgba(127, 92, 208, 0.52) !important; }
+    .hje5SXfbNfg- { background-image: linear-gradient(90deg, rgba(115, 77, 203, 0) 0%, rgba(115, 77, 203, 0.25) 18px, rgb(115, 77, 203) 18px, rgb(115, 77, 203) 22px) !important; }
+    .Mfwu5QaGDfk- { background-image: linear-gradient(90deg, rgba(115, 77, 203, 0.5) 0%, rgb(60, 35, 119) 50%, rgba(115, 77, 203, 0.506) 100%) !important; }
+    .RPHXMCNkP5o- { color: rgba(124, 88, 207, 0.5) !important; }
+    ._1div5oCXL7E-, .W178nE7W-R0- .fY9hFy-ZiKw- .KwOhtU9RR3w- { color: rgb(124, 88, 207) !important; }
+    .zm8YQU0WSbk-, .F7D2fDTrvYw- { background-image: radial-gradient(at 6% 8%, rgb(62, 43, 108) 0%, rgb(59, 37, 111) 34%, rgb(42, 24, 84) 100%) !important; }
+    ._7cfmXUWEYCM-, .IcPtyFelwE4- { fill: rgb(145, 115, 214) !important; }
+    .F2-xTj7wG-g- .vNJSR5iMfnE- .N2My-cWijWM- { color: rgb(134, 101, 210) !important; }
+    .HuknN6Nq7JE- { background-image: radial-gradient(circle at 0px 20%, rgba(124, 94, 194, 0.15) 0%, rgba(34, 34, 39, 0) 20%), linear-gradient(rgba(135, 103, 211, 0.95) 0%, rgba(85, 98, 121, 0.55) 2px, rgba(85, 98, 121, 0.15) 50%, rgba(34, 34, 39, 0) 100%) !important; }
+    .erFiF3yMOtw- ._2qN3xIbd6Dk- { color: rgb(148, 130, 189) !important; }
+    .WJT7y62wM7g-.v9iT3bI2nsE- { color: rgb(143, 112, 214) !important; }
+    .kp9pqLJVa8M- .dxGTbbVwLp4- :focus { border-top-color: rgb(124, 88, 207) !important; border-right-color: rgb(124, 88, 207) !important; border-bottom-color: rgb(124, 88, 207) !important; border-left-color: rgb(124, 88, 207) !important; }
+    .ZgWB4b-NxaM-, .v-FPNUwrkrc-, .rOIqmU9Ripo- { background-image: radial-gradient(100% 100% at 33% 45%, rgb(59, 49, 83) 0%, rgb(16, 19, 20) 100%) !important; }
+    .GXEGVEkje5s- { color: rgb(208, 195, 238) !important; }
+    .cdmMJ054PXw-.oZrYbNJyqeQ-, .kG60tdJpyyc-.KfIB-gC6M4M- { color: rgb(168, 145, 223) !important; background-image: radial-gradient(85.39% 115.04% at 13.03% -9.47%, rgb(50, 42, 70) 0%, rgb(17, 24, 31) 99.41%) !important; border-top-color: rgba(128, 101, 190, 0.867) !important; border-right-color: rgba(128, 101, 190, 0.867) !important; border-bottom-color: rgba(128, 101, 190, 0.867) !important; border-left-color: rgba(128, 101, 190, 0.867) !important; }
+    .cdmMJ054PXw-.oZrYbNJyqeQ- .Y2yEDz5zMGg- .gxf2EZ21nhE-, .HWCnkp71KMw- .teeAawak3SM-, .kG60tdJpyyc-.KfIB-gC6M4M- .Fwmo7c-gMr8- .nMUoD4v0ldw- { color: rgba(128, 101, 190, 0.867) !important; }
+    .HWCnkp71KMw- .nxefHhNFkC8- { color: rgb(168, 145, 223) !important; }
+    .HWCnkp71KMw- .km8GxScBu3Q- ._4KUa017-I4A- { color: rgb(193, 176, 232) !important; background-color: rgba(208, 195, 238, 0.1) !important; }
+    ._24Zx17JSvEc- { background-image: radial-gradient(rgb(27, 16, 54), rgb(14, 20, 27)) !important; }
+    .OUy6rHz-STg-.vBHEG10mtUc- { color: rgb(115, 78, 203) !important; background-color: rgba(83, 48, 166, 0.19) !important; }
+    .kz0P-9LLVOU- .PrqLE6C-l2Y- .PdQnvZuz-so- { color: rgb(156, 129, 219) !important; }
+    .O64vJx8zoz0-, .EyKhYMC02pU- { color: rgb(156, 129, 219) !important; background-color: rgba(156, 129, 219, 0.2) !important; }
+    .EyKhYMC02pU-.XEyveC6uaY0-, .lIQxXulPDAY- .OfNLOVIMD-E- { background-image: linear-gradient(90deg, rgb(103, 62, 199), rgb(127, 92, 208)) !important; }
+    ._46LN560hKtw- { border-top-color: rgb(107, 75, 182) !important; border-right-color: rgb(107, 75, 182) !important; border-bottom-color: rgb(107, 75, 182) !important; border-left-color: rgb(107, 75, 182) !important; }
+    .jp4GKz5qoAs- .YQL7Sbp96LQ- .znZVns7iV38- { color: rgb(114, 76, 203) !important; }
+    .ofxuggQxNBw- { background-image: linear-gradient(90.41deg, rgb(53, 44, 73) 16.25%, rgb(87, 102, 116) 99.89%) !important; }
+    ._1JDD6aSSwCc- { background-image: radial-gradient(100% 80% at 20% 95%, rgba(107, 115, 127, 0.3) 0%, rgba(66, 56, 90, 0.5) 20%, rgba(36, 40, 47, 0.5) 100%) !important; }
+    .wtOWS2NgsTY- { background-color: rgb(59, 49, 83) !important; }
+    .BasicUI .wtOWS2NgsTY-:focus, .wtOWS2NgsTY-:focus, .wtOWS2NgsTY-:hover { background-color: rgb(117, 98, 163) !important; }
+    .wtOWS2NgsTY-.pVEdVmo-b1U-, .PIL45o0G4NE-.bOxxUptzSrE-, .siWAbdBaY88- .PIL45o0G4NE-.bOxxUptzSrE-:has(.Ino1qLGiKRo-), .bOxxUptzSrE- .yxoJju6lIIQ- .PU2MXUwY6nY-, .eEyAzyXoyfA-.ecMsxBSerR4-, ._0lDNOjqDiYY- .UFY-KpUxpp8-, .HlTPweqxIWg- .MhmN-N-2kUI- { border-top-color: rgb(118, 81, 204) !important; border-right-color: rgb(118, 81, 204) !important; border-bottom-color: rgb(118, 81, 204) !important; border-left-color: rgb(118, 81, 204) !important; }
+    .wtOWS2NgsTY-._6SUri2YQhrU-, .PIL45o0G4NE-.bOxxUptzSrE-.MnuiyCnSeUc-, .siWAbdBaY88- .PIL45o0G4NE-.bOxxUptzSrE-.MnuiyCnSeUc-:has(.Ino1qLGiKRo-), .eEyAzyXoyfA-.xm96-oe7oQc- { background-image: radial-gradient(100% 100% at 33% 45%, rgb(64, 37, 128) 0%, rgb(27, 16, 53) 100%) !important; border-top-color: rgb(118, 81, 204) !important; border-right-color: rgb(118, 81, 204) !important; border-bottom-color: rgb(118, 81, 204) !important; border-left-color: rgb(118, 81, 204) !important; }
+    .wtOWS2NgsTY- .b4s3f17nwz8- svg circle, .uK-YUiFKT3c- svg.Kn9cozgdIBw-.Kn9cozgdIBw-.Kn9cozgdIBw- circle { stroke: rgb(170, 147, 224) !important; }
+    .MSDmMwRUhl8- { background-image: linear-gradient(90deg, rgb(41, 47, 59) 40%, rgba(75, 62, 105, 0) 100%) !important; }
+    .MSDmMwRUhl8-.lZFTRY-an5I-, .MSDmMwRUhl8-:hover, .ODPRTCMa5g0-.-RwMs73Mz64-, .ODPRTCMa5g0- .-RwMs73Mz64- { background-color: rgb(75, 62, 105) !important; }
+    .MSDmMwRUhl8-.kUMEEFFmcpk-, .ciraVRYHgg0- { background-color: rgb(49, 41, 68) !important; border-top-color: rgb(97, 80, 136) !important; border-right-color: rgb(97, 80, 136) !important; border-bottom-color: rgb(97, 80, 136) !important; border-left-color: rgb(97, 80, 136) !important; }
+    .MSDmMwRUhl8-._34vsUd0-1GA- { border-top-color: rgb(118, 81, 204) !important; border-left-color: rgb(118, 81, 204) !important; border-right-color: rgb(118, 81, 204) !important; }
+    .MSDmMwRUhl8-._34vsUd0-1GA-.y7cITsH-IaM-, .MSDmMwRUhl8-.Swi9-BHM8rQ-.y7cITsH-IaM-, .-RwMs73Mz64-.WRdkK7AiiOI-.YdAuClKhYAw-, .-RwMs73Mz64-.P5PsyfpLvYg-.YdAuClKhYAw- { border-bottom-color: rgb(118, 81, 204) !important; }
+    .MSDmMwRUhl8-.Swi9-BHM8rQ- { background-color: rgba(118, 81, 204, 0.3) !important; border-top-color: rgb(118, 81, 204) !important; border-left-color: rgb(118, 81, 204) !important; border-right-color: rgb(118, 81, 204) !important; }
+    .ttJqAyAtdf0- { background-image: linear-gradient(90deg, red 0%, rgb(255, 255, 0) 20%, rgb(0, 255, 0) 40%, rgb(99, 57, 198) 60%, rgb(0, 0, 255) 80%, rgb(255, 0, 255) 100%) !important; }
+    .BrPqj3XzQ7Y- { background-image: linear-gradient(136deg, rgb(129, 57, 154) 8%, rgb(63, 36, 126) 90.05%) !important; }
+    .MEYDdIm3exc- { background-image: linear-gradient(136deg, rgb(147, 125, 155) 8%, rgb(123, 107, 159) 90.05%) !important; }
+    .gkSYGkz7qzU- { border-top-color: rgb(86, 72, 119) !important; border-right-color: rgb(86, 72, 119) !important; border-bottom-color: rgb(86, 72, 119) !important; border-left-color: rgb(86, 72, 119) !important; }
+    .gkSYGkz7qzU-.GSN-XregESo- { color: rgb(39, 31, 57) !important; background-color: rgb(159, 137, 209) !important; }
+    .gkSYGkz7qzU-.GSN-XregESo-:hover { background-color: rgb(184, 164, 229) !important; }
+    .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled, .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled:hover, .JrWOCrOivs0-.siWAbdBaY88- ._7857uPIMnqs-.DialogButton:enabled:focus { background-image: linear-gradient(314.13deg, rgb(83, 48, 166) -22.81%, rgb(115, 78, 203) 119.67%) !important; }
+    .x5WmLt5lMmo- .eHzSVcXty6w-.zJe1eCRBX-E- div { background-color: rgba(115, 78, 203, 0.5) !important; }
+    .RDafB04LWTs-.NhYUOPeCoag-:active .UaOkYWr6VeY-, .ZisHgE4PLYc-:hover { color: rgb(193, 176, 232) !important; }
+    .a6xH5atXYKg- .tOS8YI1bGYA-, .a6xH5atXYKg- .avwU12wu5Gk- { color: rgba(115, 78, 203, 0.5) !important; }
+    .ujl-GeqOF6k- .tkIUEN-5A1w- svg, .K-q4JblKRhs- .tkIUEN-5A1w- svg { color: rgba(115, 78, 203, 0.9) !important; }
+    .DDHgFeLf04o- .nUoIZrDM8PQ- .KhQlqRhygx0- { background-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 15%, rgb(83, 48, 166) 90%) !important; }
+    .DDHgFeLf04o-.CSoqpsEAPY4- { background-image: linear-gradient(90deg, rgb(83, 48, 166) 0%, rgb(115, 78, 203) 100%) !important; }
+    .-RwMs73Mz64-:hover, .-RwMs73Mz64-.m4Uw1LHj1yE- { background-color: rgb(58, 50, 75) !important; }
+    .-RwMs73Mz64-.ODPRTCMa5g0-.NdK-SdRnZwE-, .ODPRTCMa5g0- .-RwMs73Mz64-.NdK-SdRnZwE-, .-RwMs73Mz64- .UKRxXJKPRQ4- .MIRPCLiqTN4- { color: rgb(170, 147, 224) !important; }
+    .-RwMs73Mz64-.WRdkK7AiiOI- { border-left-color: rgb(118, 81, 204) !important; border-right-color: rgb(118, 81, 204) !important; }
+    .-RwMs73Mz64-.P5PsyfpLvYg- { background-color: rgb(46, 26, 91) !important; border-left-color: rgb(118, 81, 204) !important; border-right-color: rgb(118, 81, 204) !important; }
+    .ciraVRYHgg0-:hover, .ciraVRYHgg0-.-RwMs73Mz64-.m4Uw1LHj1yE-, .ODPRTCMa5g0-.-RwMs73Mz64-:hover, .ODPRTCMa5g0-.-RwMs73Mz64-.m4Uw1LHj1yE-, .ODPRTCMa5g0-.-RwMs73Mz64- :hover, .ODPRTCMa5g0- .-RwMs73Mz64-:hover, .ODPRTCMa5g0- .-RwMs73Mz64-.m4Uw1LHj1yE-, .ODPRTCMa5g0- .-RwMs73Mz64- :hover { background-color: rgb(107, 88, 150) !important; }
+    ._6RZm4QriRfQ- svg circle, ._6RZm4QriRfQ- svg path, .MhmN-N-2kUI- .SVGIcon_ReadyToPlay path { fill: rgb(105, 64, 200) !important; }
+    .h1gJJY0SUdA- .lkdJ4-eUCq8- .lFaqnjg5DSE- { background-image: linear-gradient(-60deg, rgb(66, 43, 119) 5%, rgb(152, 124, 217) 95%) !important; }
+    .OqQhJ0hOfMc- { background-color: rgb(112, 79, 189) !important; }
+    ._9OEsn6DT2WI- { background-color: rgb(83, 48, 166) !important; }
+    .dycaOmod9zw- { background-image: linear-gradient(77deg, rgb(88, 48, 108) 0%, rgb(78, 56, 131) 50%, rgba(91, 64, 153, 0) 70%) !important; }
+    .dycaOmod9zw-:dir(rtl) { background-image: linear-gradient(-77deg, rgb(88, 48, 108) 0%, rgb(78, 56, 131) 50%, rgba(91, 64, 153, 0) 70%) !important; }
+    .T7waTVmQ-5w-::after { border-right-color: rgba(159, 136, 213, 0) !important; border-bottom-color: rgba(159, 136, 213, 0) !important; border-left-color: rgba(159, 136, 213, 0) !important; }
+    .q6mo6TFfdDs-, .tyZYjXnErOU- { background-color: rgb(78, 56, 131) !important; }
+    .nHdn-Ea4zSg- .maxz19gKOQc- { background-image: linear-gradient(rgba(65, 43, 118, 0.55) 0%, rgba(57, 40, 98, 0.45) 5%, rgba(41, 28, 70, 0.5) 35%, rgba(46, 33, 77, 0.65) 80%, rgba(44, 31, 74, 0.45) 95%), radial-gradient(circle at 10% 0px, rgba(157, 130, 219, 0.2) 0%, rgba(47, 34, 77, 0.05) 50%, rgba(157, 130, 219, 0) 90%), radial-gradient(circle at 80% 100%, rgba(157, 130, 219, 0.1) 0%, rgba(157, 130, 219, 0.05) 50%, rgba(76, 44, 152, 0.6) 90%) !important; }
+    .nHdn-Ea4zSg- .maxz19gKOQc-._8XPG-IbvHHs- { background-image: linear-gradient(315deg, rgba(176, 30, 84, 0.66) 5%, rgba(129, 30, 89, 0.78) 50%, rgb(51, 29, 101) 95%) !important; }
+    .nHdn-Ea4zSg- .maxz19gKOQc- .rsPEubiF9HI- { background-color: rgb(86, 67, 129) !important; }
+    .nHdn-Ea4zSg- .maxz19gKOQc- .rsPEubiF9HI-:hover { background-color: rgb(100, 79, 148) !important; }
+    .w2q7Bd4cs-o-.jlmH9AdM3-w- .XIjQnEbSpTs- { background-image: linear-gradient(127deg, rgb(86, 45, 103) 0%, rgba(58, 43, 94, 0.76) 85%) !important; }
+    .q4Z2slQyh-4- { background-image: radial-gradient(50% 80% at 100% 0px, rgba(135, 81, 184, 0.48) 0%, rgba(49, 54, 64, 0) 100%), radial-gradient(30% 80% at 0px 0px, rgba(115, 78, 203, 0.38) 0%, rgba(49, 54, 64, 0) 100%), initial !important; background-color: rgba(74, 47, 137, 0.4) !important; }
+    .S2fciaj-bFM-.Download, .S2fciaj-bFM-.Update, .S2fciaj-bFM-.PreLoad, .S2fciaj-bFM-.Resume, .S2fciaj-bFM-.Pause, .S2fciaj-bFM-.BorrowApp, .S2fciaj-bFM-.Stop, .S2fciaj-bFM-.Cancel, .S2fciaj-bFM-.Install, .S2fciaj-bFM-.PurchaseApp { background-image: linear-gradient(90deg, rgba(143, 112, 214, 0.25) 0%, rgba(85, 49, 169, 0.25) 160%) !important; }
+    .S2fciaj-bFM-.Download:hover, .S2fciaj-bFM-.Update:hover, .S2fciaj-bFM-.PreLoad:hover, .S2fciaj-bFM-.Resume:hover, .S2fciaj-bFM-.Pause:hover, .S2fciaj-bFM-.BorrowApp:hover, .S2fciaj-bFM-.Stop:hover, .S2fciaj-bFM-.Cancel:hover, .S2fciaj-bFM-.Install:hover, .S2fciaj-bFM-.PurchaseApp:hover { background-image: linear-gradient(90deg, rgb(143, 112, 214) 0%, rgb(85, 49, 169) 160%) !important; }
+    ._2G5MsJI1Bug- .d6u-HvVCegM- { color: rgb(177, 156, 226) !important; }
+    .RdBSsYl-aoM- { background-image: linear-gradient(rgba(184, 164, 229, 0) 0%, rgba(60, 52, 78, 0.624) 30%, rgba(9, 14, 17, 0.42) 78%, rgba(179, 179, 179, 0.18) 100%) !important; }
+    .RdBSsYl-aoM-::before { background-image: radial-gradient(circle, rgba(223, 243, 255, 0.5) 0%, rgba(201, 186, 235, 0.1) 43%, rgba(255, 255, 255, 0) 66%) !important; }
+    .ProseMirror-selectednode { outline-color: rgb(182, 163, 228) !important; }
+    li.ProseMirror-selectednode::after { border-top-color: rgb(182, 163, 228) !important; border-right-color: rgb(182, 163, 228) !important; border-bottom-color: rgb(182, 163, 228) !important; border-left-color: rgb(182, 163, 228) !important; }
+    .ProseMirror .column-resize-handle { background-color: rgb(203, 189, 236) !important; }
+    .agQ2BkMSeCM- { border-top-color: rgb(99, 57, 198) !important; border-right-color: rgb(99, 57, 198) !important; border-bottom-color: rgb(99, 57, 198) !important; border-left-color: rgb(99, 57, 198) !important; box-shadow: rgba(99, 57, 198, 0.3) 0px 4px 15px !important; }
+    .BCyPVJOGhgM- { color: rgb(153, 128, 210) !important; border-bottom-color: rgba(207, 194, 237, 0.5) !important; }
+    .lC5ou-9b3nc- .FvT0LzOkuOg- span, .OUTrt07mRK4- .FvT0LzOkuOg- span, .kZyobSpKcm8- .FvT0LzOkuOg- span, .Q2G049jKL5A- .FvT0LzOkuOg- span { background-color: rgb(143, 112, 214) !important; }
+    .aFhUTUuEGZ4- a:not(.LinkButton, .WidgetTag), .WbZZkptWLHg- a { color: rgb(153, 128, 210) !important; }
+    .ilr1AjdCJXo- .eWqTMj--x0o- .i7PGUODutQI- .q-NADf-GkR0- .gJlraqCGBwc- { color: rgb(66, 53, 95) !important; }
+    .react-select-container .react-select__menu .react-select__option--is-selected { background-color: rgb(97, 56, 194) !important; }
+    .qnhEhJApPL4- .vfzP-evQXrk- .MVPy-wInlAc- .AtuzVsq84cM- { color: rgb(149, 120, 216) !important; }
+    svg.A9KSdbG38mc- .Outline { stroke: rgb(36, 27, 56) !important; fill: rgb(36, 27, 56) !important; }
+    ._3u6u4ZH3VLQ- { color: rgb(105, 76, 174) !important; }
+    .S2bMYLiKASQ-.Arjn5kQvu-A- { stroke: rgb(115, 77, 203) !important; fill: rgb(115, 77, 203) !important; }
+    .CXb21c2ZXTU-::before { background-image: radial-gradient(155.42% 100% at 0px 0px, rgb(39, 31, 57) 0px, rgb(39, 31, 57) 0%, rgba(115, 78, 203, 0.325) 100%) !important; }
+    .VqBHOVNze5M-:hover, .oKtxLvvf5PA-:hover { background-color: rgba(146, 116, 215, 0.2) !important; }
+    .UWswVkYOJ1w- ._4iXVNmMWOkk- ._1ndmiuwdvVs- .YNGT5LGjhuQ- .v5IfLnw3i0M- { background-image: linear-gradient(90deg, rgba(115, 78, 203, 0.325), rgb(35, 38, 46)) !important; }
+    .UWswVkYOJ1w- ._4iXVNmMWOkk- ._1ndmiuwdvVs- .YNGT5LGjhuQ- .v5IfLnw3i0M-:hover { background-image: linear-gradient(90deg, rgba(115, 78, 203, 0.486), rgb(35, 38, 46)) !important; }
+    .DialogContent.zrMrGRCCq7E- { background-image: linear-gradient(to right bottom, rgb(122, 99, 177), rgb(58, 39, 101)) !important; }
+    .eEyAzyXoyfA- .S1sm-CydlyA- .Jm4JmPqWI-c- .pRnalWXToiI- svg { fill: var(--library-collection-dynamiclabel-icon-fill,rgb(151, 123, 217)) !important; }
+    .mWdALOLaxxc- .gqnK7zNeRhA- { background-color: rgb(92, 53, 182) !important; }
+    ._71oBCSOkIlM- .WAOltWYmr6g- { background-color: rgb(107, 67, 200) !important; }
+    .fXEalB1ztZE- .hdt3-J-6RlA- { background-color: rgb(195, 178, 233) !important; }
+    .lQZUTlSqfik- { background-color: rgb(115, 78, 203) !important; box-shadow: rgb(51, 37, 83) 0px 1px 8px !important; }
+    .syOmqQrP1-0- { background-image: radial-gradient(at 50% 40%, rgb(32, 19, 64) 0%, rgb(24, 14, 47) 100%) !important; }
+    .gk1GWMw9Zas- ._8yMpZzQWXLQ- .syOmqQrP1-0-:hover:not(.Ni0MM7BhFMA-):not(.fZsVaGob2qI-) { background-image: radial-gradient(at 50% 40%, rgb(162, 136, 221) 0%, rgb(78, 45, 156) 100%) !important; }
+    .SyVelFS-IFg- .syOmqQrP1-0- { background-image: radial-gradient(at 50% 40%, rgb(120, 84, 205) 0%, rgb(60, 35, 120) 100%) !important; }
+    .gk1GWMw9Zas- .syOmqQrP1-0-:hover:not(.Ni0MM7BhFMA-)::after { border-top-color: rgb(171, 148, 224) !important; border-right-color: rgb(171, 148, 224) !important; border-bottom-color: rgb(171, 148, 224) !important; border-left-color: rgb(171, 148, 224) !important; }
+    ._1Ve-Oi9TvTI- .UFY-KpUxpp8- { background-image: radial-gradient(100% 100% at 33% 45%, rgb(64, 37, 128) 0%, rgb(27, 16, 53) 100%) !important; border-top-color: rgb(167, 143, 222) !important; border-right-color: rgb(167, 143, 222) !important; border-bottom-color: rgb(167, 143, 222) !important; border-left-color: rgb(167, 143, 222) !important; }
+    .MhmN-N-2kUI- .SVGIcon_ReadyToPlay circle { stroke: rgb(105, 64, 200) !important; }
+    .uMShbdKzXGk- .W-c9EA6D-r4- { background-image: radial-gradient(50% 50% at 35% 90%, rgb(158, 135, 211) 0%, rgba(48, 48, 63, 0) 100%) !important; }
+    .qDzIu8nyxQg-.ozhex77mD28- { background-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 10%, rgba(115, 78, 203, 0.325) 50%, rgba(0, 0, 0, 0) 90%) !important; }
+    ._5YGdqIrpwiE- { background-color: rgb(39, 31, 57) !important; }
+    .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary { background-color: rgb(102, 61, 199) !important; }
+    .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary:enabled:active, .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary:enabled:hover:active, .Vcws4JrRy3U- button._0uWEB2aooIw-.DialogButton.Primary:enabled:active.gpfocus { background-color: rgb(82, 48, 161) !important; }
+    ._54TX3Z18rNQ-._54TX3Z18rNQ- { border-top-color: rgb(52, 42, 76) !important; border-right-color: rgb(52, 42, 76) !important; border-bottom-color: rgb(52, 42, 76) !important; border-left-color: rgb(52, 42, 76) !important; }
+    .E6PH4y7-F5w-:hover { background-color: rgba(120, 103, 161, 0.2) !important; }
+    .OiT2-Fnh6z8- { background-image: radial-gradient(circle at 0px 0px, rgba(149, 120, 216, 0.5) 0%, rgba(44, 25, 87, 0.075) 100%), linear-gradient(rgba(96, 58, 184, 0.635) 0%, rgba(154, 127, 218, 0.15) 1px, rgba(59, 34, 118, 0.1) 25%, rgba(154, 127, 218, 0) 50%) !important; }
+    .eGkTudieMBU- .x-mHpamaz3s- { background-color: rgb(195, 178, 233) !important; box-shadow: rgba(118, 81, 204, 0.8) 0px 0px 8px 1px, rgba(90, 52, 178, 0.3) 0px 0px 16px 1px !important; }
+    .evMPNkWpsYY-:hover { color: rgb(193, 176, 232) !important; background-color: rgb(96, 84, 125) !important; }
+    ._2udqjZxUYZ8- .DialogBody .m6hn22gN-Zw- ._5riNLTXRS8c-.CJynx1dCb34- .nH9IZR2K0pI- { border-left-color: rgb(117, 79, 204) !important; }
+}
 
 @font-face {
     font-family: 'Terminus';
@@ -23,7 +394,7 @@
     font-family: var(--wms-font) !important;
 }
 
-/* SCROLLBAR Y SELECCION */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) ::-webkit-scrollbar-thumb {
     background-color: var(--wms-border) !important;
 }
@@ -38,7 +409,7 @@
     color: var(--wms-text);
 }
 
-/* CABECERA (usuario actual y acceso rapido) */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .titleBarContainer,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendListHeaderContainer {
     background: var(--wms-bg-panel) !important;
@@ -63,7 +434,7 @@
     background: none !important;
 }
 
-/* BARRAS DE SECCION (AMIGOS, CHATS DE GRUPO) */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendTab,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .socialListTab,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendsListSectionTitle,
@@ -78,7 +449,7 @@
     color: var(--wms-border-hover) !important;
 }
 
-/* LISTA */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendlistListContainer {
     background: var(--wms-bg) !important;
 }
@@ -101,7 +472,7 @@
     box-shadow: none !important;
 }
 
-/* AMIGOS: hover y color segun estado (el color se aplica al nombre y a la linea de estado) */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friend {
     outline: 2px solid transparent !important;
     outline-offset: -2px;
@@ -112,7 +483,7 @@
     outline-color: var(--wms-border-hover) !important;
     background-color: var(--wms-bg-raised) !important;
 }
-/* en linea */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friend.online:not(.ingame) .playerName {
     color: var(--wms-text) !important;
 }
@@ -120,7 +491,7 @@
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friend.online:not(.ingame) .gameName {
     color: var(--wms-border-hover) !important;
 }
-/* ausente */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friend.online.awayOrSnooze:not(.ingame) .playerName {
     color: var(--wms-border-hover) !important;
 }
@@ -128,7 +499,7 @@
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friend.online.awayOrSnooze:not(.ingame) .gameName {
     color: var(--wms-border) !important;
 }
-/* sin conexion */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friend.offline .playerName {
     color: var(--wms-border) !important;
 }
@@ -137,7 +508,7 @@
     color: var(--wms-text-dim) !important;
 }
 
-/* AVATARES CUADRADOS */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .avatarHolder,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .avatarHolder .avatar,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .avatarFrame,
@@ -159,7 +530,7 @@
     border-radius: 0 !important;
 }
 
-/* CHATS DE GRUPO */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .ChatRoomListGroupItem {
     outline: 2px solid transparent;
     outline-offset: -2px;
@@ -173,7 +544,7 @@
     color: var(--wms-text) !important;
 }
 
-/* PIE Y BOTONES */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendListFooter {
     background: var(--wms-bg-panel) !important;
     border-top: 2px solid var(--wms-border) !important;
@@ -192,7 +563,7 @@
     color: var(--wms-border-hover) !important;
 }
 
-/* ===== Ronda 2: restos azules/grises detectados con el depurador ===== */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .title-area-highlight,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .titleBarContainer .title-area > div:not([class]),
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .chat_main_flex > div:not([class]) {
@@ -205,7 +576,7 @@
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .dropTargetBox {
     border-color: var(--wms-border-dim) !important;
 }
-/* iconos de la cabecera y de acciones */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) svg .ColorSelector,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendRequestButton svg *,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .SVGIcon_AddFriend *,
@@ -224,7 +595,7 @@
     fill: var(--wms-border-hover) !important;
     color: var(--wms-border-hover) !important;
 }
-/* enlaces con azul por defecto del navegador y +/- de grupos */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) a,
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendTab a {
     color: var(--wms-border-hover) !important;
@@ -234,7 +605,7 @@
     fill: var(--wms-border) !important;
     color: var(--wms-border) !important;
 }
-/* chats de grupo vacios */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .NoChannels {
     background-color: var(--wms-bg-raised) !important;
 }
@@ -249,13 +620,13 @@
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .NoChannels > div {
     background-color: transparent !important;
 }
-/* lupa de busqueda (path.ColorSelector): relleno y trazo visibles */
+
 :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) svg .ColorSelector {
     fill: var(--wms-border-hover) !important;
     stroke: var(--wms-border-hover) !important;
 }
 
-/* ===== Ventana de chat individual ===== */
+
 :is(.MillenniumWindow_FriendChatWindow) .ChatTab.Active { background: var(--wms-bg-raised) !important; }
 :is(.MillenniumWindow_FriendChatWindow) .ChatTabs { background: var(--wms-bg-panel) !important; border-color: var(--wms-border-dim) !important; }
 :is(.MillenniumWindow_FriendChatWindow) .chatDialogs, :is(.MillenniumWindow_FriendChatWindow) .chatWindow { background: var(--wms-bg) !important; background-image: none !important; }
@@ -274,3 +645,37 @@
 :is(.MillenniumWindow_FriendChatWindow) .chatSubmitButton { color: var(--wms-border-hover) !important; }
 :is(.MillenniumWindow_FriendChatWindow) .chatWindow .Panel.Focusable > div, :is(.MillenniumWindow_FriendChatWindow) .Hidden { color: var(--wms-text-dim) !important; }
 :is(.MillenniumWindow_FriendChatWindow) .ChatTabs { border-bottom: 2px solid var(--wms-border) !important; box-shadow: none !important; }
+
+
+.chatRoomListContainer, .ChatRoomListGroupsChatRooms, .chatRoomList { background: var(--wms-bg) !important; background-image: none !important; }
+
+.chatRoomTextChannel.ActiveTextChannel { background: var(--wms-bg-raised) !important; box-shadow: inset 2px 0 0 var(--wms-border) !important; }
+.chatRoomTextChannel.ActiveTextChannel * { color: var(--wms-text) !important; }
+.chatRoomTextChannel:hover { background: var(--wms-bg-panel) !important; }
+.msg.serverMsg .msgText, .msg.serverMsg .msgText * { color: var(--wms-text-dim) !important; }
+.msg.serverMsg .msgText a, .msg.serverMsg .msgText .actionLink, .msg.serverMsg .msgText [class*="Link"] { color: var(--wms-border-hover) !important; }
+.ScrollToBottomButton > span, .ScrollToBottomButton span { background: var(--wms-bg-raised) !important; background-image: none !important; border: 1px solid var(--wms-border) !important; border-radius: 0 !important; color: var(--wms-border-hover) !important; box-shadow: 0 0 10px rgba(0,0,0,.6) !important; }
+
+
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) :is(.friendTab,.socialListTab,.friendsListSectionTitle,.chatSectionTitle) { border-bottom-width: 1px !important; box-shadow: none !important; }
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .listContentContainer > :first-child, :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .listContentContainer > :first-child > .friendGroup:first-child { border-top: none !important; }
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendListHeaderContainer, :is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendListFooter { box-shadow: none !important; }
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .friendListFooter { border-top-width: 1px !important; }
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .ChatRoomListGroupItem.NoChannels { background-color: transparent !important; }
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .ChatRoomListGroupItem.NoChannels:hover { background-color: var(--wms-bg-raised) !important; }
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .ChatRoomList.CompactFriendsList { padding-top: 0 !important; }
+
+:is(.MillenniumWindow_FriendChatWindow) .chatEntry { border-top-width: 1px !important; }
+:is(.MillenniumWindow_FriendChatWindow) .chatEntry form { border: 1px solid var(--wms-border-dim) !important; }
+:is(.MillenniumWindow_FriendChatWindow) .chatEntry form:focus-within { border-color: var(--wms-border) !important; }
+:is(.MillenniumWindow_FriendChatWindow) .chatEntry form + div, :is(.MillenniumWindow_FriendChatWindow) .chatEntry .Inactive { border: none !important; background: transparent !important; }
+:is(.MillenniumWindow_FriendChatWindow) .chatEntry button { border: 1px solid transparent !important; background: transparent !important; }
+:is(.MillenniumWindow_FriendChatWindow) .chatEntry button:hover { background: var(--wms-bg-raised) !important; border-color: var(--wms-border-dim) !important; }
+:is(.MillenniumWindow_FriendChatWindow) .chatEntry .CVH0kQ-5qJ4-, :is(.MillenniumWindow_FriendChatWindow) .chatEntry .ChatMessageEntryVoice { background: transparent !important; box-shadow: none !important; }
+
+:is(.MillenniumWindow_FriendChatWindow) .SVGIcon_TextRoom, :is(.MillenniumWindow_FriendChatWindow) .SVGIcon_TextRoom * { fill: none !important; stroke: var(--wms-border-hover) !important; stroke-width: 14px !important; }
+
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) input.friendSearchInput { background-color: var(--wms-bg) !important; border: 1px solid var(--wms-border-dim) !important; box-shadow: none !important; color: var(--wms-text) !important; }
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) input.friendSearchInput:focus { border-color: var(--wms-border) !important; }
+
+:is(.MillenniumWindow_FriendsList,.MillenniumWindow_FriendChatWindow) .avatarHolder img.avatar { border: none !important; box-shadow: none !important; }

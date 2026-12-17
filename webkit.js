@@ -1,4 +1,3 @@
-/* WMS - recolorea en la tienda/comunidad todo lo que sea azul de Steam (clases con hash) */
 (function () {
   if (window.__wmsRecolor) return; if (/^\/(id|profiles)\//.test(location.pathname) && location.hostname.indexOf('steamcommunity') > -1) return; window.__wmsRecolor = true;
   var RAISED = '#1c1a28', GRAD = '#81399a', HOVER = '#b09aff', BORDER = '#8a6fd4', DIM = '#4a3d75';

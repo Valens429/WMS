@@ -8,6 +8,12 @@
         "OneShot"
     ],
     "version": "1.1.0",
+    "github": {
+        "owner": "Valens429",
+        "repo_name": "WMS"
+    },
+    "header_image": "https://raw.githubusercontent.com/Valens429/WMS/main/banner.png",
+    "splash_image": "https://raw.githubusercontent.com/Valens429/WMS/main/banner.png",
     "RootColors": "colors.css",
     "UseDefaultPatches": true,
     "Steam-WebKit": "webkit.css"
