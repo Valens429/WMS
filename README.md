@@ -26,10 +26,6 @@ A dark violet theme for Steam, built for [Millennium](https://steambrew.app/). I
 |---|---|
 | ![Friends list](screenshots/friends.png) | ![Settings](screenshots/settings.png) |
 
-### Menus
-
-![Menus](screenshots/menus.png)
-
 ### Store
 
 | Home | Game page |
