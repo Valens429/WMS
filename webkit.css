@@ -879,4 +879,4 @@ html body:not(.profile_page) dialog input[type]:not(#_) { border: 0 !important; 
 html body:not(.profile_page) dialog div.NQUG6IKBYxM-.NQUG6IKBYxM- { color: var(--wms-text,#d8d0f0) !important; }
 html body:not(.profile_page) dialog div.LXuyTO7ejPo-.GHgOdVtfrgI- { background-color: var(--wms-bg-raised,#1c1a28) !important; border: 1px solid var(--wms-border-dim,#4a3d75) !important; }
 html body:not(.profile_page) dialog div.LXuyTO7ejPo-._3HgSSqEdwS4- { background-color: var(--wms-bg-raised,#1c1a28) !important; border: 0 !important; }
-html body:not(.profile_page) dialog div.LXuyTO7ejPo-._3HgSSqEdwS4- input[type]:not(#_) { background-color: var(--wms-bg,#0a0a12) !important; }
+html body:not(.profile_page) dialog div.LXuyTO7ejPo-._3HgSSqEdwS4- input[type]:not(#_) { background-color: transparent !important; }
